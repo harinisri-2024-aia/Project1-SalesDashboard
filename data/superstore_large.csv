@@ -1,0 +1,1201 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+1,CA-2019-100000,2019-01-01,2019-01-03,First Class,C1000,Customer_0,Corporate,India,Delhi,West Bengal,West,Office Supplies,Phones,94515,7,0.05,4901
+2,CA-2019-100001,2019-01-02,2019-01-04,Second Class,C1001,Customer_1,Consumer,India,Delhi,Maharashtra,East,Furniture,Accessories,61430,6,0.14,12295
+3,CA-2019-100002,2019-01-03,2019-01-05,First Class,C1002,Customer_2,Home Office,India,Mumbai,Telangana,East,Technology,Accessories,27532,9,0.14,9865
+4,CA-2019-100003,2019-01-04,2019-01-06,Second Class,C1003,Customer_3,Consumer,India,Chennai,Telangana,North,Technology,Accessories,88432,6,0.02,-4892
+5,CA-2019-100004,2019-01-05,2019-01-07,Second Class,C1004,Customer_4,Corporate,India,Kolkata,West Bengal,South,Furniture,Phones,2837,6,0.2,13891
+6,CA-2019-100005,2019-01-06,2019-01-08,Standard Class,C1005,Customer_5,Home Office,India,Bangalore,Tamil Nadu,South,Technology,Accessories,2525,9,0.27,-3175
+7,CA-2019-100006,2019-01-07,2019-01-09,First Class,C1006,Customer_6,Consumer,India,Chennai,Maharashtra,West,Technology,Binders,64705,9,0.18,525
+8,CA-2019-100007,2019-01-08,2019-01-10,Standard Class,C1007,Customer_7,Home Office,India,Hyderabad,Telangana,East,Office Supplies,Binders,88473,6,0.19,9360
+9,CA-2019-100008,2019-01-09,2019-01-11,First Class,C1008,Customer_8,Consumer,India,Chennai,Karnataka,North,Office Supplies,Tables,93247,2,0.22,-676
+10,CA-2019-100009,2019-01-10,2019-01-12,First Class,C1009,Customer_9,Corporate,India,Mumbai,Telangana,South,Office Supplies,Chairs,19344,3,0.28,5909
+11,CA-2019-100010,2019-01-11,2019-01-13,First Class,C1010,Customer_10,Home Office,India,Bangalore,Karnataka,West,Technology,Tables,19697,1,0.29,6167
+12,CA-2019-100011,2019-01-12,2019-01-14,Standard Class,C1011,Customer_11,Corporate,India,Kolkata,West Bengal,North,Furniture,Storage,29467,9,0.15,1637
+13,CA-2019-100012,2019-01-13,2019-01-15,Second Class,C1012,Customer_12,Corporate,India,Kolkata,Maharashtra,East,Office Supplies,Phones,7760,8,0.28,-3358
+14,CA-2019-100013,2019-01-14,2019-01-16,Standard Class,C1013,Customer_13,Home Office,India,Kolkata,Delhi,West,Furniture,Binders,81813,9,0.11,11869
+15,CA-2019-100014,2019-01-15,2019-01-17,Standard Class,C1014,Customer_14,Home Office,India,Mumbai,Telangana,North,Office Supplies,Chairs,9665,7,0.22,7084
+16,CA-2019-100015,2019-01-16,2019-01-18,First Class,C1015,Customer_15,Consumer,India,Hyderabad,Karnataka,South,Technology,Storage,70694,6,0.28,8087
+17,CA-2019-100016,2019-01-17,2019-01-19,Second Class,C1016,Customer_16,Consumer,India,Bangalore,Telangana,Central,Office Supplies,Binders,93660,5,0.0,13914
+18,CA-2019-100017,2019-01-18,2019-01-20,Second Class,C1017,Customer_17,Corporate,India,Bangalore,Maharashtra,South,Furniture,Accessories,48183,7,0.28,-2885
+19,CA-2019-100018,2019-01-19,2019-01-21,Second Class,C1018,Customer_18,Consumer,India,Chennai,Telangana,Central,Technology,Phones,66512,3,0.27,5870
+20,CA-2019-100019,2019-01-20,2019-01-22,Second Class,C1019,Customer_19,Home Office,India,Hyderabad,Karnataka,West,Furniture,Chairs,58767,2,0.06,13659
+21,CA-2019-100020,2019-01-21,2019-01-23,First Class,C1020,Customer_20,Home Office,India,Delhi,Telangana,North,Technology,Tables,56206,3,0.12,7948
+22,CA-2019-100021,2019-01-22,2019-01-24,Second Class,C1021,Customer_21,Home Office,India,Bangalore,Maharashtra,North,Furniture,Storage,68964,9,0.04,-530
+23,CA-2019-100022,2019-01-23,2019-01-25,First Class,C1022,Customer_22,Corporate,India,Kolkata,West Bengal,North,Office Supplies,Phones,42727,9,0.22,-92
+24,CA-2019-100023,2019-01-24,2019-01-26,First Class,C1023,Customer_23,Consumer,India,Kolkata,Maharashtra,East,Technology,Tables,2697,5,0.23,8960
+25,CA-2019-100024,2019-01-25,2019-01-27,Second Class,C1024,Customer_24,Consumer,India,Delhi,Maharashtra,South,Furniture,Storage,14514,7,0.26,11594
+26,CA-2019-100025,2019-01-26,2019-01-28,Standard Class,C1025,Customer_25,Consumer,India,Delhi,Tamil Nadu,Central,Technology,Tables,74593,3,0.13,6402
+27,CA-2019-100026,2019-01-27,2019-01-29,First Class,C1026,Customer_26,Consumer,India,Chennai,West Bengal,East,Furniture,Tables,18973,5,0.19,3273
+28,CA-2019-100027,2019-01-28,2019-01-30,Standard Class,C1027,Customer_27,Consumer,India,Chennai,Telangana,West,Furniture,Accessories,86167,5,0.25,-2023
+29,CA-2019-100028,2019-01-29,2019-01-31,First Class,C1028,Customer_28,Consumer,India,Mumbai,Delhi,West,Technology,Tables,27429,6,0.03,-1183
+30,CA-2019-100029,2019-01-30,2019-02-01,Second Class,C1029,Customer_29,Consumer,India,Hyderabad,Telangana,East,Office Supplies,Binders,83404,6,0.04,-1871
+31,CA-2019-100030,2019-01-31,2019-02-02,Second Class,C1030,Customer_30,Corporate,India,Kolkata,Telangana,Central,Technology,Storage,91530,6,0.25,3758
+32,CA-2019-100031,2019-02-01,2019-02-03,Standard Class,C1031,Customer_31,Consumer,India,Mumbai,Karnataka,West,Office Supplies,Chairs,80861,8,0.13,-4795
+33,CA-2019-100032,2019-02-02,2019-02-04,First Class,C1032,Customer_32,Consumer,India,Kolkata,Maharashtra,South,Furniture,Chairs,87050,4,0.24,-2950
+34,CA-2019-100033,2019-02-03,2019-02-05,Second Class,C1033,Customer_33,Consumer,India,Mumbai,Maharashtra,West,Technology,Phones,79098,2,0.0,-813
+35,CA-2019-100034,2019-02-04,2019-02-06,Second Class,C1034,Customer_34,Corporate,India,Chennai,West Bengal,Central,Technology,Binders,92500,1,0.03,6028
+36,CA-2019-100035,2019-02-05,2019-02-07,Second Class,C1035,Customer_35,Consumer,India,Bangalore,Tamil Nadu,South,Office Supplies,Tables,92125,8,0.11,-1736
+37,CA-2019-100036,2019-02-06,2019-02-08,First Class,C1036,Customer_36,Corporate,India,Hyderabad,Telangana,East,Office Supplies,Storage,71803,1,0.12,10912
+38,CA-2019-100037,2019-02-07,2019-02-09,Standard Class,C1037,Customer_37,Corporate,India,Delhi,Karnataka,Central,Technology,Binders,80989,7,0.25,14690
+39,CA-2019-100038,2019-02-08,2019-02-10,First Class,C1038,Customer_38,Corporate,India,Kolkata,Delhi,South,Technology,Tables,42571,8,0.15,-4627
+40,CA-2019-100039,2019-02-09,2019-02-11,Standard Class,C1039,Customer_39,Home Office,India,Hyderabad,Maharashtra,South,Furniture,Tables,47889,2,0.28,14991
+41,CA-2019-100040,2019-02-10,2019-02-12,Standard Class,C1040,Customer_40,Consumer,India,Chennai,Tamil Nadu,South,Technology,Chairs,70596,7,0.13,201
+42,CA-2019-100041,2019-02-11,2019-02-13,First Class,C1041,Customer_41,Home Office,India,Chennai,Karnataka,Central,Technology,Storage,51827,9,0.02,-166
+43,CA-2019-100042,2019-02-12,2019-02-14,Standard Class,C1042,Customer_42,Consumer,India,Chennai,Karnataka,North,Technology,Accessories,98658,3,0.14,6642
+44,CA-2019-100043,2019-02-13,2019-02-15,First Class,C1043,Customer_43,Corporate,India,Mumbai,Delhi,West,Furniture,Phones,27863,3,0.12,4642
+45,CA-2019-100044,2019-02-14,2019-02-16,First Class,C1044,Customer_44,Corporate,India,Hyderabad,West Bengal,North,Office Supplies,Chairs,81890,6,0.16,13587
+46,CA-2019-100045,2019-02-15,2019-02-17,First Class,C1045,Customer_45,Consumer,India,Delhi,Telangana,West,Technology,Tables,76200,6,0.19,13086
+47,CA-2019-100046,2019-02-16,2019-02-18,Second Class,C1046,Customer_46,Consumer,India,Chennai,Karnataka,Central,Technology,Phones,24954,4,0.02,-1407
+48,CA-2019-100047,2019-02-17,2019-02-19,Second Class,C1047,Customer_47,Corporate,India,Mumbai,Karnataka,West,Furniture,Tables,76302,9,0.19,6066
+49,CA-2019-100048,2019-02-18,2019-02-20,Standard Class,C1048,Customer_48,Consumer,India,Chennai,Telangana,Central,Technology,Chairs,21238,2,0.04,7029
+50,CA-2019-100049,2019-02-19,2019-02-21,First Class,C1049,Customer_49,Consumer,India,Mumbai,Delhi,South,Office Supplies,Tables,21171,7,0.13,6002
+51,CA-2019-100050,2019-02-20,2019-02-22,First Class,C1050,Customer_50,Home Office,India,Hyderabad,Telangana,East,Furniture,Phones,13197,5,0.27,8367
+52,CA-2019-100051,2019-02-21,2019-02-23,Second Class,C1051,Customer_51,Corporate,India,Bangalore,Maharashtra,North,Furniture,Tables,27378,3,0.04,8973
+53,CA-2019-100052,2019-02-22,2019-02-24,First Class,C1052,Customer_52,Home Office,India,Mumbai,West Bengal,North,Technology,Chairs,11967,6,0.06,5157
+54,CA-2019-100053,2019-02-23,2019-02-25,Second Class,C1053,Customer_53,Corporate,India,Kolkata,Delhi,Central,Technology,Tables,59503,8,0.13,13463
+55,CA-2019-100054,2019-02-24,2019-02-26,Standard Class,C1054,Customer_54,Home Office,India,Delhi,Maharashtra,West,Office Supplies,Phones,6335,7,0.02,10883
+56,CA-2019-100055,2019-02-25,2019-02-27,Standard Class,C1055,Customer_55,Consumer,India,Mumbai,Delhi,West,Furniture,Binders,12352,2,0.09,11013
+57,CA-2019-100056,2019-02-26,2019-02-28,First Class,C1056,Customer_56,Consumer,India,Delhi,Telangana,East,Furniture,Binders,73849,9,0.02,12076
+58,CA-2019-100057,2019-02-27,2019-03-01,Second Class,C1057,Customer_57,Corporate,India,Mumbai,Telangana,South,Furniture,Accessories,19192,2,0.14,4743
+59,CA-2019-100058,2019-02-28,2019-03-02,Second Class,C1058,Customer_58,Corporate,India,Delhi,Delhi,West,Furniture,Accessories,69380,9,0.17,7169
+60,CA-2019-100059,2019-03-01,2019-03-03,Second Class,C1059,Customer_59,Corporate,India,Hyderabad,Telangana,West,Furniture,Chairs,27994,1,0.22,2312
+61,CA-2019-100060,2019-03-02,2019-03-04,Second Class,C1060,Customer_60,Home Office,India,Bangalore,Delhi,South,Office Supplies,Storage,53663,1,0.28,4766
+62,CA-2019-100061,2019-03-03,2019-03-05,Standard Class,C1061,Customer_61,Corporate,India,Kolkata,Tamil Nadu,East,Office Supplies,Tables,1021,4,0.13,-4954
+63,CA-2019-100062,2019-03-04,2019-03-06,Standard Class,C1062,Customer_62,Consumer,India,Kolkata,Telangana,West,Office Supplies,Storage,27123,8,0.19,11467
+64,CA-2019-100063,2019-03-05,2019-03-07,Standard Class,C1063,Customer_63,Corporate,India,Kolkata,Delhi,Central,Furniture,Tables,40001,9,0.02,9712
+65,CA-2019-100064,2019-03-06,2019-03-08,First Class,C1064,Customer_64,Consumer,India,Mumbai,Telangana,South,Office Supplies,Tables,97486,6,0.14,-3064
+66,CA-2019-100065,2019-03-07,2019-03-09,Standard Class,C1065,Customer_65,Home Office,India,Kolkata,Maharashtra,West,Furniture,Chairs,92118,7,0.26,-3907
+67,CA-2019-100066,2019-03-08,2019-03-10,Second Class,C1066,Customer_66,Consumer,India,Chennai,Maharashtra,East,Office Supplies,Chairs,97759,5,0.18,2954
+68,CA-2019-100067,2019-03-09,2019-03-11,First Class,C1067,Customer_67,Consumer,India,Chennai,Karnataka,North,Technology,Storage,99085,7,0.11,9567
+69,CA-2019-100068,2019-03-10,2019-03-12,Second Class,C1068,Customer_68,Home Office,India,Kolkata,Telangana,Central,Technology,Tables,1609,8,0.03,6872
+70,CA-2019-100069,2019-03-11,2019-03-13,Standard Class,C1069,Customer_69,Consumer,India,Hyderabad,Tamil Nadu,Central,Furniture,Phones,81917,2,0.15,10915
+71,CA-2019-100070,2019-03-12,2019-03-14,First Class,C1070,Customer_70,Home Office,India,Kolkata,Maharashtra,Central,Office Supplies,Chairs,27206,5,0.28,7267
+72,CA-2019-100071,2019-03-13,2019-03-15,First Class,C1071,Customer_71,Home Office,India,Mumbai,Tamil Nadu,Central,Technology,Accessories,23612,5,0.02,-4431
+73,CA-2019-100072,2019-03-14,2019-03-16,Standard Class,C1072,Customer_72,Home Office,India,Kolkata,Karnataka,North,Furniture,Phones,14278,2,0.16,-1342
+74,CA-2019-100073,2019-03-15,2019-03-17,First Class,C1073,Customer_73,Consumer,India,Delhi,Tamil Nadu,North,Technology,Storage,44675,4,0.13,-1090
+75,CA-2019-100074,2019-03-16,2019-03-18,First Class,C1074,Customer_74,Home Office,India,Hyderabad,Maharashtra,North,Technology,Binders,51914,1,0.23,-3341
+76,CA-2019-100075,2019-03-17,2019-03-19,First Class,C1075,Customer_75,Corporate,India,Bangalore,West Bengal,North,Furniture,Tables,51781,2,0.05,5044
+77,CA-2019-100076,2019-03-18,2019-03-20,First Class,C1076,Customer_76,Consumer,India,Mumbai,Tamil Nadu,East,Technology,Accessories,2538,6,0.05,14556
+78,CA-2019-100077,2019-03-19,2019-03-21,First Class,C1077,Customer_77,Consumer,India,Mumbai,Telangana,West,Technology,Accessories,76147,4,0.21,8383
+79,CA-2019-100078,2019-03-20,2019-03-22,First Class,C1078,Customer_78,Corporate,India,Chennai,Tamil Nadu,North,Furniture,Accessories,18698,9,0.2,11019
+80,CA-2019-100079,2019-03-21,2019-03-23,Standard Class,C1079,Customer_79,Corporate,India,Mumbai,West Bengal,North,Furniture,Accessories,64350,1,0.16,893
+81,CA-2019-100080,2019-03-22,2019-03-24,First Class,C1080,Customer_80,Corporate,India,Mumbai,Delhi,East,Furniture,Storage,17251,6,0.0,-152
+82,CA-2019-100081,2019-03-23,2019-03-25,Standard Class,C1081,Customer_81,Corporate,India,Bangalore,West Bengal,South,Technology,Tables,13609,8,0.26,1483
+83,CA-2019-100082,2019-03-24,2019-03-26,Second Class,C1082,Customer_82,Home Office,India,Hyderabad,Delhi,East,Office Supplies,Accessories,4315,3,0.3,12914
+84,CA-2019-100083,2019-03-25,2019-03-27,Second Class,C1083,Customer_83,Consumer,India,Delhi,West Bengal,South,Furniture,Storage,94257,5,0.2,606
+85,CA-2019-100084,2019-03-26,2019-03-28,Second Class,C1084,Customer_84,Consumer,India,Bangalore,Tamil Nadu,Central,Office Supplies,Accessories,78910,9,0.28,4548
+86,CA-2019-100085,2019-03-27,2019-03-29,First Class,C1085,Customer_85,Corporate,India,Hyderabad,Delhi,East,Office Supplies,Phones,50559,2,0.23,9577
+87,CA-2019-100086,2019-03-28,2019-03-30,Second Class,C1086,Customer_86,Home Office,India,Hyderabad,Delhi,Central,Technology,Storage,74048,3,0.21,14533
+88,CA-2019-100087,2019-03-29,2019-03-31,Second Class,C1087,Customer_87,Home Office,India,Hyderabad,West Bengal,South,Furniture,Chairs,42283,7,0.11,-4219
+89,CA-2019-100088,2019-03-30,2019-04-01,Second Class,C1088,Customer_88,Corporate,India,Delhi,Tamil Nadu,East,Technology,Binders,85157,7,0.02,964
+90,CA-2019-100089,2019-03-31,2019-04-02,First Class,C1089,Customer_89,Corporate,India,Chennai,Tamil Nadu,South,Furniture,Tables,2633,6,0.01,4532
+91,CA-2019-100090,2019-04-01,2019-04-03,Second Class,C1090,Customer_90,Corporate,India,Hyderabad,Tamil Nadu,South,Furniture,Binders,95040,3,0.14,12609
+92,CA-2019-100091,2019-04-02,2019-04-04,Standard Class,C1091,Customer_91,Corporate,India,Bangalore,Delhi,Central,Office Supplies,Binders,56167,5,0.14,2259
+93,CA-2019-100092,2019-04-03,2019-04-05,First Class,C1092,Customer_92,Home Office,India,Bangalore,Delhi,South,Technology,Storage,94339,8,0.12,4192
+94,CA-2019-100093,2019-04-04,2019-04-06,Second Class,C1093,Customer_93,Consumer,India,Bangalore,Telangana,West,Office Supplies,Chairs,18779,7,0.01,1567
+95,CA-2019-100094,2019-04-05,2019-04-07,Standard Class,C1094,Customer_94,Home Office,India,Kolkata,Telangana,North,Technology,Tables,19892,2,0.06,946
+96,CA-2019-100095,2019-04-06,2019-04-08,First Class,C1095,Customer_95,Consumer,India,Kolkata,Delhi,East,Office Supplies,Phones,51279,3,0.04,-913
+97,CA-2019-100096,2019-04-07,2019-04-09,Standard Class,C1096,Customer_96,Consumer,India,Hyderabad,Tamil Nadu,Central,Furniture,Chairs,3138,3,0.0,7923
+98,CA-2019-100097,2019-04-08,2019-04-10,First Class,C1097,Customer_97,Consumer,India,Bangalore,Karnataka,North,Furniture,Accessories,2125,6,0.19,135
+99,CA-2019-100098,2019-04-09,2019-04-11,Second Class,C1098,Customer_98,Home Office,India,Mumbai,Karnataka,Central,Furniture,Accessories,45660,3,0.03,3279
+100,CA-2019-100099,2019-04-10,2019-04-12,Standard Class,C1099,Customer_99,Corporate,India,Chennai,Delhi,West,Technology,Binders,92295,8,0.04,13271
+101,CA-2019-100100,2019-04-11,2019-04-13,Standard Class,C1100,Customer_100,Corporate,India,Mumbai,Delhi,North,Furniture,Phones,66318,8,0.03,13898
+102,CA-2019-100101,2019-04-12,2019-04-14,Second Class,C1101,Customer_101,Home Office,India,Chennai,Tamil Nadu,East,Technology,Binders,4643,8,0.23,-4434
+103,CA-2019-100102,2019-04-13,2019-04-15,First Class,C1102,Customer_102,Home Office,India,Hyderabad,Tamil Nadu,South,Office Supplies,Storage,42380,3,0.27,3432
+104,CA-2019-100103,2019-04-14,2019-04-16,Second Class,C1103,Customer_103,Consumer,India,Chennai,Karnataka,South,Office Supplies,Accessories,85421,5,0.04,-1161
+105,CA-2019-100104,2019-04-15,2019-04-17,Second Class,C1104,Customer_104,Home Office,India,Kolkata,Karnataka,North,Office Supplies,Tables,3991,1,0.18,5243
+106,CA-2019-100105,2019-04-16,2019-04-18,First Class,C1105,Customer_105,Consumer,India,Chennai,West Bengal,Central,Furniture,Chairs,49911,4,0.19,7136
+107,CA-2019-100106,2019-04-17,2019-04-19,Standard Class,C1106,Customer_106,Home Office,India,Bangalore,Tamil Nadu,East,Technology,Phones,26122,7,0.08,4809
+108,CA-2019-100107,2019-04-18,2019-04-20,Standard Class,C1107,Customer_107,Corporate,India,Bangalore,Maharashtra,South,Furniture,Chairs,54389,2,0.18,-1570
+109,CA-2019-100108,2019-04-19,2019-04-21,Standard Class,C1108,Customer_108,Corporate,India,Hyderabad,West Bengal,North,Furniture,Chairs,76864,2,0.13,12250
+110,CA-2019-100109,2019-04-20,2019-04-22,Standard Class,C1109,Customer_109,Corporate,India,Hyderabad,Tamil Nadu,North,Furniture,Binders,42719,8,0.03,-2636
+111,CA-2019-100110,2019-04-21,2019-04-23,Second Class,C1110,Customer_110,Home Office,India,Chennai,Maharashtra,West,Technology,Accessories,87383,8,0.29,5528
+112,CA-2019-100111,2019-04-22,2019-04-24,Standard Class,C1111,Customer_111,Consumer,India,Kolkata,Maharashtra,East,Technology,Phones,42131,4,0.2,-2567
+113,CA-2019-100112,2019-04-23,2019-04-25,Standard Class,C1112,Customer_112,Corporate,India,Mumbai,Delhi,East,Furniture,Chairs,64955,4,0.29,10166
+114,CA-2019-100113,2019-04-24,2019-04-26,Standard Class,C1113,Customer_113,Consumer,India,Kolkata,Delhi,Central,Furniture,Phones,12321,9,0.05,9642
+115,CA-2019-100114,2019-04-25,2019-04-27,Standard Class,C1114,Customer_114,Corporate,India,Kolkata,Maharashtra,Central,Technology,Phones,77208,9,0.24,-2157
+116,CA-2019-100115,2019-04-26,2019-04-28,Standard Class,C1115,Customer_115,Consumer,India,Mumbai,Maharashtra,North,Furniture,Accessories,99018,9,0.13,4436
+117,CA-2019-100116,2019-04-27,2019-04-29,First Class,C1116,Customer_116,Home Office,India,Bangalore,Telangana,West,Technology,Chairs,92224,3,0.28,13526
+118,CA-2019-100117,2019-04-28,2019-04-30,Second Class,C1117,Customer_117,Home Office,India,Hyderabad,West Bengal,North,Office Supplies,Phones,4953,6,0.21,-4093
+119,CA-2019-100118,2019-04-29,2019-05-01,Standard Class,C1118,Customer_118,Consumer,India,Delhi,Maharashtra,Central,Office Supplies,Phones,42430,2,0.04,12369
+120,CA-2019-100119,2019-04-30,2019-05-02,Standard Class,C1119,Customer_119,Home Office,India,Kolkata,Delhi,South,Furniture,Chairs,4000,5,0.01,11471
+121,CA-2019-100120,2019-05-01,2019-05-03,Second Class,C1120,Customer_120,Consumer,India,Bangalore,Delhi,West,Technology,Chairs,21961,7,0.04,13292
+122,CA-2019-100121,2019-05-02,2019-05-04,Standard Class,C1121,Customer_121,Home Office,India,Chennai,Delhi,East,Technology,Chairs,71695,2,0.21,10707
+123,CA-2019-100122,2019-05-03,2019-05-05,Second Class,C1122,Customer_122,Home Office,India,Kolkata,Karnataka,South,Furniture,Binders,72339,9,0.0,5526
+124,CA-2019-100123,2019-05-04,2019-05-06,First Class,C1123,Customer_123,Consumer,India,Kolkata,West Bengal,South,Furniture,Chairs,52040,2,0.14,-297
+125,CA-2019-100124,2019-05-05,2019-05-07,Standard Class,C1124,Customer_124,Corporate,India,Chennai,West Bengal,East,Technology,Accessories,48506,4,0.17,13066
+126,CA-2019-100125,2019-05-06,2019-05-08,Standard Class,C1125,Customer_125,Corporate,India,Delhi,West Bengal,North,Office Supplies,Phones,2148,9,0.24,776
+127,CA-2019-100126,2019-05-07,2019-05-09,First Class,C1126,Customer_126,Corporate,India,Delhi,Telangana,West,Furniture,Binders,88184,4,0.13,11782
+128,CA-2019-100127,2019-05-08,2019-05-10,Standard Class,C1127,Customer_127,Consumer,India,Mumbai,Karnataka,South,Technology,Chairs,65517,5,0.0,9987
+129,CA-2019-100128,2019-05-09,2019-05-11,First Class,C1128,Customer_128,Corporate,India,Hyderabad,West Bengal,North,Office Supplies,Tables,44423,9,0.07,9151
+130,CA-2019-100129,2019-05-10,2019-05-12,First Class,C1129,Customer_129,Home Office,India,Chennai,Karnataka,East,Furniture,Binders,22524,5,0.01,18
+131,CA-2019-100130,2019-05-11,2019-05-13,Standard Class,C1130,Customer_130,Corporate,India,Bangalore,Karnataka,North,Office Supplies,Binders,58627,5,0.29,493
+132,CA-2019-100131,2019-05-12,2019-05-14,First Class,C1131,Customer_131,Home Office,India,Bangalore,Maharashtra,South,Office Supplies,Storage,49106,8,0.19,-1631
+133,CA-2019-100132,2019-05-13,2019-05-15,Standard Class,C1132,Customer_132,Corporate,India,Delhi,Karnataka,West,Furniture,Binders,7357,9,0.0,13642
+134,CA-2019-100133,2019-05-14,2019-05-16,Standard Class,C1133,Customer_133,Corporate,India,Mumbai,Tamil Nadu,West,Technology,Binders,36526,2,0.01,3772
+135,CA-2019-100134,2019-05-15,2019-05-17,Standard Class,C1134,Customer_134,Consumer,India,Hyderabad,Tamil Nadu,East,Technology,Phones,2815,6,0.07,9185
+136,CA-2019-100135,2019-05-16,2019-05-18,First Class,C1135,Customer_135,Home Office,India,Mumbai,Telangana,North,Technology,Storage,75471,6,0.23,1530
+137,CA-2019-100136,2019-05-17,2019-05-19,First Class,C1136,Customer_136,Home Office,India,Bangalore,Telangana,Central,Office Supplies,Phones,70151,7,0.12,11918
+138,CA-2019-100137,2019-05-18,2019-05-20,First Class,C1137,Customer_137,Home Office,India,Hyderabad,West Bengal,West,Office Supplies,Storage,3100,3,0.15,1154
+139,CA-2019-100138,2019-05-19,2019-05-21,Second Class,C1138,Customer_138,Corporate,India,Hyderabad,Tamil Nadu,Central,Office Supplies,Binders,35429,2,0.26,13092
+140,CA-2019-100139,2019-05-20,2019-05-22,Standard Class,C1139,Customer_139,Corporate,India,Mumbai,Telangana,North,Furniture,Tables,40816,7,0.27,5374
+141,CA-2019-100140,2019-05-21,2019-05-23,First Class,C1140,Customer_140,Consumer,India,Hyderabad,Telangana,North,Furniture,Chairs,50976,9,0.13,2285
+142,CA-2019-100141,2019-05-22,2019-05-24,Second Class,C1141,Customer_141,Consumer,India,Delhi,Maharashtra,Central,Furniture,Storage,85138,5,0.23,11485
+143,CA-2019-100142,2019-05-23,2019-05-25,Standard Class,C1142,Customer_142,Consumer,India,Delhi,Tamil Nadu,East,Office Supplies,Storage,79580,2,0.07,1821
+144,CA-2019-100143,2019-05-24,2019-05-26,Standard Class,C1143,Customer_143,Corporate,India,Mumbai,Karnataka,Central,Furniture,Binders,37863,8,0.05,5895
+145,CA-2019-100144,2019-05-25,2019-05-27,Standard Class,C1144,Customer_144,Consumer,India,Delhi,Telangana,South,Furniture,Binders,84675,1,0.29,-4151
+146,CA-2019-100145,2019-05-26,2019-05-28,Second Class,C1145,Customer_145,Home Office,India,Hyderabad,Telangana,Central,Office Supplies,Chairs,64233,2,0.19,6366
+147,CA-2019-100146,2019-05-27,2019-05-29,First Class,C1146,Customer_146,Consumer,India,Delhi,Tamil Nadu,Central,Office Supplies,Phones,54881,6,0.2,12985
+148,CA-2019-100147,2019-05-28,2019-05-30,First Class,C1147,Customer_147,Corporate,India,Mumbai,Delhi,East,Office Supplies,Storage,59662,6,0.26,10335
+149,CA-2019-100148,2019-05-29,2019-05-31,First Class,C1148,Customer_148,Consumer,India,Delhi,Telangana,South,Technology,Binders,33220,8,0.01,-1667
+150,CA-2019-100149,2019-05-30,2019-06-01,First Class,C1149,Customer_149,Home Office,India,Chennai,Maharashtra,North,Furniture,Binders,24012,9,0.09,5566
+151,CA-2019-100150,2019-05-31,2019-06-02,Standard Class,C1150,Customer_150,Home Office,India,Delhi,West Bengal,South,Furniture,Binders,7806,4,0.22,10950
+152,CA-2019-100151,2019-06-01,2019-06-03,Standard Class,C1151,Customer_151,Home Office,India,Kolkata,Delhi,Central,Office Supplies,Binders,21361,5,0.14,13509
+153,CA-2019-100152,2019-06-02,2019-06-04,First Class,C1152,Customer_152,Corporate,India,Bangalore,Maharashtra,North,Office Supplies,Chairs,28807,9,0.28,2960
+154,CA-2019-100153,2019-06-03,2019-06-05,First Class,C1153,Customer_153,Home Office,India,Chennai,Maharashtra,East,Technology,Phones,16214,2,0.14,9175
+155,CA-2019-100154,2019-06-04,2019-06-06,First Class,C1154,Customer_154,Consumer,India,Mumbai,Maharashtra,North,Furniture,Tables,62305,9,0.04,11213
+156,CA-2019-100155,2019-06-05,2019-06-07,Second Class,C1155,Customer_155,Consumer,India,Bangalore,Tamil Nadu,East,Office Supplies,Chairs,17473,1,0.27,14573
+157,CA-2019-100156,2019-06-06,2019-06-08,Standard Class,C1156,Customer_156,Home Office,India,Kolkata,Tamil Nadu,Central,Technology,Tables,16618,3,0.0,4792
+158,CA-2019-100157,2019-06-07,2019-06-09,First Class,C1157,Customer_157,Corporate,India,Bangalore,Delhi,South,Furniture,Tables,24263,9,0.23,12486
+159,CA-2019-100158,2019-06-08,2019-06-10,First Class,C1158,Customer_158,Home Office,India,Delhi,Delhi,South,Office Supplies,Chairs,45189,6,0.0,4948
+160,CA-2019-100159,2019-06-09,2019-06-11,Second Class,C1159,Customer_159,Consumer,India,Bangalore,Karnataka,South,Furniture,Phones,81744,1,0.14,12696
+161,CA-2019-100160,2019-06-10,2019-06-12,First Class,C1160,Customer_160,Consumer,India,Mumbai,Karnataka,South,Technology,Phones,34240,7,0.06,-650
+162,CA-2019-100161,2019-06-11,2019-06-13,Standard Class,C1161,Customer_161,Home Office,India,Delhi,Karnataka,South,Furniture,Storage,44509,8,0.29,11699
+163,CA-2019-100162,2019-06-12,2019-06-14,Second Class,C1162,Customer_162,Corporate,India,Delhi,Maharashtra,West,Technology,Phones,22424,8,0.12,-3218
+164,CA-2019-100163,2019-06-13,2019-06-15,Second Class,C1163,Customer_163,Consumer,India,Kolkata,West Bengal,Central,Office Supplies,Chairs,23494,5,0.01,12055
+165,CA-2019-100164,2019-06-14,2019-06-16,Second Class,C1164,Customer_164,Corporate,India,Hyderabad,Karnataka,South,Technology,Chairs,96572,2,0.23,-4403
+166,CA-2019-100165,2019-06-15,2019-06-17,First Class,C1165,Customer_165,Home Office,India,Bangalore,Delhi,South,Office Supplies,Accessories,25781,8,0.09,9026
+167,CA-2019-100166,2019-06-16,2019-06-18,First Class,C1166,Customer_166,Consumer,India,Hyderabad,West Bengal,East,Technology,Chairs,44490,3,0.19,7095
+168,CA-2019-100167,2019-06-17,2019-06-19,First Class,C1167,Customer_167,Consumer,India,Kolkata,Karnataka,Central,Furniture,Accessories,6785,9,0.12,8720
+169,CA-2019-100168,2019-06-18,2019-06-20,Second Class,C1168,Customer_168,Consumer,India,Delhi,Tamil Nadu,East,Office Supplies,Tables,66248,9,0.13,13063
+170,CA-2019-100169,2019-06-19,2019-06-21,Second Class,C1169,Customer_169,Consumer,India,Delhi,Telangana,South,Technology,Chairs,74321,6,0.08,-2319
+171,CA-2019-100170,2019-06-20,2019-06-22,Standard Class,C1170,Customer_170,Consumer,India,Kolkata,Karnataka,Central,Furniture,Accessories,33547,4,0.24,-497
+172,CA-2019-100171,2019-06-21,2019-06-23,Second Class,C1171,Customer_171,Consumer,India,Delhi,Karnataka,Central,Furniture,Phones,80959,3,0.14,-2594
+173,CA-2019-100172,2019-06-22,2019-06-24,First Class,C1172,Customer_172,Home Office,India,Hyderabad,Maharashtra,Central,Technology,Storage,81362,4,0.01,5587
+174,CA-2019-100173,2019-06-23,2019-06-25,First Class,C1173,Customer_173,Consumer,India,Hyderabad,Maharashtra,North,Furniture,Tables,17250,1,0.28,7969
+175,CA-2019-100174,2019-06-24,2019-06-26,Second Class,C1174,Customer_174,Consumer,India,Bangalore,Karnataka,West,Office Supplies,Chairs,39226,8,0.15,586
+176,CA-2019-100175,2019-06-25,2019-06-27,Standard Class,C1175,Customer_175,Home Office,India,Chennai,Maharashtra,West,Furniture,Storage,56050,9,0.15,4016
+177,CA-2019-100176,2019-06-26,2019-06-28,Second Class,C1176,Customer_176,Consumer,India,Hyderabad,Tamil Nadu,South,Furniture,Binders,40600,9,0.1,1141
+178,CA-2019-100177,2019-06-27,2019-06-29,Second Class,C1177,Customer_177,Consumer,India,Kolkata,West Bengal,West,Technology,Tables,96024,7,0.19,1187
+179,CA-2019-100178,2019-06-28,2019-06-30,Second Class,C1178,Customer_178,Home Office,India,Mumbai,West Bengal,Central,Office Supplies,Storage,20995,4,0.12,-460
+180,CA-2019-100179,2019-06-29,2019-07-01,First Class,C1179,Customer_179,Consumer,India,Chennai,Maharashtra,North,Technology,Tables,37984,8,0.22,11142
+181,CA-2019-100180,2019-06-30,2019-07-02,First Class,C1180,Customer_180,Consumer,India,Mumbai,Karnataka,West,Office Supplies,Accessories,21950,2,0.26,-739
+182,CA-2019-100181,2019-07-01,2019-07-03,First Class,C1181,Customer_181,Home Office,India,Delhi,Tamil Nadu,West,Office Supplies,Chairs,48602,5,0.15,11080
+183,CA-2019-100182,2019-07-02,2019-07-04,Second Class,C1182,Customer_182,Consumer,India,Chennai,Tamil Nadu,North,Furniture,Accessories,69833,5,0.2,3288
+184,CA-2019-100183,2019-07-03,2019-07-05,Standard Class,C1183,Customer_183,Home Office,India,Delhi,Delhi,East,Furniture,Tables,23135,3,0.09,4447
+185,CA-2019-100184,2019-07-04,2019-07-06,Second Class,C1184,Customer_184,Consumer,India,Delhi,Maharashtra,South,Furniture,Phones,86641,4,0.19,2585
+186,CA-2019-100185,2019-07-05,2019-07-07,Second Class,C1185,Customer_185,Consumer,India,Hyderabad,Delhi,Central,Furniture,Chairs,90966,8,0.19,983
+187,CA-2019-100186,2019-07-06,2019-07-08,First Class,C1186,Customer_186,Home Office,India,Kolkata,Maharashtra,North,Technology,Chairs,11004,6,0.15,4311
+188,CA-2019-100187,2019-07-07,2019-07-09,First Class,C1187,Customer_187,Corporate,India,Mumbai,Delhi,East,Technology,Storage,22483,7,0.05,-4716
+189,CA-2019-100188,2019-07-08,2019-07-10,Second Class,C1188,Customer_188,Home Office,India,Hyderabad,Telangana,South,Office Supplies,Storage,69592,4,0.22,7975
+190,CA-2019-100189,2019-07-09,2019-07-11,Standard Class,C1189,Customer_189,Corporate,India,Bangalore,Karnataka,East,Furniture,Chairs,91595,2,0.1,11073
+191,CA-2019-100190,2019-07-10,2019-07-12,First Class,C1190,Customer_190,Corporate,India,Kolkata,Maharashtra,South,Office Supplies,Storage,74733,1,0.12,8337
+192,CA-2019-100191,2019-07-11,2019-07-13,Standard Class,C1191,Customer_191,Consumer,India,Kolkata,West Bengal,West,Technology,Phones,38083,7,0.26,-1841
+193,CA-2019-100192,2019-07-12,2019-07-14,Standard Class,C1192,Customer_192,Home Office,India,Mumbai,Maharashtra,North,Furniture,Tables,47518,1,0.2,5736
+194,CA-2019-100193,2019-07-13,2019-07-15,Second Class,C1193,Customer_193,Corporate,India,Kolkata,West Bengal,South,Furniture,Binders,56201,4,0.02,8474
+195,CA-2019-100194,2019-07-14,2019-07-16,Second Class,C1194,Customer_194,Corporate,India,Mumbai,Delhi,North,Furniture,Tables,22271,3,0.17,13597
+196,CA-2019-100195,2019-07-15,2019-07-17,Second Class,C1195,Customer_195,Corporate,India,Kolkata,Delhi,North,Technology,Phones,45531,4,0.03,13679
+197,CA-2019-100196,2019-07-16,2019-07-18,Standard Class,C1196,Customer_196,Corporate,India,Chennai,Karnataka,East,Office Supplies,Accessories,64843,3,0.19,10980
+198,CA-2019-100197,2019-07-17,2019-07-19,First Class,C1197,Customer_197,Home Office,India,Mumbai,West Bengal,Central,Furniture,Accessories,19788,4,0.12,14570
+199,CA-2019-100198,2019-07-18,2019-07-20,First Class,C1198,Customer_198,Consumer,India,Bangalore,Karnataka,East,Furniture,Storage,75814,9,0.24,3090
+200,CA-2019-100199,2019-07-19,2019-07-21,Second Class,C1199,Customer_199,Consumer,India,Hyderabad,Tamil Nadu,East,Office Supplies,Binders,69040,9,0.23,13662
+201,CA-2019-100200,2019-07-20,2019-07-22,First Class,C1200,Customer_200,Corporate,India,Kolkata,West Bengal,Central,Office Supplies,Accessories,61789,2,0.3,468
+202,CA-2019-100201,2019-07-21,2019-07-23,Standard Class,C1201,Customer_201,Consumer,India,Hyderabad,Maharashtra,Central,Office Supplies,Phones,32243,1,0.09,9697
+203,CA-2019-100202,2019-07-22,2019-07-24,Standard Class,C1202,Customer_202,Corporate,India,Chennai,West Bengal,East,Furniture,Binders,56629,8,0.05,-1622
+204,CA-2019-100203,2019-07-23,2019-07-25,First Class,C1203,Customer_203,Consumer,India,Hyderabad,Delhi,North,Furniture,Phones,20191,7,0.06,-2007
+205,CA-2019-100204,2019-07-24,2019-07-26,Standard Class,C1204,Customer_204,Consumer,India,Bangalore,Telangana,West,Furniture,Chairs,53237,6,0.18,2832
+206,CA-2019-100205,2019-07-25,2019-07-27,Standard Class,C1205,Customer_205,Home Office,India,Kolkata,Telangana,Central,Office Supplies,Accessories,19158,3,0.1,-4037
+207,CA-2019-100206,2019-07-26,2019-07-28,Standard Class,C1206,Customer_206,Corporate,India,Kolkata,Karnataka,West,Furniture,Storage,98173,8,0.27,11024
+208,CA-2019-100207,2019-07-27,2019-07-29,Second Class,C1207,Customer_207,Home Office,India,Hyderabad,Tamil Nadu,North,Technology,Chairs,13511,1,0.02,14741
+209,CA-2019-100208,2019-07-28,2019-07-30,Second Class,C1208,Customer_208,Consumer,India,Hyderabad,Karnataka,Central,Furniture,Tables,89884,9,0.23,6716
+210,CA-2019-100209,2019-07-29,2019-07-31,First Class,C1209,Customer_209,Corporate,India,Hyderabad,Tamil Nadu,South,Office Supplies,Chairs,18790,8,0.15,7233
+211,CA-2019-100210,2019-07-30,2019-08-01,First Class,C1210,Customer_210,Corporate,India,Delhi,Telangana,South,Technology,Accessories,87851,9,0.19,1468
+212,CA-2019-100211,2019-07-31,2019-08-02,First Class,C1211,Customer_211,Corporate,India,Kolkata,Delhi,East,Office Supplies,Tables,35093,6,0.18,-3160
+213,CA-2019-100212,2019-08-01,2019-08-03,Standard Class,C1212,Customer_212,Corporate,India,Bangalore,Telangana,West,Furniture,Accessories,78400,9,0.16,480
+214,CA-2019-100213,2019-08-02,2019-08-04,Standard Class,C1213,Customer_213,Corporate,India,Bangalore,Telangana,South,Technology,Accessories,84435,1,0.21,-4238
+215,CA-2019-100214,2019-08-03,2019-08-05,Second Class,C1214,Customer_214,Corporate,India,Chennai,Karnataka,East,Furniture,Accessories,44301,8,0.16,826
+216,CA-2019-100215,2019-08-04,2019-08-06,Second Class,C1215,Customer_215,Consumer,India,Delhi,Maharashtra,East,Office Supplies,Phones,3678,9,0.28,10415
+217,CA-2019-100216,2019-08-05,2019-08-07,First Class,C1216,Customer_216,Corporate,India,Chennai,Maharashtra,East,Furniture,Storage,93501,6,0.17,11584
+218,CA-2019-100217,2019-08-06,2019-08-08,First Class,C1217,Customer_217,Consumer,India,Chennai,Karnataka,North,Furniture,Accessories,21181,9,0.28,10405
+219,CA-2019-100218,2019-08-07,2019-08-09,Standard Class,C1218,Customer_218,Home Office,India,Kolkata,Telangana,West,Office Supplies,Tables,27379,5,0.24,-845
+220,CA-2019-100219,2019-08-08,2019-08-10,Second Class,C1219,Customer_219,Consumer,India,Chennai,Telangana,Central,Office Supplies,Tables,8722,2,0.25,4147
+221,CA-2019-100220,2019-08-09,2019-08-11,Second Class,C1220,Customer_220,Home Office,India,Mumbai,Karnataka,East,Furniture,Binders,77028,4,0.27,6891
+222,CA-2019-100221,2019-08-10,2019-08-12,Standard Class,C1221,Customer_221,Corporate,India,Delhi,Tamil Nadu,Central,Office Supplies,Accessories,28439,1,0.06,4486
+223,CA-2019-100222,2019-08-11,2019-08-13,First Class,C1222,Customer_222,Consumer,India,Kolkata,Karnataka,South,Furniture,Phones,86680,9,0.1,-2583
+224,CA-2019-100223,2019-08-12,2019-08-14,Second Class,C1223,Customer_223,Consumer,India,Mumbai,Telangana,North,Furniture,Accessories,18568,8,0.27,12798
+225,CA-2019-100224,2019-08-13,2019-08-15,Second Class,C1224,Customer_224,Consumer,India,Bangalore,Telangana,Central,Technology,Storage,79535,6,0.04,10492
+226,CA-2019-100225,2019-08-14,2019-08-16,Second Class,C1225,Customer_225,Home Office,India,Delhi,Tamil Nadu,East,Furniture,Tables,4275,8,0.15,-710
+227,CA-2019-100226,2019-08-15,2019-08-17,Second Class,C1226,Customer_226,Corporate,India,Bangalore,Karnataka,North,Furniture,Chairs,20687,7,0.03,14673
+228,CA-2019-100227,2019-08-16,2019-08-18,Second Class,C1227,Customer_227,Consumer,India,Hyderabad,Telangana,East,Office Supplies,Accessories,19370,8,0.05,4289
+229,CA-2019-100228,2019-08-17,2019-08-19,Standard Class,C1228,Customer_228,Home Office,India,Bangalore,Karnataka,North,Technology,Phones,60054,3,0.18,-2446
+230,CA-2019-100229,2019-08-18,2019-08-20,Standard Class,C1229,Customer_229,Consumer,India,Kolkata,West Bengal,Central,Technology,Tables,91186,6,0.12,9974
+231,CA-2019-100230,2019-08-19,2019-08-21,Standard Class,C1230,Customer_230,Consumer,India,Mumbai,Tamil Nadu,Central,Technology,Accessories,56217,4,0.13,1479
+232,CA-2019-100231,2019-08-20,2019-08-22,First Class,C1231,Customer_231,Consumer,India,Delhi,Delhi,South,Furniture,Storage,88639,2,0.15,-4730
+233,CA-2019-100232,2019-08-21,2019-08-23,Second Class,C1232,Customer_232,Consumer,India,Kolkata,Maharashtra,West,Technology,Binders,32071,7,0.2,14626
+234,CA-2019-100233,2019-08-22,2019-08-24,Standard Class,C1233,Customer_233,Home Office,India,Chennai,Tamil Nadu,East,Technology,Chairs,91784,5,0.15,12485
+235,CA-2019-100234,2019-08-23,2019-08-25,Second Class,C1234,Customer_234,Corporate,India,Delhi,Karnataka,East,Office Supplies,Tables,28695,2,0.1,1030
+236,CA-2019-100235,2019-08-24,2019-08-26,Second Class,C1235,Customer_235,Corporate,India,Kolkata,Telangana,South,Office Supplies,Binders,73798,5,0.06,-2934
+237,CA-2019-100236,2019-08-25,2019-08-27,Second Class,C1236,Customer_236,Consumer,India,Delhi,Maharashtra,North,Furniture,Tables,53940,7,0.14,13250
+238,CA-2019-100237,2019-08-26,2019-08-28,Second Class,C1237,Customer_237,Home Office,India,Delhi,Karnataka,North,Furniture,Storage,69501,6,0.11,12335
+239,CA-2019-100238,2019-08-27,2019-08-29,First Class,C1238,Customer_238,Corporate,India,Kolkata,Delhi,Central,Furniture,Chairs,86643,2,0.24,-4367
+240,CA-2019-100239,2019-08-28,2019-08-30,Standard Class,C1239,Customer_239,Corporate,India,Bangalore,Tamil Nadu,Central,Office Supplies,Binders,60676,1,0.0,8997
+241,CA-2019-100240,2019-08-29,2019-08-31,Standard Class,C1240,Customer_240,Consumer,India,Bangalore,Telangana,East,Technology,Binders,28978,3,0.17,6051
+242,CA-2019-100241,2019-08-30,2019-09-01,First Class,C1241,Customer_241,Consumer,India,Kolkata,Telangana,West,Technology,Chairs,45311,6,0.19,4070
+243,CA-2019-100242,2019-08-31,2019-09-02,Second Class,C1242,Customer_242,Home Office,India,Delhi,Tamil Nadu,East,Technology,Storage,12520,9,0.3,205
+244,CA-2019-100243,2019-09-01,2019-09-03,Second Class,C1243,Customer_243,Corporate,India,Bangalore,Karnataka,North,Office Supplies,Chairs,34293,8,0.27,10894
+245,CA-2019-100244,2019-09-02,2019-09-04,First Class,C1244,Customer_244,Consumer,India,Mumbai,Karnataka,West,Office Supplies,Storage,68216,9,0.16,11801
+246,CA-2019-100245,2019-09-03,2019-09-05,First Class,C1245,Customer_245,Home Office,India,Chennai,Tamil Nadu,West,Office Supplies,Chairs,48644,4,0.09,4400
+247,CA-2019-100246,2019-09-04,2019-09-06,First Class,C1246,Customer_246,Home Office,India,Chennai,Karnataka,South,Office Supplies,Tables,77309,5,0.0,10201
+248,CA-2019-100247,2019-09-05,2019-09-07,Standard Class,C1247,Customer_247,Home Office,India,Mumbai,Tamil Nadu,Central,Technology,Storage,25997,7,0.07,1112
+249,CA-2019-100248,2019-09-06,2019-09-08,Second Class,C1248,Customer_248,Corporate,India,Mumbai,West Bengal,West,Technology,Tables,56525,1,0.25,13016
+250,CA-2019-100249,2019-09-07,2019-09-09,Standard Class,C1249,Customer_249,Corporate,India,Mumbai,Delhi,East,Office Supplies,Phones,24073,7,0.29,-407
+251,CA-2019-100250,2019-09-08,2019-09-10,Second Class,C1250,Customer_250,Corporate,India,Delhi,Telangana,North,Office Supplies,Binders,14614,1,0.21,-2476
+252,CA-2019-100251,2019-09-09,2019-09-11,Standard Class,C1251,Customer_251,Home Office,India,Bangalore,Tamil Nadu,Central,Technology,Binders,22189,8,0.18,6645
+253,CA-2019-100252,2019-09-10,2019-09-12,First Class,C1252,Customer_252,Home Office,India,Mumbai,Telangana,East,Furniture,Storage,25649,5,0.18,3965
+254,CA-2019-100253,2019-09-11,2019-09-13,Standard Class,C1253,Customer_253,Consumer,India,Kolkata,Delhi,North,Furniture,Accessories,25407,7,0.19,652
+255,CA-2019-100254,2019-09-12,2019-09-14,First Class,C1254,Customer_254,Consumer,India,Hyderabad,Delhi,East,Office Supplies,Binders,70979,6,0.0,-1547
+256,CA-2019-100255,2019-09-13,2019-09-15,Second Class,C1255,Customer_255,Corporate,India,Chennai,West Bengal,East,Office Supplies,Phones,38981,9,0.11,11009
+257,CA-2019-100256,2019-09-14,2019-09-16,Second Class,C1256,Customer_256,Corporate,India,Chennai,Tamil Nadu,Central,Furniture,Phones,26175,5,0.1,1757
+258,CA-2019-100257,2019-09-15,2019-09-17,Second Class,C1257,Customer_257,Consumer,India,Mumbai,Karnataka,North,Office Supplies,Chairs,78821,2,0.29,7838
+259,CA-2019-100258,2019-09-16,2019-09-18,First Class,C1258,Customer_258,Corporate,India,Bangalore,Karnataka,East,Furniture,Binders,71946,6,0.0,-1143
+260,CA-2019-100259,2019-09-17,2019-09-19,First Class,C1259,Customer_259,Consumer,India,Mumbai,Tamil Nadu,West,Technology,Phones,76776,2,0.22,-642
+261,CA-2019-100260,2019-09-18,2019-09-20,First Class,C1260,Customer_260,Consumer,India,Kolkata,Tamil Nadu,Central,Technology,Chairs,14075,8,0.12,-1926
+262,CA-2019-100261,2019-09-19,2019-09-21,First Class,C1261,Customer_261,Consumer,India,Mumbai,Delhi,South,Office Supplies,Storage,35344,2,0.02,6118
+263,CA-2019-100262,2019-09-20,2019-09-22,First Class,C1262,Customer_262,Home Office,India,Delhi,Delhi,West,Furniture,Phones,46979,2,0.11,11170
+264,CA-2019-100263,2019-09-21,2019-09-23,First Class,C1263,Customer_263,Corporate,India,Mumbai,Telangana,North,Office Supplies,Binders,6675,8,0.04,2711
+265,CA-2019-100264,2019-09-22,2019-09-24,Second Class,C1264,Customer_264,Home Office,India,Delhi,Maharashtra,West,Office Supplies,Binders,97173,9,0.01,8876
+266,CA-2019-100265,2019-09-23,2019-09-25,First Class,C1265,Customer_265,Corporate,India,Bangalore,Delhi,East,Technology,Chairs,64694,5,0.21,13482
+267,CA-2019-100266,2019-09-24,2019-09-26,Standard Class,C1266,Customer_266,Home Office,India,Hyderabad,Tamil Nadu,South,Furniture,Binders,72322,1,0.01,10708
+268,CA-2019-100267,2019-09-25,2019-09-27,Standard Class,C1267,Customer_267,Corporate,India,Bangalore,Maharashtra,Central,Furniture,Chairs,33370,9,0.0,7644
+269,CA-2019-100268,2019-09-26,2019-09-28,Second Class,C1268,Customer_268,Corporate,India,Kolkata,Delhi,South,Office Supplies,Binders,10754,9,0.13,180
+270,CA-2019-100269,2019-09-27,2019-09-29,Second Class,C1269,Customer_269,Consumer,India,Bangalore,Karnataka,West,Technology,Accessories,63083,1,0.04,-1592
+271,CA-2019-100270,2019-09-28,2019-09-30,Second Class,C1270,Customer_270,Home Office,India,Delhi,Delhi,South,Furniture,Chairs,75272,3,0.13,-1183
+272,CA-2019-100271,2019-09-29,2019-10-01,Standard Class,C1271,Customer_271,Home Office,India,Bangalore,Delhi,North,Furniture,Accessories,10415,8,0.11,915
+273,CA-2019-100272,2019-09-30,2019-10-02,Second Class,C1272,Customer_272,Corporate,India,Delhi,Delhi,East,Office Supplies,Storage,18955,3,0.03,843
+274,CA-2019-100273,2019-10-01,2019-10-03,Second Class,C1273,Customer_273,Home Office,India,Kolkata,Delhi,East,Technology,Binders,61087,5,0.19,197
+275,CA-2019-100274,2019-10-02,2019-10-04,First Class,C1274,Customer_274,Corporate,India,Delhi,West Bengal,North,Furniture,Storage,55497,7,0.19,793
+276,CA-2019-100275,2019-10-03,2019-10-05,Second Class,C1275,Customer_275,Corporate,India,Mumbai,Tamil Nadu,East,Technology,Tables,9821,3,0.19,11013
+277,CA-2019-100276,2019-10-04,2019-10-06,Standard Class,C1276,Customer_276,Consumer,India,Bangalore,Maharashtra,Central,Office Supplies,Binders,6493,5,0.26,14324
+278,CA-2019-100277,2019-10-05,2019-10-07,Second Class,C1277,Customer_277,Corporate,India,Chennai,Tamil Nadu,East,Office Supplies,Storage,64959,2,0.0,-4995
+279,CA-2019-100278,2019-10-06,2019-10-08,Second Class,C1278,Customer_278,Home Office,India,Mumbai,Delhi,East,Furniture,Storage,91800,9,0.01,-2271
+280,CA-2019-100279,2019-10-07,2019-10-09,First Class,C1279,Customer_279,Consumer,India,Hyderabad,Karnataka,West,Technology,Tables,94283,2,0.16,10960
+281,CA-2019-100280,2019-10-08,2019-10-10,First Class,C1280,Customer_280,Corporate,India,Delhi,Maharashtra,South,Furniture,Binders,15787,6,0.14,-3718
+282,CA-2019-100281,2019-10-09,2019-10-11,Second Class,C1281,Customer_281,Consumer,India,Hyderabad,Telangana,East,Furniture,Chairs,82318,8,0.3,1857
+283,CA-2019-100282,2019-10-10,2019-10-12,Second Class,C1282,Customer_282,Consumer,India,Hyderabad,Tamil Nadu,West,Technology,Phones,80552,7,0.11,71
+284,CA-2019-100283,2019-10-11,2019-10-13,Standard Class,C1283,Customer_283,Corporate,India,Hyderabad,Telangana,North,Office Supplies,Chairs,15775,5,0.12,14203
+285,CA-2019-100284,2019-10-12,2019-10-14,Second Class,C1284,Customer_284,Home Office,India,Mumbai,Karnataka,Central,Technology,Storage,16974,2,0.25,6874
+286,CA-2019-100285,2019-10-13,2019-10-15,Standard Class,C1285,Customer_285,Corporate,India,Mumbai,Delhi,North,Technology,Tables,86032,8,0.19,-4330
+287,CA-2019-100286,2019-10-14,2019-10-16,Standard Class,C1286,Customer_286,Corporate,India,Mumbai,Karnataka,Central,Furniture,Binders,40546,3,0.02,7902
+288,CA-2019-100287,2019-10-15,2019-10-17,Second Class,C1287,Customer_287,Corporate,India,Mumbai,Tamil Nadu,West,Office Supplies,Binders,54959,2,0.02,-4823
+289,CA-2019-100288,2019-10-16,2019-10-18,Standard Class,C1288,Customer_288,Corporate,India,Delhi,Maharashtra,North,Office Supplies,Binders,24450,7,0.16,2774
+290,CA-2019-100289,2019-10-17,2019-10-19,Standard Class,C1289,Customer_289,Corporate,India,Bangalore,Tamil Nadu,West,Furniture,Phones,8058,8,0.12,8910
+291,CA-2019-100290,2019-10-18,2019-10-20,First Class,C1290,Customer_290,Home Office,India,Bangalore,Karnataka,Central,Furniture,Phones,34420,7,0.22,9542
+292,CA-2019-100291,2019-10-19,2019-10-21,Second Class,C1291,Customer_291,Consumer,India,Mumbai,Karnataka,East,Office Supplies,Chairs,10222,8,0.19,-2001
+293,CA-2019-100292,2019-10-20,2019-10-22,Second Class,C1292,Customer_292,Home Office,India,Chennai,Tamil Nadu,West,Furniture,Storage,18633,9,0.0,667
+294,CA-2019-100293,2019-10-21,2019-10-23,Second Class,C1293,Customer_293,Corporate,India,Bangalore,Telangana,South,Technology,Chairs,50113,5,0.01,14328
+295,CA-2019-100294,2019-10-22,2019-10-24,Standard Class,C1294,Customer_294,Consumer,India,Delhi,Telangana,East,Technology,Tables,5613,2,0.25,2117
+296,CA-2019-100295,2019-10-23,2019-10-25,Second Class,C1295,Customer_295,Consumer,India,Delhi,Tamil Nadu,East,Furniture,Phones,29635,9,0.05,12600
+297,CA-2019-100296,2019-10-24,2019-10-26,Second Class,C1296,Customer_296,Consumer,India,Bangalore,Tamil Nadu,South,Technology,Accessories,71936,3,0.17,-844
+298,CA-2019-100297,2019-10-25,2019-10-27,Second Class,C1297,Customer_297,Home Office,India,Delhi,Karnataka,North,Furniture,Chairs,59706,1,0.28,-2112
+299,CA-2019-100298,2019-10-26,2019-10-28,Standard Class,C1298,Customer_298,Home Office,India,Delhi,West Bengal,South,Office Supplies,Storage,82721,4,0.29,5993
+300,CA-2019-100299,2019-10-27,2019-10-29,First Class,C1299,Customer_299,Home Office,India,Kolkata,Tamil Nadu,East,Furniture,Accessories,5383,3,0.25,14329
+301,CA-2019-100300,2019-10-28,2019-10-30,Second Class,C1300,Customer_300,Corporate,India,Delhi,Delhi,North,Office Supplies,Chairs,91209,3,0.27,12857
+302,CA-2019-100301,2019-10-29,2019-10-31,First Class,C1301,Customer_301,Home Office,India,Bangalore,Karnataka,North,Furniture,Storage,51867,7,0.27,-1542
+303,CA-2019-100302,2019-10-30,2019-11-01,Second Class,C1302,Customer_302,Home Office,India,Bangalore,West Bengal,Central,Furniture,Accessories,69321,2,0.02,2439
+304,CA-2019-100303,2019-10-31,2019-11-02,Second Class,C1303,Customer_303,Home Office,India,Hyderabad,Maharashtra,South,Technology,Accessories,26242,6,0.26,4134
+305,CA-2019-100304,2019-11-01,2019-11-03,Standard Class,C1304,Customer_304,Consumer,India,Hyderabad,West Bengal,East,Technology,Chairs,4086,4,0.12,14610
+306,CA-2019-100305,2019-11-02,2019-11-04,First Class,C1305,Customer_305,Consumer,India,Chennai,Maharashtra,West,Technology,Phones,21492,8,0.01,191
+307,CA-2019-100306,2019-11-03,2019-11-05,Standard Class,C1306,Customer_306,Corporate,India,Mumbai,West Bengal,Central,Technology,Chairs,42763,1,0.16,4968
+308,CA-2019-100307,2019-11-04,2019-11-06,First Class,C1307,Customer_307,Consumer,India,Bangalore,Karnataka,West,Furniture,Phones,20224,9,0.04,7173
+309,CA-2019-100308,2019-11-05,2019-11-07,Standard Class,C1308,Customer_308,Corporate,India,Delhi,Delhi,North,Technology,Binders,66096,1,0.02,252
+310,CA-2019-100309,2019-11-06,2019-11-08,First Class,C1309,Customer_309,Consumer,India,Hyderabad,Karnataka,East,Furniture,Storage,77919,7,0.14,4642
+311,CA-2019-100310,2019-11-07,2019-11-09,Standard Class,C1310,Customer_310,Corporate,India,Hyderabad,West Bengal,East,Furniture,Storage,47260,2,0.09,5950
+312,CA-2019-100311,2019-11-08,2019-11-10,First Class,C1311,Customer_311,Corporate,India,Chennai,West Bengal,South,Office Supplies,Binders,17332,1,0.26,-2270
+313,CA-2019-100312,2019-11-09,2019-11-11,First Class,C1312,Customer_312,Consumer,India,Kolkata,Maharashtra,East,Furniture,Binders,97099,4,0.09,836
+314,CA-2019-100313,2019-11-10,2019-11-12,First Class,C1313,Customer_313,Consumer,India,Hyderabad,Tamil Nadu,East,Technology,Storage,10056,6,0.25,-2599
+315,CA-2019-100314,2019-11-11,2019-11-13,First Class,C1314,Customer_314,Home Office,India,Chennai,Karnataka,South,Office Supplies,Binders,52950,6,0.0,11588
+316,CA-2019-100315,2019-11-12,2019-11-14,Second Class,C1315,Customer_315,Home Office,India,Delhi,Maharashtra,South,Office Supplies,Tables,19107,3,0.28,8683
+317,CA-2019-100316,2019-11-13,2019-11-15,Standard Class,C1316,Customer_316,Corporate,India,Bangalore,West Bengal,East,Office Supplies,Tables,16960,2,0.02,14683
+318,CA-2019-100317,2019-11-14,2019-11-16,First Class,C1317,Customer_317,Corporate,India,Chennai,West Bengal,East,Furniture,Chairs,75494,8,0.08,3918
+319,CA-2019-100318,2019-11-15,2019-11-17,First Class,C1318,Customer_318,Corporate,India,Delhi,Tamil Nadu,Central,Technology,Accessories,76635,3,0.01,6851
+320,CA-2019-100319,2019-11-16,2019-11-18,Second Class,C1319,Customer_319,Consumer,India,Kolkata,Karnataka,West,Office Supplies,Tables,83780,2,0.29,7897
+321,CA-2019-100320,2019-11-17,2019-11-19,Standard Class,C1320,Customer_320,Consumer,India,Hyderabad,West Bengal,Central,Furniture,Tables,93804,5,0.02,14214
+322,CA-2019-100321,2019-11-18,2019-11-20,Second Class,C1321,Customer_321,Home Office,India,Chennai,Delhi,Central,Furniture,Accessories,18081,4,0.1,14737
+323,CA-2019-100322,2019-11-19,2019-11-21,First Class,C1322,Customer_322,Consumer,India,Delhi,Tamil Nadu,North,Office Supplies,Tables,30697,8,0.2,-4254
+324,CA-2019-100323,2019-11-20,2019-11-22,First Class,C1323,Customer_323,Corporate,India,Mumbai,Tamil Nadu,East,Technology,Accessories,61141,3,0.1,-3962
+325,CA-2019-100324,2019-11-21,2019-11-23,First Class,C1324,Customer_324,Home Office,India,Bangalore,Maharashtra,Central,Furniture,Tables,38000,6,0.0,14564
+326,CA-2019-100325,2019-11-22,2019-11-24,First Class,C1325,Customer_325,Consumer,India,Delhi,Maharashtra,East,Office Supplies,Binders,71935,9,0.07,4820
+327,CA-2019-100326,2019-11-23,2019-11-25,First Class,C1326,Customer_326,Corporate,India,Mumbai,Maharashtra,Central,Furniture,Storage,77655,8,0.21,-3226
+328,CA-2019-100327,2019-11-24,2019-11-26,Second Class,C1327,Customer_327,Consumer,India,Bangalore,West Bengal,North,Technology,Accessories,86840,9,0.11,-2490
+329,CA-2019-100328,2019-11-25,2019-11-27,First Class,C1328,Customer_328,Consumer,India,Hyderabad,Telangana,East,Technology,Binders,15694,4,0.25,7402
+330,CA-2019-100329,2019-11-26,2019-11-28,Standard Class,C1329,Customer_329,Consumer,India,Bangalore,Tamil Nadu,West,Technology,Chairs,49854,4,0.22,11494
+331,CA-2019-100330,2019-11-27,2019-11-29,Standard Class,C1330,Customer_330,Corporate,India,Bangalore,Karnataka,North,Technology,Accessories,54195,7,0.18,2043
+332,CA-2019-100331,2019-11-28,2019-11-30,Standard Class,C1331,Customer_331,Corporate,India,Mumbai,Delhi,South,Furniture,Accessories,82343,4,0.03,635
+333,CA-2019-100332,2019-11-29,2019-12-01,First Class,C1332,Customer_332,Consumer,India,Chennai,West Bengal,West,Technology,Phones,87252,9,0.29,240
+334,CA-2019-100333,2019-11-30,2019-12-02,First Class,C1333,Customer_333,Corporate,India,Hyderabad,West Bengal,Central,Office Supplies,Tables,2116,2,0.16,-4787
+335,CA-2019-100334,2019-12-01,2019-12-03,Standard Class,C1334,Customer_334,Consumer,India,Mumbai,Karnataka,East,Technology,Accessories,60299,4,0.08,13903
+336,CA-2019-100335,2019-12-02,2019-12-04,First Class,C1335,Customer_335,Home Office,India,Mumbai,West Bengal,East,Technology,Phones,28084,4,0.18,6943
+337,CA-2019-100336,2019-12-03,2019-12-05,Standard Class,C1336,Customer_336,Corporate,India,Delhi,Karnataka,West,Office Supplies,Storage,73003,7,0.21,-2592
+338,CA-2019-100337,2019-12-04,2019-12-06,Standard Class,C1337,Customer_337,Consumer,India,Delhi,Telangana,South,Technology,Phones,16338,5,0.14,4514
+339,CA-2019-100338,2019-12-05,2019-12-07,First Class,C1338,Customer_338,Consumer,India,Kolkata,Karnataka,East,Technology,Phones,45492,4,0.19,520
+340,CA-2019-100339,2019-12-06,2019-12-08,Second Class,C1339,Customer_339,Consumer,India,Mumbai,Tamil Nadu,South,Office Supplies,Storage,44960,5,0.03,-120
+341,CA-2019-100340,2019-12-07,2019-12-09,Second Class,C1340,Customer_340,Home Office,India,Mumbai,West Bengal,South,Technology,Binders,93418,3,0.26,1382
+342,CA-2019-100341,2019-12-08,2019-12-10,Second Class,C1341,Customer_341,Corporate,India,Kolkata,West Bengal,North,Furniture,Phones,44019,3,0.2,-3764
+343,CA-2019-100342,2019-12-09,2019-12-11,First Class,C1342,Customer_342,Consumer,India,Mumbai,Delhi,West,Furniture,Accessories,92336,3,0.23,-3375
+344,CA-2019-100343,2019-12-10,2019-12-12,First Class,C1343,Customer_343,Consumer,India,Mumbai,Karnataka,West,Technology,Chairs,21092,5,0.03,4600
+345,CA-2019-100344,2019-12-11,2019-12-13,Second Class,C1344,Customer_344,Consumer,India,Kolkata,Delhi,West,Furniture,Tables,21417,6,0.16,3965
+346,CA-2019-100345,2019-12-12,2019-12-14,First Class,C1345,Customer_345,Corporate,India,Kolkata,Telangana,Central,Office Supplies,Storage,76923,3,0.21,-191
+347,CA-2019-100346,2019-12-13,2019-12-15,First Class,C1346,Customer_346,Home Office,India,Kolkata,Delhi,West,Furniture,Binders,36812,8,0.16,8396
+348,CA-2019-100347,2019-12-14,2019-12-16,Second Class,C1347,Customer_347,Home Office,India,Bangalore,Telangana,East,Technology,Storage,16476,8,0.03,207
+349,CA-2019-100348,2019-12-15,2019-12-17,Standard Class,C1348,Customer_348,Consumer,India,Delhi,Delhi,East,Technology,Phones,73531,7,0.02,7013
+350,CA-2019-100349,2019-12-16,2019-12-18,Standard Class,C1349,Customer_349,Consumer,India,Kolkata,Maharashtra,West,Technology,Phones,50299,8,0.18,13570
+351,CA-2019-100350,2019-12-17,2019-12-19,First Class,C1350,Customer_350,Corporate,India,Bangalore,Tamil Nadu,East,Technology,Binders,37724,5,0.24,11539
+352,CA-2019-100351,2019-12-18,2019-12-20,Standard Class,C1351,Customer_351,Consumer,India,Hyderabad,Karnataka,North,Office Supplies,Storage,88495,4,0.3,4772
+353,CA-2019-100352,2019-12-19,2019-12-21,Second Class,C1352,Customer_352,Home Office,India,Delhi,West Bengal,Central,Technology,Binders,40306,1,0.17,-4747
+354,CA-2019-100353,2019-12-20,2019-12-22,Second Class,C1353,Customer_353,Corporate,India,Kolkata,Maharashtra,Central,Office Supplies,Storage,2517,3,0.07,-4450
+355,CA-2019-100354,2019-12-21,2019-12-23,Standard Class,C1354,Customer_354,Corporate,India,Hyderabad,Maharashtra,South,Office Supplies,Accessories,94561,7,0.12,11012
+356,CA-2019-100355,2019-12-22,2019-12-24,Second Class,C1355,Customer_355,Consumer,India,Mumbai,Maharashtra,South,Technology,Accessories,3851,3,0.03,11522
+357,CA-2019-100356,2019-12-23,2019-12-25,Standard Class,C1356,Customer_356,Home Office,India,Mumbai,West Bengal,Central,Furniture,Chairs,51866,2,0.12,217
+358,CA-2019-100357,2019-12-24,2019-12-26,Standard Class,C1357,Customer_357,Corporate,India,Delhi,Maharashtra,West,Furniture,Accessories,59499,8,0.25,6552
+359,CA-2019-100358,2019-12-25,2019-12-27,Second Class,C1358,Customer_358,Corporate,India,Chennai,Maharashtra,West,Furniture,Accessories,20785,4,0.12,6663
+360,CA-2019-100359,2019-12-26,2019-12-28,Standard Class,C1359,Customer_359,Consumer,India,Delhi,West Bengal,North,Technology,Storage,12903,9,0.02,424
+361,CA-2019-100360,2019-12-27,2019-12-29,First Class,C1360,Customer_360,Home Office,India,Bangalore,Tamil Nadu,Central,Furniture,Binders,96670,1,0.05,-3442
+362,CA-2019-100361,2019-12-28,2019-12-30,First Class,C1361,Customer_361,Home Office,India,Mumbai,Telangana,East,Office Supplies,Binders,54146,5,0.2,11051
+363,CA-2019-100362,2019-12-29,2019-12-31,Standard Class,C1362,Customer_362,Corporate,India,Hyderabad,Maharashtra,East,Furniture,Tables,43831,4,0.21,8617
+364,CA-2019-100363,2019-12-30,2020-01-01,Second Class,C1363,Customer_363,Home Office,India,Hyderabad,Karnataka,South,Office Supplies,Binders,19301,3,0.06,13316
+365,CA-2019-100364,2019-12-31,2020-01-02,Second Class,C1364,Customer_364,Consumer,India,Mumbai,Tamil Nadu,Central,Furniture,Binders,89726,6,0.24,-444
+366,CA-2019-100365,2020-01-01,2020-01-03,Standard Class,C1365,Customer_365,Consumer,India,Kolkata,West Bengal,South,Office Supplies,Accessories,83295,3,0.08,-1809
+367,CA-2019-100366,2020-01-02,2020-01-04,Standard Class,C1366,Customer_366,Corporate,India,Bangalore,Tamil Nadu,North,Furniture,Storage,79093,3,0.17,-155
+368,CA-2019-100367,2020-01-03,2020-01-05,Second Class,C1367,Customer_367,Corporate,India,Chennai,Tamil Nadu,South,Furniture,Accessories,28902,2,0.09,9418
+369,CA-2019-100368,2020-01-04,2020-01-06,First Class,C1368,Customer_368,Home Office,India,Bangalore,Delhi,North,Office Supplies,Binders,23225,1,0.21,5460
+370,CA-2019-100369,2020-01-05,2020-01-07,Standard Class,C1369,Customer_369,Consumer,India,Bangalore,West Bengal,Central,Furniture,Binders,74771,1,0.11,2979
+371,CA-2019-100370,2020-01-06,2020-01-08,First Class,C1370,Customer_370,Home Office,India,Bangalore,Tamil Nadu,North,Furniture,Tables,46881,6,0.23,162
+372,CA-2019-100371,2020-01-07,2020-01-09,Standard Class,C1371,Customer_371,Home Office,India,Bangalore,West Bengal,South,Furniture,Phones,9098,3,0.15,13555
+373,CA-2019-100372,2020-01-08,2020-01-10,First Class,C1372,Customer_372,Corporate,India,Chennai,Telangana,Central,Technology,Binders,94966,6,0.19,-3522
+374,CA-2019-100373,2020-01-09,2020-01-11,Standard Class,C1373,Customer_373,Consumer,India,Bangalore,Maharashtra,South,Technology,Chairs,93682,2,0.28,1105
+375,CA-2019-100374,2020-01-10,2020-01-12,Second Class,C1374,Customer_374,Consumer,India,Chennai,West Bengal,East,Furniture,Tables,59179,8,0.13,-3204
+376,CA-2019-100375,2020-01-11,2020-01-13,Standard Class,C1375,Customer_375,Home Office,India,Delhi,Tamil Nadu,West,Furniture,Phones,66864,8,0.17,4164
+377,CA-2019-100376,2020-01-12,2020-01-14,Second Class,C1376,Customer_376,Consumer,India,Hyderabad,West Bengal,North,Technology,Storage,14275,3,0.06,4998
+378,CA-2019-100377,2020-01-13,2020-01-15,First Class,C1377,Customer_377,Consumer,India,Bangalore,Delhi,North,Office Supplies,Accessories,8233,9,0.21,-4438
+379,CA-2019-100378,2020-01-14,2020-01-16,Second Class,C1378,Customer_378,Home Office,India,Kolkata,Telangana,West,Furniture,Binders,16207,9,0.06,3847
+380,CA-2019-100379,2020-01-15,2020-01-17,Second Class,C1379,Customer_379,Corporate,India,Chennai,Delhi,North,Furniture,Chairs,87706,4,0.21,260
+381,CA-2019-100380,2020-01-16,2020-01-18,Standard Class,C1380,Customer_380,Corporate,India,Hyderabad,Delhi,North,Office Supplies,Accessories,1492,3,0.28,7184
+382,CA-2019-100381,2020-01-17,2020-01-19,Standard Class,C1381,Customer_381,Corporate,India,Hyderabad,Telangana,East,Office Supplies,Binders,53222,7,0.28,6729
+383,CA-2019-100382,2020-01-18,2020-01-20,First Class,C1382,Customer_382,Home Office,India,Chennai,Telangana,Central,Office Supplies,Phones,42288,6,0.24,5631
+384,CA-2019-100383,2020-01-19,2020-01-21,Second Class,C1383,Customer_383,Consumer,India,Hyderabad,Telangana,North,Furniture,Binders,31720,4,0.16,-4668
+385,CA-2019-100384,2020-01-20,2020-01-22,First Class,C1384,Customer_384,Home Office,India,Bangalore,West Bengal,East,Office Supplies,Storage,48347,8,0.25,12169
+386,CA-2019-100385,2020-01-21,2020-01-23,First Class,C1385,Customer_385,Home Office,India,Kolkata,Tamil Nadu,North,Office Supplies,Binders,24884,1,0.14,6685
+387,CA-2019-100386,2020-01-22,2020-01-24,First Class,C1386,Customer_386,Corporate,India,Hyderabad,Maharashtra,Central,Technology,Chairs,78181,2,0.11,-4271
+388,CA-2019-100387,2020-01-23,2020-01-25,Standard Class,C1387,Customer_387,Consumer,India,Hyderabad,Karnataka,East,Office Supplies,Tables,53351,4,0.21,-2880
+389,CA-2019-100388,2020-01-24,2020-01-26,First Class,C1388,Customer_388,Corporate,India,Kolkata,Maharashtra,North,Furniture,Accessories,16785,3,0.06,7158
+390,CA-2019-100389,2020-01-25,2020-01-27,Second Class,C1389,Customer_389,Consumer,India,Bangalore,Telangana,East,Furniture,Storage,35954,1,0.02,5773
+391,CA-2019-100390,2020-01-26,2020-01-28,First Class,C1390,Customer_390,Consumer,India,Kolkata,Delhi,West,Technology,Accessories,77844,1,0.11,-3703
+392,CA-2019-100391,2020-01-27,2020-01-29,Standard Class,C1391,Customer_391,Corporate,India,Chennai,Telangana,North,Furniture,Binders,75346,6,0.1,13500
+393,CA-2019-100392,2020-01-28,2020-01-30,Second Class,C1392,Customer_392,Corporate,India,Hyderabad,Tamil Nadu,South,Furniture,Chairs,31726,5,0.04,4117
+394,CA-2019-100393,2020-01-29,2020-01-31,First Class,C1393,Customer_393,Home Office,India,Bangalore,Telangana,Central,Technology,Tables,68798,9,0.26,3613
+395,CA-2019-100394,2020-01-30,2020-02-01,Second Class,C1394,Customer_394,Consumer,India,Bangalore,Telangana,North,Office Supplies,Binders,49583,6,0.2,-3823
+396,CA-2019-100395,2020-01-31,2020-02-02,Standard Class,C1395,Customer_395,Consumer,India,Bangalore,West Bengal,North,Office Supplies,Accessories,59892,9,0.01,10560
+397,CA-2019-100396,2020-02-01,2020-02-03,First Class,C1396,Customer_396,Consumer,India,Delhi,West Bengal,South,Furniture,Binders,27452,1,0.16,4191
+398,CA-2019-100397,2020-02-02,2020-02-04,First Class,C1397,Customer_397,Consumer,India,Bangalore,Tamil Nadu,East,Technology,Phones,17937,8,0.05,3203
+399,CA-2019-100398,2020-02-03,2020-02-05,First Class,C1398,Customer_398,Consumer,India,Mumbai,Tamil Nadu,Central,Office Supplies,Storage,96837,7,0.15,5839
+400,CA-2019-100399,2020-02-04,2020-02-06,Standard Class,C1399,Customer_399,Home Office,India,Mumbai,Telangana,South,Furniture,Tables,30028,3,0.23,-1837
+401,CA-2019-100400,2020-02-05,2020-02-07,Second Class,C1400,Customer_400,Consumer,India,Chennai,Delhi,Central,Office Supplies,Binders,9579,8,0.12,7176
+402,CA-2019-100401,2020-02-06,2020-02-08,First Class,C1401,Customer_401,Home Office,India,Delhi,Delhi,North,Furniture,Chairs,42336,6,0.18,-1984
+403,CA-2019-100402,2020-02-07,2020-02-09,First Class,C1402,Customer_402,Corporate,India,Delhi,Tamil Nadu,Central,Office Supplies,Storage,49441,4,0.16,1478
+404,CA-2019-100403,2020-02-08,2020-02-10,First Class,C1403,Customer_403,Home Office,India,Kolkata,Delhi,East,Office Supplies,Accessories,13732,6,0.17,12545
+405,CA-2019-100404,2020-02-09,2020-02-11,First Class,C1404,Customer_404,Home Office,India,Bangalore,Telangana,West,Furniture,Storage,7242,3,0.14,2065
+406,CA-2019-100405,2020-02-10,2020-02-12,Second Class,C1405,Customer_405,Home Office,India,Mumbai,Karnataka,Central,Office Supplies,Phones,12116,5,0.05,-2244
+407,CA-2019-100406,2020-02-11,2020-02-13,Standard Class,C1406,Customer_406,Corporate,India,Delhi,Telangana,West,Furniture,Chairs,89099,1,0.07,10457
+408,CA-2019-100407,2020-02-12,2020-02-14,Standard Class,C1407,Customer_407,Consumer,India,Mumbai,West Bengal,East,Technology,Accessories,17625,8,0.27,-2708
+409,CA-2019-100408,2020-02-13,2020-02-15,Second Class,C1408,Customer_408,Home Office,India,Mumbai,Delhi,South,Office Supplies,Phones,37223,1,0.22,11680
+410,CA-2019-100409,2020-02-14,2020-02-16,First Class,C1409,Customer_409,Corporate,India,Bangalore,Delhi,Central,Technology,Accessories,14926,4,0.29,1862
+411,CA-2019-100410,2020-02-15,2020-02-17,Second Class,C1410,Customer_410,Home Office,India,Mumbai,Delhi,Central,Furniture,Tables,99540,6,0.02,12099
+412,CA-2019-100411,2020-02-16,2020-02-18,Second Class,C1411,Customer_411,Home Office,India,Chennai,Tamil Nadu,Central,Office Supplies,Binders,33539,2,0.09,3197
+413,CA-2019-100412,2020-02-17,2020-02-19,Second Class,C1412,Customer_412,Corporate,India,Chennai,Telangana,Central,Office Supplies,Accessories,3881,8,0.29,-2574
+414,CA-2019-100413,2020-02-18,2020-02-20,Second Class,C1413,Customer_413,Home Office,India,Delhi,Telangana,West,Office Supplies,Phones,68592,1,0.13,9018
+415,CA-2019-100414,2020-02-19,2020-02-21,Second Class,C1414,Customer_414,Home Office,India,Delhi,Karnataka,East,Technology,Tables,13149,5,0.18,-3071
+416,CA-2019-100415,2020-02-20,2020-02-22,Second Class,C1415,Customer_415,Consumer,India,Kolkata,Telangana,West,Office Supplies,Binders,69441,9,0.17,3160
+417,CA-2019-100416,2020-02-21,2020-02-23,Standard Class,C1416,Customer_416,Corporate,India,Mumbai,Delhi,North,Office Supplies,Tables,92421,4,0.04,-154
+418,CA-2019-100417,2020-02-22,2020-02-24,Standard Class,C1417,Customer_417,Home Office,India,Delhi,Karnataka,North,Furniture,Chairs,25207,4,0.22,7284
+419,CA-2019-100418,2020-02-23,2020-02-25,Second Class,C1418,Customer_418,Corporate,India,Bangalore,Karnataka,South,Office Supplies,Storage,15595,8,0.02,9375
+420,CA-2019-100419,2020-02-24,2020-02-26,Second Class,C1419,Customer_419,Corporate,India,Delhi,Tamil Nadu,South,Office Supplies,Chairs,26011,9,0.16,6329
+421,CA-2019-100420,2020-02-25,2020-02-27,Second Class,C1420,Customer_420,Consumer,India,Chennai,Delhi,Central,Technology,Binders,32383,6,0.17,5066
+422,CA-2019-100421,2020-02-26,2020-02-28,Standard Class,C1421,Customer_421,Consumer,India,Mumbai,Karnataka,North,Technology,Chairs,26439,5,0.06,5231
+423,CA-2019-100422,2020-02-27,2020-02-29,First Class,C1422,Customer_422,Consumer,India,Chennai,Delhi,West,Office Supplies,Binders,55500,5,0.23,10439
+424,CA-2019-100423,2020-02-28,2020-03-01,First Class,C1423,Customer_423,Home Office,India,Delhi,Delhi,East,Technology,Storage,43005,6,0.27,1791
+425,CA-2019-100424,2020-02-29,2020-03-02,First Class,C1424,Customer_424,Home Office,India,Delhi,Telangana,North,Office Supplies,Chairs,62781,5,0.29,3963
+426,CA-2019-100425,2020-03-01,2020-03-03,Second Class,C1425,Customer_425,Home Office,India,Chennai,Maharashtra,North,Office Supplies,Storage,13659,3,0.01,1265
+427,CA-2019-100426,2020-03-02,2020-03-04,First Class,C1426,Customer_426,Home Office,India,Hyderabad,West Bengal,West,Office Supplies,Storage,99271,4,0.09,10272
+428,CA-2019-100427,2020-03-03,2020-03-05,Second Class,C1427,Customer_427,Home Office,India,Kolkata,Delhi,North,Office Supplies,Chairs,51885,8,0.28,10149
+429,CA-2019-100428,2020-03-04,2020-03-06,First Class,C1428,Customer_428,Home Office,India,Kolkata,Telangana,West,Office Supplies,Chairs,93723,4,0.02,1176
+430,CA-2019-100429,2020-03-05,2020-03-07,Standard Class,C1429,Customer_429,Corporate,India,Delhi,Tamil Nadu,West,Technology,Binders,6732,4,0.08,6854
+431,CA-2019-100430,2020-03-06,2020-03-08,Standard Class,C1430,Customer_430,Corporate,India,Kolkata,Telangana,West,Furniture,Accessories,71794,2,0.16,422
+432,CA-2019-100431,2020-03-07,2020-03-09,Second Class,C1431,Customer_431,Consumer,India,Chennai,West Bengal,West,Office Supplies,Accessories,15523,8,0.22,9308
+433,CA-2019-100432,2020-03-08,2020-03-10,First Class,C1432,Customer_432,Home Office,India,Mumbai,Tamil Nadu,North,Office Supplies,Chairs,33050,7,0.07,7702
+434,CA-2019-100433,2020-03-09,2020-03-11,First Class,C1433,Customer_433,Corporate,India,Delhi,Tamil Nadu,North,Office Supplies,Accessories,34000,2,0.09,-1554
+435,CA-2019-100434,2020-03-10,2020-03-12,First Class,C1434,Customer_434,Consumer,India,Bangalore,Tamil Nadu,East,Office Supplies,Tables,87219,9,0.06,5136
+436,CA-2019-100435,2020-03-11,2020-03-13,First Class,C1435,Customer_435,Consumer,India,Hyderabad,Maharashtra,South,Technology,Chairs,81639,4,0.13,8296
+437,CA-2019-100436,2020-03-12,2020-03-14,First Class,C1436,Customer_436,Consumer,India,Kolkata,West Bengal,East,Office Supplies,Tables,46413,7,0.15,6562
+438,CA-2019-100437,2020-03-13,2020-03-15,Standard Class,C1437,Customer_437,Consumer,India,Kolkata,Tamil Nadu,West,Furniture,Accessories,47504,9,0.27,7072
+439,CA-2019-100438,2020-03-14,2020-03-16,Second Class,C1438,Customer_438,Corporate,India,Bangalore,Telangana,Central,Furniture,Binders,17812,3,0.23,5251
+440,CA-2019-100439,2020-03-15,2020-03-17,First Class,C1439,Customer_439,Corporate,India,Hyderabad,Telangana,East,Office Supplies,Storage,41361,5,0.21,10144
+441,CA-2019-100440,2020-03-16,2020-03-18,Standard Class,C1440,Customer_440,Corporate,India,Bangalore,Maharashtra,Central,Office Supplies,Storage,84032,3,0.17,13093
+442,CA-2019-100441,2020-03-17,2020-03-19,First Class,C1441,Customer_441,Consumer,India,Hyderabad,West Bengal,Central,Office Supplies,Phones,16147,7,0.1,8814
+443,CA-2019-100442,2020-03-18,2020-03-20,Standard Class,C1442,Customer_442,Consumer,India,Chennai,Telangana,North,Furniture,Binders,12175,9,0.02,12428
+444,CA-2019-100443,2020-03-19,2020-03-21,Second Class,C1443,Customer_443,Home Office,India,Hyderabad,Tamil Nadu,West,Technology,Binders,73649,5,0.08,7620
+445,CA-2019-100444,2020-03-20,2020-03-22,First Class,C1444,Customer_444,Home Office,India,Chennai,Tamil Nadu,South,Technology,Storage,30272,3,0.06,9993
+446,CA-2019-100445,2020-03-21,2020-03-23,First Class,C1445,Customer_445,Consumer,India,Kolkata,Delhi,South,Technology,Storage,52717,8,0.07,3199
+447,CA-2019-100446,2020-03-22,2020-03-24,Standard Class,C1446,Customer_446,Corporate,India,Hyderabad,West Bengal,South,Furniture,Accessories,76772,1,0.07,12224
+448,CA-2019-100447,2020-03-23,2020-03-25,Second Class,C1447,Customer_447,Consumer,India,Mumbai,Telangana,South,Furniture,Binders,17016,5,0.13,807
+449,CA-2019-100448,2020-03-24,2020-03-26,Standard Class,C1448,Customer_448,Home Office,India,Chennai,Karnataka,South,Technology,Storage,8336,5,0.11,10794
+450,CA-2019-100449,2020-03-25,2020-03-27,Standard Class,C1449,Customer_449,Home Office,India,Hyderabad,Tamil Nadu,Central,Office Supplies,Storage,82178,3,0.1,5103
+451,CA-2019-100450,2020-03-26,2020-03-28,Second Class,C1450,Customer_450,Corporate,India,Chennai,Tamil Nadu,Central,Office Supplies,Accessories,87542,7,0.26,3875
+452,CA-2019-100451,2020-03-27,2020-03-29,First Class,C1451,Customer_451,Consumer,India,Delhi,Tamil Nadu,Central,Technology,Phones,3507,5,0.06,4118
+453,CA-2019-100452,2020-03-28,2020-03-30,First Class,C1452,Customer_452,Home Office,India,Hyderabad,Delhi,West,Technology,Accessories,63159,9,0.05,9720
+454,CA-2019-100453,2020-03-29,2020-03-31,Standard Class,C1453,Customer_453,Corporate,India,Delhi,Telangana,East,Furniture,Tables,19152,1,0.02,14295
+455,CA-2019-100454,2020-03-30,2020-04-01,Second Class,C1454,Customer_454,Home Office,India,Chennai,Delhi,North,Furniture,Accessories,82596,5,0.28,5357
+456,CA-2019-100455,2020-03-31,2020-04-02,Second Class,C1455,Customer_455,Corporate,India,Mumbai,Delhi,Central,Furniture,Tables,55931,2,0.06,3914
+457,CA-2019-100456,2020-04-01,2020-04-03,First Class,C1456,Customer_456,Home Office,India,Kolkata,West Bengal,West,Technology,Binders,45370,7,0.17,1808
+458,CA-2019-100457,2020-04-02,2020-04-04,First Class,C1457,Customer_457,Home Office,India,Bangalore,Maharashtra,West,Technology,Binders,47270,8,0.11,11916
+459,CA-2019-100458,2020-04-03,2020-04-05,Standard Class,C1458,Customer_458,Consumer,India,Hyderabad,West Bengal,North,Office Supplies,Tables,11559,7,0.17,8771
+460,CA-2019-100459,2020-04-04,2020-04-06,First Class,C1459,Customer_459,Corporate,India,Chennai,Maharashtra,South,Furniture,Binders,97847,5,0.19,-1438
+461,CA-2019-100460,2020-04-05,2020-04-07,Second Class,C1460,Customer_460,Corporate,India,Mumbai,Karnataka,West,Office Supplies,Chairs,48749,2,0.25,3171
+462,CA-2019-100461,2020-04-06,2020-04-08,Standard Class,C1461,Customer_461,Home Office,India,Mumbai,West Bengal,East,Office Supplies,Phones,60719,5,0.15,-2164
+463,CA-2019-100462,2020-04-07,2020-04-09,Standard Class,C1462,Customer_462,Consumer,India,Mumbai,Telangana,East,Office Supplies,Storage,42543,9,0.1,8100
+464,CA-2019-100463,2020-04-08,2020-04-10,Second Class,C1463,Customer_463,Home Office,India,Chennai,Telangana,East,Furniture,Accessories,59262,6,0.05,3468
+465,CA-2019-100464,2020-04-09,2020-04-11,First Class,C1464,Customer_464,Home Office,India,Chennai,Telangana,West,Technology,Phones,85819,3,0.18,10965
+466,CA-2019-100465,2020-04-10,2020-04-12,First Class,C1465,Customer_465,Home Office,India,Hyderabad,Telangana,West,Furniture,Binders,85750,1,0.04,-2256
+467,CA-2019-100466,2020-04-11,2020-04-13,Second Class,C1466,Customer_466,Corporate,India,Hyderabad,Tamil Nadu,West,Furniture,Phones,70378,7,0.26,2855
+468,CA-2019-100467,2020-04-12,2020-04-14,First Class,C1467,Customer_467,Consumer,India,Mumbai,Karnataka,West,Furniture,Chairs,55265,7,0.01,8694
+469,CA-2019-100468,2020-04-13,2020-04-15,First Class,C1468,Customer_468,Home Office,India,Mumbai,Tamil Nadu,East,Office Supplies,Chairs,10067,3,0.25,-2323
+470,CA-2019-100469,2020-04-14,2020-04-16,Standard Class,C1469,Customer_469,Home Office,India,Hyderabad,Maharashtra,North,Office Supplies,Accessories,51127,3,0.07,4462
+471,CA-2019-100470,2020-04-15,2020-04-17,First Class,C1470,Customer_470,Home Office,India,Chennai,Delhi,North,Office Supplies,Binders,71026,7,0.15,-3250
+472,CA-2019-100471,2020-04-16,2020-04-18,First Class,C1471,Customer_471,Corporate,India,Kolkata,Maharashtra,West,Technology,Binders,32061,2,0.22,-3798
+473,CA-2019-100472,2020-04-17,2020-04-19,Second Class,C1472,Customer_472,Home Office,India,Chennai,West Bengal,East,Technology,Chairs,64850,8,0.24,9087
+474,CA-2019-100473,2020-04-18,2020-04-20,Second Class,C1473,Customer_473,Corporate,India,Delhi,Telangana,North,Technology,Tables,57617,6,0.12,3392
+475,CA-2019-100474,2020-04-19,2020-04-21,Second Class,C1474,Customer_474,Corporate,India,Mumbai,Karnataka,East,Technology,Phones,48665,9,0.15,8113
+476,CA-2019-100475,2020-04-20,2020-04-22,Second Class,C1475,Customer_475,Corporate,India,Kolkata,Telangana,West,Furniture,Chairs,11169,9,0.01,14481
+477,CA-2019-100476,2020-04-21,2020-04-23,Second Class,C1476,Customer_476,Corporate,India,Bangalore,Karnataka,West,Office Supplies,Phones,37785,4,0.1,5366
+478,CA-2019-100477,2020-04-22,2020-04-24,Second Class,C1477,Customer_477,Corporate,India,Chennai,Karnataka,Central,Office Supplies,Accessories,33240,5,0.08,14027
+479,CA-2019-100478,2020-04-23,2020-04-25,Standard Class,C1478,Customer_478,Consumer,India,Mumbai,Maharashtra,West,Furniture,Chairs,97580,8,0.12,5776
+480,CA-2019-100479,2020-04-24,2020-04-26,First Class,C1479,Customer_479,Corporate,India,Chennai,West Bengal,East,Furniture,Storage,50828,5,0.09,14386
+481,CA-2019-100480,2020-04-25,2020-04-27,Standard Class,C1480,Customer_480,Corporate,India,Bangalore,Delhi,West,Office Supplies,Accessories,49274,6,0.05,151
+482,CA-2019-100481,2020-04-26,2020-04-28,First Class,C1481,Customer_481,Home Office,India,Chennai,Karnataka,South,Office Supplies,Tables,87403,3,0.28,1334
+483,CA-2019-100482,2020-04-27,2020-04-29,Second Class,C1482,Customer_482,Consumer,India,Kolkata,Delhi,Central,Technology,Tables,11800,7,0.13,-287
+484,CA-2019-100483,2020-04-28,2020-04-30,First Class,C1483,Customer_483,Consumer,India,Bangalore,Karnataka,West,Technology,Binders,71488,9,0.19,14779
+485,CA-2019-100484,2020-04-29,2020-05-01,Standard Class,C1484,Customer_484,Home Office,India,Delhi,Karnataka,West,Furniture,Accessories,36996,6,0.28,7145
+486,CA-2019-100485,2020-04-30,2020-05-02,First Class,C1485,Customer_485,Corporate,India,Delhi,Maharashtra,Central,Office Supplies,Chairs,81674,7,0.17,13038
+487,CA-2019-100486,2020-05-01,2020-05-03,First Class,C1486,Customer_486,Consumer,India,Mumbai,Tamil Nadu,South,Office Supplies,Phones,26323,6,0.04,10468
+488,CA-2019-100487,2020-05-02,2020-05-04,Second Class,C1487,Customer_487,Corporate,India,Delhi,Karnataka,Central,Technology,Phones,73520,4,0.24,6529
+489,CA-2019-100488,2020-05-03,2020-05-05,Standard Class,C1488,Customer_488,Home Office,India,Chennai,Tamil Nadu,East,Technology,Accessories,69730,5,0.23,10293
+490,CA-2019-100489,2020-05-04,2020-05-06,Second Class,C1489,Customer_489,Consumer,India,Kolkata,Maharashtra,East,Office Supplies,Chairs,10528,6,0.12,13047
+491,CA-2019-100490,2020-05-05,2020-05-07,Second Class,C1490,Customer_490,Corporate,India,Delhi,Karnataka,South,Furniture,Binders,42765,3,0.16,-3291
+492,CA-2019-100491,2020-05-06,2020-05-08,Second Class,C1491,Customer_491,Consumer,India,Mumbai,Telangana,West,Technology,Tables,28882,8,0.13,-4208
+493,CA-2019-100492,2020-05-07,2020-05-09,First Class,C1492,Customer_492,Consumer,India,Chennai,West Bengal,Central,Office Supplies,Tables,60103,7,0.07,-4753
+494,CA-2019-100493,2020-05-08,2020-05-10,First Class,C1493,Customer_493,Corporate,India,Mumbai,Karnataka,North,Furniture,Binders,98579,3,0.23,13979
+495,CA-2019-100494,2020-05-09,2020-05-11,Standard Class,C1494,Customer_494,Corporate,India,Mumbai,Karnataka,South,Office Supplies,Storage,36504,4,0.22,8222
+496,CA-2019-100495,2020-05-10,2020-05-12,First Class,C1495,Customer_495,Consumer,India,Kolkata,West Bengal,Central,Office Supplies,Chairs,4844,9,0.19,-2084
+497,CA-2019-100496,2020-05-11,2020-05-13,First Class,C1496,Customer_496,Home Office,India,Hyderabad,West Bengal,Central,Office Supplies,Phones,48014,9,0.14,-4419
+498,CA-2019-100497,2020-05-12,2020-05-14,Standard Class,C1497,Customer_497,Consumer,India,Kolkata,Karnataka,South,Furniture,Phones,87223,4,0.14,6518
+499,CA-2019-100498,2020-05-13,2020-05-15,Second Class,C1498,Customer_498,Home Office,India,Mumbai,Delhi,North,Furniture,Storage,36061,1,0.09,-3794
+500,CA-2019-100499,2020-05-14,2020-05-16,Standard Class,C1499,Customer_499,Consumer,India,Mumbai,Maharashtra,East,Office Supplies,Storage,60143,9,0.08,-2151
+501,CA-2019-100500,2020-05-15,2020-05-17,Standard Class,C1500,Customer_500,Corporate,India,Delhi,Telangana,East,Office Supplies,Phones,94878,7,0.25,9023
+502,CA-2019-100501,2020-05-16,2020-05-18,First Class,C1501,Customer_501,Home Office,India,Delhi,Delhi,West,Furniture,Chairs,12992,8,0.26,-346
+503,CA-2019-100502,2020-05-17,2020-05-19,Standard Class,C1502,Customer_502,Home Office,India,Bangalore,Telangana,West,Office Supplies,Chairs,73416,5,0.0,7765
+504,CA-2019-100503,2020-05-18,2020-05-20,Standard Class,C1503,Customer_503,Consumer,India,Hyderabad,Karnataka,East,Office Supplies,Accessories,78113,1,0.22,4306
+505,CA-2019-100504,2020-05-19,2020-05-21,First Class,C1504,Customer_504,Consumer,India,Kolkata,Telangana,North,Furniture,Accessories,92582,2,0.1,9520
+506,CA-2019-100505,2020-05-20,2020-05-22,Standard Class,C1505,Customer_505,Home Office,India,Hyderabad,Tamil Nadu,South,Technology,Binders,19171,7,0.28,2563
+507,CA-2019-100506,2020-05-21,2020-05-23,Second Class,C1506,Customer_506,Corporate,India,Delhi,West Bengal,Central,Furniture,Binders,91328,3,0.07,-3299
+508,CA-2019-100507,2020-05-22,2020-05-24,First Class,C1507,Customer_507,Home Office,India,Mumbai,Telangana,West,Technology,Phones,73916,5,0.1,6488
+509,CA-2019-100508,2020-05-23,2020-05-25,Second Class,C1508,Customer_508,Home Office,India,Delhi,Telangana,East,Technology,Chairs,16620,5,0.22,14992
+510,CA-2019-100509,2020-05-24,2020-05-26,Standard Class,C1509,Customer_509,Corporate,India,Bangalore,West Bengal,Central,Furniture,Accessories,72733,1,0.02,10878
+511,CA-2019-100510,2020-05-25,2020-05-27,Second Class,C1510,Customer_510,Corporate,India,Delhi,Tamil Nadu,South,Technology,Phones,42118,3,0.21,8819
+512,CA-2019-100511,2020-05-26,2020-05-28,Second Class,C1511,Customer_511,Consumer,India,Mumbai,Maharashtra,South,Office Supplies,Storage,26902,1,0.2,-4373
+513,CA-2019-100512,2020-05-27,2020-05-29,First Class,C1512,Customer_512,Consumer,India,Delhi,Telangana,West,Furniture,Accessories,74748,4,0.09,11049
+514,CA-2019-100513,2020-05-28,2020-05-30,Second Class,C1513,Customer_513,Consumer,India,Delhi,Maharashtra,West,Technology,Chairs,80329,6,0.21,-2125
+515,CA-2019-100514,2020-05-29,2020-05-31,Second Class,C1514,Customer_514,Corporate,India,Kolkata,Karnataka,North,Technology,Chairs,27163,7,0.27,10700
+516,CA-2019-100515,2020-05-30,2020-06-01,Second Class,C1515,Customer_515,Home Office,India,Kolkata,Karnataka,South,Furniture,Binders,41837,5,0.24,7897
+517,CA-2019-100516,2020-05-31,2020-06-02,Standard Class,C1516,Customer_516,Corporate,India,Bangalore,West Bengal,East,Furniture,Storage,84004,8,0.16,8966
+518,CA-2019-100517,2020-06-01,2020-06-03,First Class,C1517,Customer_517,Consumer,India,Bangalore,Tamil Nadu,South,Office Supplies,Chairs,38294,6,0.04,10466
+519,CA-2019-100518,2020-06-02,2020-06-04,Second Class,C1518,Customer_518,Home Office,India,Delhi,Tamil Nadu,South,Technology,Chairs,5568,7,0.27,712
+520,CA-2019-100519,2020-06-03,2020-06-05,Second Class,C1519,Customer_519,Consumer,India,Kolkata,Delhi,North,Furniture,Storage,87409,8,0.15,13166
+521,CA-2019-100520,2020-06-04,2020-06-06,First Class,C1520,Customer_520,Home Office,India,Kolkata,Maharashtra,South,Technology,Storage,63513,8,0.12,6845
+522,CA-2019-100521,2020-06-05,2020-06-07,Second Class,C1521,Customer_521,Corporate,India,Delhi,Telangana,East,Technology,Storage,39673,5,0.16,12848
+523,CA-2019-100522,2020-06-06,2020-06-08,Standard Class,C1522,Customer_522,Consumer,India,Hyderabad,Maharashtra,North,Technology,Phones,67402,1,0.06,-1458
+524,CA-2019-100523,2020-06-07,2020-06-09,First Class,C1523,Customer_523,Corporate,India,Kolkata,Karnataka,South,Furniture,Chairs,15222,5,0.1,-903
+525,CA-2019-100524,2020-06-08,2020-06-10,Second Class,C1524,Customer_524,Corporate,India,Chennai,Karnataka,West,Office Supplies,Tables,32938,8,0.22,7168
+526,CA-2019-100525,2020-06-09,2020-06-11,Standard Class,C1525,Customer_525,Corporate,India,Mumbai,Maharashtra,Central,Technology,Phones,54351,7,0.17,10818
+527,CA-2019-100526,2020-06-10,2020-06-12,Second Class,C1526,Customer_526,Home Office,India,Hyderabad,Delhi,South,Furniture,Storage,80241,4,0.23,-4153
+528,CA-2019-100527,2020-06-11,2020-06-13,Standard Class,C1527,Customer_527,Corporate,India,Chennai,Karnataka,East,Technology,Storage,11682,8,0.23,4023
+529,CA-2019-100528,2020-06-12,2020-06-14,Second Class,C1528,Customer_528,Corporate,India,Chennai,Karnataka,East,Office Supplies,Binders,64547,4,0.23,7476
+530,CA-2019-100529,2020-06-13,2020-06-15,Standard Class,C1529,Customer_529,Home Office,India,Chennai,Telangana,West,Technology,Phones,32221,9,0.04,-2370
+531,CA-2019-100530,2020-06-14,2020-06-16,Second Class,C1530,Customer_530,Corporate,India,Kolkata,Delhi,South,Office Supplies,Phones,56087,4,0.2,3791
+532,CA-2019-100531,2020-06-15,2020-06-17,Standard Class,C1531,Customer_531,Corporate,India,Delhi,Telangana,South,Furniture,Chairs,96958,5,0.14,14188
+533,CA-2019-100532,2020-06-16,2020-06-18,Standard Class,C1532,Customer_532,Corporate,India,Hyderabad,Telangana,South,Furniture,Phones,79240,9,0.02,-797
+534,CA-2019-100533,2020-06-17,2020-06-19,Standard Class,C1533,Customer_533,Home Office,India,Hyderabad,West Bengal,East,Furniture,Accessories,92496,9,0.25,4620
+535,CA-2019-100534,2020-06-18,2020-06-20,Standard Class,C1534,Customer_534,Home Office,India,Hyderabad,Maharashtra,North,Technology,Tables,49617,2,0.07,13408
+536,CA-2019-100535,2020-06-19,2020-06-21,First Class,C1535,Customer_535,Consumer,India,Bangalore,Tamil Nadu,North,Office Supplies,Storage,39197,3,0.0,6560
+537,CA-2019-100536,2020-06-20,2020-06-22,Standard Class,C1536,Customer_536,Corporate,India,Mumbai,Tamil Nadu,West,Technology,Accessories,1388,6,0.19,2629
+538,CA-2019-100537,2020-06-21,2020-06-23,Standard Class,C1537,Customer_537,Home Office,India,Mumbai,Tamil Nadu,East,Office Supplies,Binders,18949,6,0.05,-4053
+539,CA-2019-100538,2020-06-22,2020-06-24,Standard Class,C1538,Customer_538,Corporate,India,Chennai,Tamil Nadu,Central,Furniture,Storage,92301,9,0.02,12786
+540,CA-2019-100539,2020-06-23,2020-06-25,Standard Class,C1539,Customer_539,Home Office,India,Bangalore,Tamil Nadu,West,Technology,Tables,71882,8,0.28,10332
+541,CA-2019-100540,2020-06-24,2020-06-26,First Class,C1540,Customer_540,Home Office,India,Delhi,West Bengal,North,Furniture,Chairs,73943,6,0.04,478
+542,CA-2019-100541,2020-06-25,2020-06-27,Second Class,C1541,Customer_541,Home Office,India,Bangalore,Maharashtra,Central,Furniture,Tables,54350,6,0.16,1104
+543,CA-2019-100542,2020-06-26,2020-06-28,First Class,C1542,Customer_542,Consumer,India,Bangalore,Karnataka,West,Office Supplies,Chairs,89853,7,0.11,13930
+544,CA-2019-100543,2020-06-27,2020-06-29,Standard Class,C1543,Customer_543,Corporate,India,Mumbai,Tamil Nadu,West,Office Supplies,Phones,8830,7,0.01,1390
+545,CA-2019-100544,2020-06-28,2020-06-30,First Class,C1544,Customer_544,Home Office,India,Kolkata,Delhi,East,Office Supplies,Chairs,24350,2,0.09,14694
+546,CA-2019-100545,2020-06-29,2020-07-01,First Class,C1545,Customer_545,Corporate,India,Chennai,Tamil Nadu,South,Technology,Binders,93478,9,0.11,3981
+547,CA-2019-100546,2020-06-30,2020-07-02,Standard Class,C1546,Customer_546,Home Office,India,Kolkata,West Bengal,North,Furniture,Accessories,85338,8,0.15,13551
+548,CA-2019-100547,2020-07-01,2020-07-03,Second Class,C1547,Customer_547,Corporate,India,Hyderabad,Maharashtra,North,Technology,Tables,55275,6,0.21,-4348
+549,CA-2019-100548,2020-07-02,2020-07-04,Standard Class,C1548,Customer_548,Corporate,India,Mumbai,Delhi,South,Office Supplies,Accessories,91898,6,0.3,-3261
+550,CA-2019-100549,2020-07-03,2020-07-05,Standard Class,C1549,Customer_549,Home Office,India,Bangalore,Tamil Nadu,Central,Office Supplies,Storage,29613,6,0.16,5602
+551,CA-2019-100550,2020-07-04,2020-07-06,Second Class,C1550,Customer_550,Corporate,India,Chennai,West Bengal,Central,Office Supplies,Storage,18449,2,0.28,8072
+552,CA-2019-100551,2020-07-05,2020-07-07,Second Class,C1551,Customer_551,Consumer,India,Delhi,Tamil Nadu,Central,Furniture,Accessories,8714,3,0.16,14753
+553,CA-2019-100552,2020-07-06,2020-07-08,Standard Class,C1552,Customer_552,Consumer,India,Delhi,Tamil Nadu,South,Furniture,Storage,78171,3,0.18,4165
+554,CA-2019-100553,2020-07-07,2020-07-09,Second Class,C1553,Customer_553,Corporate,India,Bangalore,Delhi,East,Office Supplies,Accessories,72516,9,0.04,13983
+555,CA-2019-100554,2020-07-08,2020-07-10,Standard Class,C1554,Customer_554,Corporate,India,Kolkata,West Bengal,East,Furniture,Storage,14088,1,0.17,14541
+556,CA-2019-100555,2020-07-09,2020-07-11,Second Class,C1555,Customer_555,Home Office,India,Kolkata,Maharashtra,West,Furniture,Accessories,80389,2,0.08,6503
+557,CA-2019-100556,2020-07-10,2020-07-12,Standard Class,C1556,Customer_556,Home Office,India,Chennai,West Bengal,North,Technology,Phones,69832,3,0.08,11264
+558,CA-2019-100557,2020-07-11,2020-07-13,First Class,C1557,Customer_557,Corporate,India,Hyderabad,Maharashtra,South,Technology,Binders,69859,2,0.13,1713
+559,CA-2019-100558,2020-07-12,2020-07-14,Second Class,C1558,Customer_558,Corporate,India,Mumbai,Maharashtra,East,Office Supplies,Storage,55602,6,0.2,5381
+560,CA-2019-100559,2020-07-13,2020-07-15,Second Class,C1559,Customer_559,Corporate,India,Kolkata,Maharashtra,North,Office Supplies,Binders,17521,8,0.19,2159
+561,CA-2019-100560,2020-07-14,2020-07-16,Standard Class,C1560,Customer_560,Corporate,India,Delhi,Maharashtra,Central,Furniture,Chairs,85373,2,0.09,4241
+562,CA-2019-100561,2020-07-15,2020-07-17,Standard Class,C1561,Customer_561,Consumer,India,Delhi,West Bengal,South,Technology,Chairs,99621,6,0.01,8671
+563,CA-2019-100562,2020-07-16,2020-07-18,First Class,C1562,Customer_562,Corporate,India,Delhi,Delhi,North,Technology,Chairs,89634,3,0.07,11390
+564,CA-2019-100563,2020-07-17,2020-07-19,Standard Class,C1563,Customer_563,Home Office,India,Hyderabad,Maharashtra,East,Office Supplies,Binders,4767,9,0.14,-1034
+565,CA-2019-100564,2020-07-18,2020-07-20,Second Class,C1564,Customer_564,Consumer,India,Kolkata,Karnataka,Central,Technology,Binders,25675,8,0.27,-3680
+566,CA-2019-100565,2020-07-19,2020-07-21,Standard Class,C1565,Customer_565,Corporate,India,Bangalore,Maharashtra,West,Furniture,Binders,72545,7,0.18,12113
+567,CA-2019-100566,2020-07-20,2020-07-22,First Class,C1566,Customer_566,Home Office,India,Kolkata,Karnataka,West,Technology,Chairs,74982,5,0.26,8423
+568,CA-2019-100567,2020-07-21,2020-07-23,Second Class,C1567,Customer_567,Consumer,India,Kolkata,Tamil Nadu,West,Technology,Phones,43844,1,0.18,2712
+569,CA-2019-100568,2020-07-22,2020-07-24,Standard Class,C1568,Customer_568,Corporate,India,Chennai,Maharashtra,East,Office Supplies,Storage,27032,7,0.13,14416
+570,CA-2019-100569,2020-07-23,2020-07-25,First Class,C1569,Customer_569,Corporate,India,Mumbai,Karnataka,South,Technology,Storage,37138,2,0.1,9762
+571,CA-2019-100570,2020-07-24,2020-07-26,Standard Class,C1570,Customer_570,Corporate,India,Hyderabad,Maharashtra,North,Office Supplies,Accessories,31044,6,0.29,-1516
+572,CA-2019-100571,2020-07-25,2020-07-27,Second Class,C1571,Customer_571,Corporate,India,Kolkata,West Bengal,East,Office Supplies,Storage,61997,4,0.14,12315
+573,CA-2019-100572,2020-07-26,2020-07-28,Standard Class,C1572,Customer_572,Consumer,India,Kolkata,Delhi,North,Technology,Binders,11052,4,0.11,-485
+574,CA-2019-100573,2020-07-27,2020-07-29,Second Class,C1573,Customer_573,Home Office,India,Mumbai,Tamil Nadu,East,Office Supplies,Binders,30232,2,0.27,13634
+575,CA-2019-100574,2020-07-28,2020-07-30,First Class,C1574,Customer_574,Corporate,India,Delhi,Delhi,Central,Furniture,Tables,86232,5,0.24,-2966
+576,CA-2019-100575,2020-07-29,2020-07-31,First Class,C1575,Customer_575,Consumer,India,Hyderabad,Delhi,East,Office Supplies,Binders,49320,3,0.18,7007
+577,CA-2019-100576,2020-07-30,2020-08-01,Second Class,C1576,Customer_576,Consumer,India,Mumbai,West Bengal,West,Office Supplies,Accessories,67425,7,0.17,-209
+578,CA-2019-100577,2020-07-31,2020-08-02,First Class,C1577,Customer_577,Home Office,India,Kolkata,Telangana,South,Technology,Storage,92312,6,0.15,-3127
+579,CA-2019-100578,2020-08-01,2020-08-03,Standard Class,C1578,Customer_578,Consumer,India,Bangalore,Karnataka,North,Technology,Chairs,89959,6,0.03,2932
+580,CA-2019-100579,2020-08-02,2020-08-04,First Class,C1579,Customer_579,Consumer,India,Chennai,Tamil Nadu,Central,Office Supplies,Tables,54128,3,0.21,-2666
+581,CA-2019-100580,2020-08-03,2020-08-05,Second Class,C1580,Customer_580,Home Office,India,Chennai,Delhi,West,Office Supplies,Accessories,19663,1,0.11,10086
+582,CA-2019-100581,2020-08-04,2020-08-06,Standard Class,C1581,Customer_581,Consumer,India,Mumbai,Maharashtra,Central,Office Supplies,Storage,58176,7,0.01,14172
+583,CA-2019-100582,2020-08-05,2020-08-07,First Class,C1582,Customer_582,Consumer,India,Mumbai,Telangana,North,Furniture,Phones,37892,7,0.22,12595
+584,CA-2019-100583,2020-08-06,2020-08-08,Standard Class,C1583,Customer_583,Home Office,India,Delhi,Karnataka,East,Technology,Accessories,51233,5,0.04,-3626
+585,CA-2019-100584,2020-08-07,2020-08-09,First Class,C1584,Customer_584,Consumer,India,Chennai,Tamil Nadu,South,Furniture,Binders,12820,2,0.24,4344
+586,CA-2019-100585,2020-08-08,2020-08-10,First Class,C1585,Customer_585,Home Office,India,Mumbai,Delhi,West,Technology,Chairs,33619,1,0.08,5896
+587,CA-2019-100586,2020-08-09,2020-08-11,Second Class,C1586,Customer_586,Corporate,India,Hyderabad,Telangana,South,Technology,Accessories,90766,6,0.18,10942
+588,CA-2019-100587,2020-08-10,2020-08-12,First Class,C1587,Customer_587,Corporate,India,Kolkata,Delhi,North,Furniture,Tables,93228,2,0.17,2751
+589,CA-2019-100588,2020-08-11,2020-08-13,Second Class,C1588,Customer_588,Corporate,India,Kolkata,Karnataka,Central,Furniture,Accessories,81474,8,0.05,14287
+590,CA-2019-100589,2020-08-12,2020-08-14,First Class,C1589,Customer_589,Corporate,India,Bangalore,Maharashtra,South,Technology,Tables,48256,4,0.13,-4195
+591,CA-2019-100590,2020-08-13,2020-08-15,Standard Class,C1590,Customer_590,Consumer,India,Hyderabad,Delhi,Central,Technology,Tables,25857,4,0.25,7388
+592,CA-2019-100591,2020-08-14,2020-08-16,First Class,C1591,Customer_591,Corporate,India,Bangalore,West Bengal,South,Furniture,Accessories,60318,5,0.29,-3144
+593,CA-2019-100592,2020-08-15,2020-08-17,Standard Class,C1592,Customer_592,Home Office,India,Hyderabad,West Bengal,North,Furniture,Tables,62492,6,0.01,1546
+594,CA-2019-100593,2020-08-16,2020-08-18,Second Class,C1593,Customer_593,Home Office,India,Mumbai,Telangana,Central,Technology,Chairs,74943,4,0.04,4800
+595,CA-2019-100594,2020-08-17,2020-08-19,First Class,C1594,Customer_594,Home Office,India,Delhi,Karnataka,South,Furniture,Binders,70936,9,0.19,3070
+596,CA-2019-100595,2020-08-18,2020-08-20,Standard Class,C1595,Customer_595,Home Office,India,Delhi,Tamil Nadu,South,Office Supplies,Phones,1831,2,0.0,-3256
+597,CA-2019-100596,2020-08-19,2020-08-21,First Class,C1596,Customer_596,Corporate,India,Delhi,Karnataka,North,Technology,Accessories,51707,9,0.23,1306
+598,CA-2019-100597,2020-08-20,2020-08-22,Standard Class,C1597,Customer_597,Home Office,India,Hyderabad,Telangana,Central,Furniture,Tables,81700,7,0.17,2946
+599,CA-2019-100598,2020-08-21,2020-08-23,First Class,C1598,Customer_598,Corporate,India,Delhi,Karnataka,South,Office Supplies,Binders,90739,2,0.2,1976
+600,CA-2019-100599,2020-08-22,2020-08-24,Standard Class,C1599,Customer_599,Home Office,India,Chennai,Tamil Nadu,West,Technology,Tables,98498,4,0.19,-2510
+601,CA-2019-100600,2020-08-23,2020-08-25,Standard Class,C1600,Customer_600,Home Office,India,Hyderabad,Tamil Nadu,North,Technology,Binders,51473,1,0.18,-422
+602,CA-2019-100601,2020-08-24,2020-08-26,First Class,C1601,Customer_601,Corporate,India,Hyderabad,Tamil Nadu,South,Furniture,Accessories,67601,4,0.03,10875
+603,CA-2019-100602,2020-08-25,2020-08-27,First Class,C1602,Customer_602,Corporate,India,Delhi,Maharashtra,North,Office Supplies,Tables,58094,7,0.07,832
+604,CA-2019-100603,2020-08-26,2020-08-28,Standard Class,C1603,Customer_603,Consumer,India,Bangalore,Delhi,East,Furniture,Storage,11381,5,0.14,3
+605,CA-2019-100604,2020-08-27,2020-08-29,Second Class,C1604,Customer_604,Consumer,India,Hyderabad,Karnataka,South,Furniture,Phones,1627,9,0.1,-3973
+606,CA-2019-100605,2020-08-28,2020-08-30,Second Class,C1605,Customer_605,Consumer,India,Bangalore,West Bengal,West,Office Supplies,Phones,4202,8,0.23,-2066
+607,CA-2019-100606,2020-08-29,2020-08-31,Second Class,C1606,Customer_606,Home Office,India,Hyderabad,Tamil Nadu,East,Furniture,Accessories,79637,1,0.2,2120
+608,CA-2019-100607,2020-08-30,2020-09-01,Second Class,C1607,Customer_607,Home Office,India,Chennai,Tamil Nadu,North,Technology,Storage,78341,6,0.09,3533
+609,CA-2019-100608,2020-08-31,2020-09-02,First Class,C1608,Customer_608,Home Office,India,Mumbai,Tamil Nadu,Central,Office Supplies,Storage,55512,3,0.29,-2985
+610,CA-2019-100609,2020-09-01,2020-09-03,Standard Class,C1609,Customer_609,Consumer,India,Kolkata,Delhi,Central,Furniture,Tables,5575,7,0.19,4240
+611,CA-2019-100610,2020-09-02,2020-09-04,Second Class,C1610,Customer_610,Consumer,India,Bangalore,West Bengal,North,Furniture,Accessories,44575,6,0.25,10716
+612,CA-2019-100611,2020-09-03,2020-09-05,Second Class,C1611,Customer_611,Consumer,India,Bangalore,Telangana,Central,Furniture,Binders,46368,7,0.27,2803
+613,CA-2019-100612,2020-09-04,2020-09-06,Second Class,C1612,Customer_612,Home Office,India,Hyderabad,Telangana,Central,Technology,Storage,18254,2,0.06,4041
+614,CA-2019-100613,2020-09-05,2020-09-07,Second Class,C1613,Customer_613,Corporate,India,Chennai,Karnataka,West,Technology,Accessories,53091,5,0.12,6806
+615,CA-2019-100614,2020-09-06,2020-09-08,Standard Class,C1614,Customer_614,Consumer,India,Bangalore,Delhi,East,Office Supplies,Phones,15164,6,0.02,4254
+616,CA-2019-100615,2020-09-07,2020-09-09,First Class,C1615,Customer_615,Corporate,India,Kolkata,Maharashtra,South,Office Supplies,Chairs,55552,7,0.04,13083
+617,CA-2019-100616,2020-09-08,2020-09-10,Standard Class,C1616,Customer_616,Home Office,India,Chennai,Telangana,East,Technology,Tables,3012,9,0.18,11029
+618,CA-2019-100617,2020-09-09,2020-09-11,Second Class,C1617,Customer_617,Consumer,India,Delhi,Telangana,North,Office Supplies,Storage,59510,4,0.16,-149
+619,CA-2019-100618,2020-09-10,2020-09-12,Second Class,C1618,Customer_618,Home Office,India,Delhi,West Bengal,West,Technology,Chairs,50301,2,0.13,8798
+620,CA-2019-100619,2020-09-11,2020-09-13,Second Class,C1619,Customer_619,Corporate,India,Delhi,West Bengal,North,Technology,Phones,63297,1,0.22,13079
+621,CA-2019-100620,2020-09-12,2020-09-14,Second Class,C1620,Customer_620,Home Office,India,Kolkata,Maharashtra,East,Furniture,Chairs,62396,2,0.08,4724
+622,CA-2019-100621,2020-09-13,2020-09-15,Standard Class,C1621,Customer_621,Home Office,India,Mumbai,Karnataka,West,Office Supplies,Storage,43167,2,0.12,582
+623,CA-2019-100622,2020-09-14,2020-09-16,First Class,C1622,Customer_622,Consumer,India,Bangalore,West Bengal,West,Furniture,Binders,13540,7,0.28,12780
+624,CA-2019-100623,2020-09-15,2020-09-17,Second Class,C1623,Customer_623,Corporate,India,Kolkata,Tamil Nadu,East,Technology,Chairs,2248,7,0.17,563
+625,CA-2019-100624,2020-09-16,2020-09-18,Standard Class,C1624,Customer_624,Consumer,India,Mumbai,Karnataka,South,Office Supplies,Accessories,70608,8,0.2,13536
+626,CA-2019-100625,2020-09-17,2020-09-19,Second Class,C1625,Customer_625,Home Office,India,Chennai,Telangana,East,Furniture,Phones,2164,6,0.22,-216
+627,CA-2019-100626,2020-09-18,2020-09-20,Second Class,C1626,Customer_626,Home Office,India,Kolkata,Telangana,West,Technology,Tables,7241,4,0.13,9754
+628,CA-2019-100627,2020-09-19,2020-09-21,Second Class,C1627,Customer_627,Corporate,India,Chennai,Delhi,West,Technology,Phones,62767,2,0.13,2003
+629,CA-2019-100628,2020-09-20,2020-09-22,Standard Class,C1628,Customer_628,Home Office,India,Mumbai,Maharashtra,South,Furniture,Storage,51825,2,0.14,-2006
+630,CA-2019-100629,2020-09-21,2020-09-23,First Class,C1629,Customer_629,Consumer,India,Kolkata,Tamil Nadu,South,Furniture,Accessories,89920,1,0.26,3996
+631,CA-2019-100630,2020-09-22,2020-09-24,Standard Class,C1630,Customer_630,Corporate,India,Bangalore,Tamil Nadu,North,Furniture,Phones,65142,9,0.11,13283
+632,CA-2019-100631,2020-09-23,2020-09-25,Standard Class,C1631,Customer_631,Home Office,India,Mumbai,Tamil Nadu,North,Office Supplies,Chairs,60479,4,0.27,11751
+633,CA-2019-100632,2020-09-24,2020-09-26,Standard Class,C1632,Customer_632,Consumer,India,Bangalore,Delhi,West,Office Supplies,Chairs,1357,2,0.01,12780
+634,CA-2019-100633,2020-09-25,2020-09-27,Standard Class,C1633,Customer_633,Consumer,India,Chennai,Tamil Nadu,North,Furniture,Binders,72557,6,0.08,10651
+635,CA-2019-100634,2020-09-26,2020-09-28,Standard Class,C1634,Customer_634,Corporate,India,Bangalore,West Bengal,South,Furniture,Accessories,55574,1,0.27,-3229
+636,CA-2019-100635,2020-09-27,2020-09-29,First Class,C1635,Customer_635,Home Office,India,Kolkata,Tamil Nadu,North,Technology,Accessories,88273,3,0.28,7149
+637,CA-2019-100636,2020-09-28,2020-09-30,Second Class,C1636,Customer_636,Consumer,India,Kolkata,Karnataka,North,Office Supplies,Tables,30422,2,0.06,12585
+638,CA-2019-100637,2020-09-29,2020-10-01,Second Class,C1637,Customer_637,Corporate,India,Delhi,West Bengal,West,Furniture,Tables,60012,5,0.07,14242
+639,CA-2019-100638,2020-09-30,2020-10-02,Standard Class,C1638,Customer_638,Consumer,India,Hyderabad,Tamil Nadu,East,Office Supplies,Tables,54516,5,0.23,-2260
+640,CA-2019-100639,2020-10-01,2020-10-03,Standard Class,C1639,Customer_639,Home Office,India,Bangalore,Telangana,East,Office Supplies,Storage,34112,2,0.11,2759
+641,CA-2019-100640,2020-10-02,2020-10-04,Standard Class,C1640,Customer_640,Consumer,India,Delhi,Delhi,Central,Office Supplies,Accessories,31158,1,0.06,12343
+642,CA-2019-100641,2020-10-03,2020-10-05,Second Class,C1641,Customer_641,Home Office,India,Mumbai,Tamil Nadu,Central,Technology,Binders,9887,1,0.07,12482
+643,CA-2019-100642,2020-10-04,2020-10-06,Second Class,C1642,Customer_642,Consumer,India,Chennai,Delhi,West,Furniture,Tables,19510,3,0.09,9927
+644,CA-2019-100643,2020-10-05,2020-10-07,Second Class,C1643,Customer_643,Home Office,India,Mumbai,West Bengal,West,Furniture,Chairs,56646,5,0.25,14728
+645,CA-2019-100644,2020-10-06,2020-10-08,Standard Class,C1644,Customer_644,Consumer,India,Hyderabad,West Bengal,East,Furniture,Tables,26609,9,0.14,-4457
+646,CA-2019-100645,2020-10-07,2020-10-09,Standard Class,C1645,Customer_645,Consumer,India,Chennai,West Bengal,West,Technology,Tables,67213,2,0.04,3363
+647,CA-2019-100646,2020-10-08,2020-10-10,Second Class,C1646,Customer_646,Corporate,India,Hyderabad,West Bengal,South,Technology,Accessories,55529,7,0.11,-2883
+648,CA-2019-100647,2020-10-09,2020-10-11,Standard Class,C1647,Customer_647,Home Office,India,Bangalore,Delhi,West,Technology,Phones,88987,4,0.1,-582
+649,CA-2019-100648,2020-10-10,2020-10-12,First Class,C1648,Customer_648,Consumer,India,Kolkata,Karnataka,North,Furniture,Phones,48552,3,0.02,-4195
+650,CA-2019-100649,2020-10-11,2020-10-13,Second Class,C1649,Customer_649,Corporate,India,Bangalore,Delhi,West,Office Supplies,Chairs,82647,3,0.25,13344
+651,CA-2019-100650,2020-10-12,2020-10-14,Second Class,C1650,Customer_650,Consumer,India,Chennai,Delhi,East,Technology,Storage,95194,9,0.22,-647
+652,CA-2019-100651,2020-10-13,2020-10-15,Standard Class,C1651,Customer_651,Corporate,India,Delhi,Tamil Nadu,South,Office Supplies,Tables,93698,8,0.13,9439
+653,CA-2019-100652,2020-10-14,2020-10-16,First Class,C1652,Customer_652,Consumer,India,Chennai,Tamil Nadu,Central,Technology,Chairs,4467,7,0.21,6012
+654,CA-2019-100653,2020-10-15,2020-10-17,Second Class,C1653,Customer_653,Corporate,India,Delhi,Delhi,South,Technology,Storage,92943,9,0.1,9882
+655,CA-2019-100654,2020-10-16,2020-10-18,First Class,C1654,Customer_654,Home Office,India,Mumbai,Maharashtra,South,Technology,Chairs,20625,9,0.28,13145
+656,CA-2019-100655,2020-10-17,2020-10-19,First Class,C1655,Customer_655,Consumer,India,Kolkata,Karnataka,North,Furniture,Tables,21589,9,0.15,1134
+657,CA-2019-100656,2020-10-18,2020-10-20,Standard Class,C1656,Customer_656,Home Office,India,Mumbai,West Bengal,South,Technology,Chairs,23835,7,0.03,6188
+658,CA-2019-100657,2020-10-19,2020-10-21,Second Class,C1657,Customer_657,Home Office,India,Bangalore,West Bengal,West,Furniture,Chairs,37598,1,0.14,6889
+659,CA-2019-100658,2020-10-20,2020-10-22,First Class,C1658,Customer_658,Corporate,India,Hyderabad,West Bengal,East,Technology,Binders,28261,7,0.11,14551
+660,CA-2019-100659,2020-10-21,2020-10-23,Second Class,C1659,Customer_659,Home Office,India,Delhi,Tamil Nadu,South,Technology,Chairs,22046,9,0.01,-899
+661,CA-2019-100660,2020-10-22,2020-10-24,Standard Class,C1660,Customer_660,Corporate,India,Delhi,Tamil Nadu,South,Office Supplies,Phones,37431,2,0.1,-3885
+662,CA-2019-100661,2020-10-23,2020-10-25,Second Class,C1661,Customer_661,Corporate,India,Mumbai,Karnataka,West,Technology,Storage,46409,3,0.29,13534
+663,CA-2019-100662,2020-10-24,2020-10-26,Standard Class,C1662,Customer_662,Corporate,India,Kolkata,Telangana,South,Technology,Storage,8536,6,0.08,1581
+664,CA-2019-100663,2020-10-25,2020-10-27,Second Class,C1663,Customer_663,Corporate,India,Kolkata,Karnataka,Central,Office Supplies,Binders,59240,2,0.22,8265
+665,CA-2019-100664,2020-10-26,2020-10-28,Second Class,C1664,Customer_664,Corporate,India,Mumbai,Delhi,South,Technology,Accessories,82675,2,0.05,3014
+666,CA-2019-100665,2020-10-27,2020-10-29,Standard Class,C1665,Customer_665,Consumer,India,Kolkata,Tamil Nadu,South,Furniture,Tables,40713,9,0.05,1505
+667,CA-2019-100666,2020-10-28,2020-10-30,First Class,C1666,Customer_666,Consumer,India,Bangalore,West Bengal,South,Technology,Accessories,87010,6,0.09,5449
+668,CA-2019-100667,2020-10-29,2020-10-31,First Class,C1667,Customer_667,Home Office,India,Hyderabad,Delhi,Central,Furniture,Tables,83186,9,0.0,-667
+669,CA-2019-100668,2020-10-30,2020-11-01,Second Class,C1668,Customer_668,Consumer,India,Chennai,Maharashtra,Central,Technology,Binders,62837,9,0.15,533
+670,CA-2019-100669,2020-10-31,2020-11-02,Second Class,C1669,Customer_669,Corporate,India,Delhi,Maharashtra,Central,Furniture,Accessories,48061,2,0.29,9512
+671,CA-2019-100670,2020-11-01,2020-11-03,Second Class,C1670,Customer_670,Corporate,India,Hyderabad,Telangana,Central,Technology,Phones,57330,8,0.08,7955
+672,CA-2019-100671,2020-11-02,2020-11-04,First Class,C1671,Customer_671,Consumer,India,Delhi,Karnataka,South,Office Supplies,Chairs,69839,6,0.2,6620
+673,CA-2019-100672,2020-11-03,2020-11-05,Standard Class,C1672,Customer_672,Home Office,India,Delhi,Tamil Nadu,West,Technology,Tables,7951,7,0.25,-301
+674,CA-2019-100673,2020-11-04,2020-11-06,Standard Class,C1673,Customer_673,Home Office,India,Chennai,Tamil Nadu,East,Furniture,Accessories,43784,9,0.28,12531
+675,CA-2019-100674,2020-11-05,2020-11-07,Standard Class,C1674,Customer_674,Consumer,India,Bangalore,Maharashtra,East,Technology,Tables,10156,9,0.01,7869
+676,CA-2019-100675,2020-11-06,2020-11-08,First Class,C1675,Customer_675,Corporate,India,Mumbai,Karnataka,South,Technology,Storage,88752,8,0.25,4966
+677,CA-2019-100676,2020-11-07,2020-11-09,Standard Class,C1676,Customer_676,Corporate,India,Kolkata,Karnataka,North,Technology,Chairs,10303,6,0.02,-3212
+678,CA-2019-100677,2020-11-08,2020-11-10,First Class,C1677,Customer_677,Home Office,India,Kolkata,Tamil Nadu,East,Furniture,Binders,81466,3,0.09,2669
+679,CA-2019-100678,2020-11-09,2020-11-11,Second Class,C1678,Customer_678,Consumer,India,Chennai,Telangana,Central,Furniture,Binders,38038,5,0.22,1267
+680,CA-2019-100679,2020-11-10,2020-11-12,Standard Class,C1679,Customer_679,Corporate,India,Delhi,Tamil Nadu,North,Technology,Phones,51196,9,0.11,4104
+681,CA-2019-100680,2020-11-11,2020-11-13,Standard Class,C1680,Customer_680,Home Office,India,Kolkata,Maharashtra,West,Technology,Phones,36866,9,0.02,12586
+682,CA-2019-100681,2020-11-12,2020-11-14,First Class,C1681,Customer_681,Home Office,India,Mumbai,Telangana,North,Technology,Binders,44420,3,0.22,5979
+683,CA-2019-100682,2020-11-13,2020-11-15,Second Class,C1682,Customer_682,Consumer,India,Kolkata,West Bengal,West,Office Supplies,Tables,27380,9,0.17,-4318
+684,CA-2019-100683,2020-11-14,2020-11-16,Standard Class,C1683,Customer_683,Home Office,India,Delhi,Karnataka,North,Office Supplies,Storage,68970,6,0.14,-2312
+685,CA-2019-100684,2020-11-15,2020-11-17,First Class,C1684,Customer_684,Corporate,India,Hyderabad,Tamil Nadu,East,Technology,Tables,25564,7,0.12,-572
+686,CA-2019-100685,2020-11-16,2020-11-18,First Class,C1685,Customer_685,Home Office,India,Mumbai,Telangana,Central,Technology,Tables,57266,1,0.19,-2689
+687,CA-2019-100686,2020-11-17,2020-11-19,Standard Class,C1686,Customer_686,Home Office,India,Delhi,Telangana,West,Technology,Tables,33290,6,0.28,2770
+688,CA-2019-100687,2020-11-18,2020-11-20,Second Class,C1687,Customer_687,Home Office,India,Delhi,Karnataka,West,Technology,Chairs,67471,7,0.13,-4344
+689,CA-2019-100688,2020-11-19,2020-11-21,Standard Class,C1688,Customer_688,Consumer,India,Chennai,Telangana,North,Office Supplies,Binders,10226,6,0.12,9008
+690,CA-2019-100689,2020-11-20,2020-11-22,First Class,C1689,Customer_689,Corporate,India,Delhi,West Bengal,Central,Furniture,Accessories,73243,5,0.11,-3880
+691,CA-2019-100690,2020-11-21,2020-11-23,First Class,C1690,Customer_690,Home Office,India,Mumbai,Maharashtra,South,Furniture,Binders,46186,7,0.06,6223
+692,CA-2019-100691,2020-11-22,2020-11-24,First Class,C1691,Customer_691,Consumer,India,Chennai,West Bengal,West,Furniture,Phones,70825,2,0.25,946
+693,CA-2019-100692,2020-11-23,2020-11-25,Second Class,C1692,Customer_692,Home Office,India,Chennai,Maharashtra,Central,Technology,Storage,7039,1,0.07,6691
+694,CA-2019-100693,2020-11-24,2020-11-26,First Class,C1693,Customer_693,Corporate,India,Mumbai,Karnataka,South,Office Supplies,Tables,28008,9,0.17,4560
+695,CA-2019-100694,2020-11-25,2020-11-27,Second Class,C1694,Customer_694,Home Office,India,Chennai,Delhi,West,Furniture,Storage,27442,6,0.23,-1442
+696,CA-2019-100695,2020-11-26,2020-11-28,First Class,C1695,Customer_695,Consumer,India,Mumbai,Karnataka,Central,Office Supplies,Storage,11747,1,0.01,-3708
+697,CA-2019-100696,2020-11-27,2020-11-29,Second Class,C1696,Customer_696,Home Office,India,Kolkata,Delhi,West,Technology,Binders,73772,3,0.15,5601
+698,CA-2019-100697,2020-11-28,2020-11-30,Standard Class,C1697,Customer_697,Home Office,India,Chennai,Telangana,East,Technology,Tables,92540,7,0.12,5465
+699,CA-2019-100698,2020-11-29,2020-12-01,Second Class,C1698,Customer_698,Home Office,India,Kolkata,Karnataka,Central,Furniture,Storage,90785,4,0.02,9984
+700,CA-2019-100699,2020-11-30,2020-12-02,Standard Class,C1699,Customer_699,Consumer,India,Chennai,Telangana,North,Technology,Tables,92397,9,0.25,10004
+701,CA-2019-100700,2020-12-01,2020-12-03,Second Class,C1700,Customer_700,Home Office,India,Delhi,West Bengal,North,Furniture,Chairs,78547,9,0.12,-4861
+702,CA-2019-100701,2020-12-02,2020-12-04,Standard Class,C1701,Customer_701,Home Office,India,Hyderabad,Maharashtra,South,Office Supplies,Chairs,58188,6,0.11,5829
+703,CA-2019-100702,2020-12-03,2020-12-05,Second Class,C1702,Customer_702,Consumer,India,Mumbai,Karnataka,East,Technology,Tables,28385,5,0.2,8650
+704,CA-2019-100703,2020-12-04,2020-12-06,Standard Class,C1703,Customer_703,Consumer,India,Delhi,Telangana,South,Furniture,Binders,14038,2,0.13,10949
+705,CA-2019-100704,2020-12-05,2020-12-07,First Class,C1704,Customer_704,Corporate,India,Kolkata,Tamil Nadu,North,Furniture,Storage,33259,5,0.11,14154
+706,CA-2019-100705,2020-12-06,2020-12-08,Standard Class,C1705,Customer_705,Consumer,India,Mumbai,Maharashtra,Central,Technology,Accessories,62805,8,0.17,7267
+707,CA-2019-100706,2020-12-07,2020-12-09,Second Class,C1706,Customer_706,Home Office,India,Mumbai,West Bengal,East,Office Supplies,Chairs,89670,2,0.11,-4110
+708,CA-2019-100707,2020-12-08,2020-12-10,First Class,C1707,Customer_707,Home Office,India,Hyderabad,Karnataka,West,Office Supplies,Accessories,92307,8,0.23,-243
+709,CA-2019-100708,2020-12-09,2020-12-11,First Class,C1708,Customer_708,Consumer,India,Kolkata,Telangana,West,Office Supplies,Accessories,30954,9,0.23,-3039
+710,CA-2019-100709,2020-12-10,2020-12-12,Standard Class,C1709,Customer_709,Corporate,India,Mumbai,Maharashtra,Central,Technology,Tables,45961,7,0.23,-1198
+711,CA-2019-100710,2020-12-11,2020-12-13,Standard Class,C1710,Customer_710,Consumer,India,Mumbai,Tamil Nadu,North,Technology,Chairs,49507,8,0.24,-1964
+712,CA-2019-100711,2020-12-12,2020-12-14,First Class,C1711,Customer_711,Corporate,India,Chennai,Maharashtra,South,Office Supplies,Tables,33155,6,0.16,3224
+713,CA-2019-100712,2020-12-13,2020-12-15,Standard Class,C1712,Customer_712,Consumer,India,Bangalore,Karnataka,North,Technology,Chairs,23067,3,0.25,4623
+714,CA-2019-100713,2020-12-14,2020-12-16,First Class,C1713,Customer_713,Corporate,India,Delhi,Tamil Nadu,Central,Office Supplies,Phones,39349,7,0.08,14502
+715,CA-2019-100714,2020-12-15,2020-12-17,First Class,C1714,Customer_714,Corporate,India,Bangalore,Karnataka,North,Furniture,Binders,46989,8,0.27,9732
+716,CA-2019-100715,2020-12-16,2020-12-18,Standard Class,C1715,Customer_715,Home Office,India,Mumbai,Delhi,South,Furniture,Storage,74495,2,0.12,2374
+717,CA-2019-100716,2020-12-17,2020-12-19,Standard Class,C1716,Customer_716,Corporate,India,Hyderabad,Maharashtra,South,Office Supplies,Phones,17527,9,0.16,3224
+718,CA-2019-100717,2020-12-18,2020-12-20,Second Class,C1717,Customer_717,Home Office,India,Hyderabad,Telangana,East,Technology,Storage,43570,5,0.05,14740
+719,CA-2019-100718,2020-12-19,2020-12-21,Standard Class,C1718,Customer_718,Consumer,India,Bangalore,Tamil Nadu,East,Office Supplies,Binders,4804,1,0.01,4804
+720,CA-2019-100719,2020-12-20,2020-12-22,First Class,C1719,Customer_719,Consumer,India,Hyderabad,Karnataka,East,Technology,Binders,59813,4,0.03,-4713
+721,CA-2019-100720,2020-12-21,2020-12-23,First Class,C1720,Customer_720,Consumer,India,Hyderabad,Delhi,North,Furniture,Binders,40221,9,0.0,7380
+722,CA-2019-100721,2020-12-22,2020-12-24,Second Class,C1721,Customer_721,Consumer,India,Chennai,Karnataka,West,Furniture,Chairs,36071,6,0.23,8610
+723,CA-2019-100722,2020-12-23,2020-12-25,Second Class,C1722,Customer_722,Consumer,India,Kolkata,Karnataka,North,Technology,Chairs,39764,9,0.23,2386
+724,CA-2019-100723,2020-12-24,2020-12-26,First Class,C1723,Customer_723,Home Office,India,Kolkata,Maharashtra,South,Office Supplies,Binders,74815,1,0.13,-1455
+725,CA-2019-100724,2020-12-25,2020-12-27,Second Class,C1724,Customer_724,Consumer,India,Bangalore,Maharashtra,East,Technology,Phones,61808,9,0.18,4063
+726,CA-2019-100725,2020-12-26,2020-12-28,First Class,C1725,Customer_725,Corporate,India,Chennai,Delhi,Central,Office Supplies,Accessories,6021,4,0.05,-144
+727,CA-2019-100726,2020-12-27,2020-12-29,Standard Class,C1726,Customer_726,Home Office,India,Hyderabad,Telangana,West,Office Supplies,Storage,67910,6,0.25,12388
+728,CA-2019-100727,2020-12-28,2020-12-30,First Class,C1727,Customer_727,Corporate,India,Hyderabad,Maharashtra,North,Furniture,Binders,59467,8,0.19,825
+729,CA-2019-100728,2020-12-29,2020-12-31,Second Class,C1728,Customer_728,Home Office,India,Kolkata,Tamil Nadu,West,Office Supplies,Accessories,43442,3,0.11,1839
+730,CA-2019-100729,2020-12-30,2021-01-01,Standard Class,C1729,Customer_729,Corporate,India,Bangalore,Telangana,Central,Furniture,Storage,75649,7,0.26,718
+731,CA-2019-100730,2020-12-31,2021-01-02,First Class,C1730,Customer_730,Home Office,India,Bangalore,Delhi,East,Furniture,Phones,42605,3,0.21,-1209
+732,CA-2019-100731,2021-01-01,2021-01-03,First Class,C1731,Customer_731,Consumer,India,Delhi,Maharashtra,East,Technology,Accessories,71756,9,0.13,13631
+733,CA-2019-100732,2021-01-02,2021-01-04,Second Class,C1732,Customer_732,Home Office,India,Chennai,Telangana,South,Furniture,Chairs,84715,4,0.11,14840
+734,CA-2019-100733,2021-01-03,2021-01-05,Second Class,C1733,Customer_733,Home Office,India,Delhi,West Bengal,North,Furniture,Phones,31072,1,0.06,7823
+735,CA-2019-100734,2021-01-04,2021-01-06,First Class,C1734,Customer_734,Corporate,India,Bangalore,Tamil Nadu,South,Furniture,Chairs,11251,7,0.05,-2245
+736,CA-2019-100735,2021-01-05,2021-01-07,Standard Class,C1735,Customer_735,Home Office,India,Delhi,Karnataka,West,Office Supplies,Accessories,32771,5,0.14,2559
+737,CA-2019-100736,2021-01-06,2021-01-08,Second Class,C1736,Customer_736,Home Office,India,Hyderabad,Tamil Nadu,Central,Technology,Tables,26576,6,0.11,11020
+738,CA-2019-100737,2021-01-07,2021-01-09,Standard Class,C1737,Customer_737,Consumer,India,Delhi,Tamil Nadu,Central,Office Supplies,Phones,98920,8,0.02,1904
+739,CA-2019-100738,2021-01-08,2021-01-10,Second Class,C1738,Customer_738,Corporate,India,Bangalore,Telangana,South,Furniture,Storage,21546,9,0.09,234
+740,CA-2019-100739,2021-01-09,2021-01-11,Standard Class,C1739,Customer_739,Home Office,India,Kolkata,Tamil Nadu,South,Office Supplies,Tables,40829,4,0.04,10899
+741,CA-2019-100740,2021-01-10,2021-01-12,First Class,C1740,Customer_740,Corporate,India,Mumbai,West Bengal,West,Furniture,Binders,62330,7,0.24,8739
+742,CA-2019-100741,2021-01-11,2021-01-13,Standard Class,C1741,Customer_741,Home Office,India,Kolkata,Tamil Nadu,East,Technology,Tables,2141,9,0.14,13246
+743,CA-2019-100742,2021-01-12,2021-01-14,First Class,C1742,Customer_742,Home Office,India,Hyderabad,West Bengal,Central,Furniture,Chairs,73302,7,0.06,-4065
+744,CA-2019-100743,2021-01-13,2021-01-15,Standard Class,C1743,Customer_743,Corporate,India,Chennai,West Bengal,South,Furniture,Chairs,17817,5,0.05,3693
+745,CA-2019-100744,2021-01-14,2021-01-16,First Class,C1744,Customer_744,Consumer,India,Kolkata,Maharashtra,Central,Furniture,Accessories,63330,5,0.25,11436
+746,CA-2019-100745,2021-01-15,2021-01-17,First Class,C1745,Customer_745,Home Office,India,Hyderabad,West Bengal,East,Office Supplies,Accessories,34593,5,0.17,5629
+747,CA-2019-100746,2021-01-16,2021-01-18,Standard Class,C1746,Customer_746,Home Office,India,Bangalore,West Bengal,Central,Furniture,Binders,6080,4,0.15,12254
+748,CA-2019-100747,2021-01-17,2021-01-19,Second Class,C1747,Customer_747,Home Office,India,Delhi,Telangana,East,Furniture,Chairs,98331,5,0.13,8716
+749,CA-2019-100748,2021-01-18,2021-01-20,First Class,C1748,Customer_748,Corporate,India,Chennai,Telangana,East,Furniture,Phones,24958,5,0.22,-815
+750,CA-2019-100749,2021-01-19,2021-01-21,Standard Class,C1749,Customer_749,Consumer,India,Chennai,Delhi,North,Furniture,Storage,18010,8,0.17,13944
+751,CA-2019-100750,2021-01-20,2021-01-22,First Class,C1750,Customer_750,Home Office,India,Chennai,West Bengal,West,Furniture,Storage,23301,4,0.04,-1462
+752,CA-2019-100751,2021-01-21,2021-01-23,First Class,C1751,Customer_751,Home Office,India,Delhi,Telangana,Central,Furniture,Binders,7581,3,0.02,3224
+753,CA-2019-100752,2021-01-22,2021-01-24,Standard Class,C1752,Customer_752,Home Office,India,Hyderabad,Tamil Nadu,East,Office Supplies,Tables,17173,8,0.08,2348
+754,CA-2019-100753,2021-01-23,2021-01-25,First Class,C1753,Customer_753,Corporate,India,Kolkata,Karnataka,Central,Technology,Phones,48154,7,0.29,1851
+755,CA-2019-100754,2021-01-24,2021-01-26,Second Class,C1754,Customer_754,Corporate,India,Delhi,West Bengal,South,Technology,Binders,82845,5,0.02,6475
+756,CA-2019-100755,2021-01-25,2021-01-27,Standard Class,C1755,Customer_755,Corporate,India,Hyderabad,West Bengal,West,Technology,Tables,40504,3,0.16,7406
+757,CA-2019-100756,2021-01-26,2021-01-28,First Class,C1756,Customer_756,Corporate,India,Mumbai,Maharashtra,West,Technology,Phones,46287,9,0.28,13045
+758,CA-2019-100757,2021-01-27,2021-01-29,Standard Class,C1757,Customer_757,Consumer,India,Chennai,Telangana,South,Office Supplies,Accessories,99827,9,0.02,6028
+759,CA-2019-100758,2021-01-28,2021-01-30,Standard Class,C1758,Customer_758,Corporate,India,Bangalore,Maharashtra,South,Furniture,Chairs,55073,7,0.06,12371
+760,CA-2019-100759,2021-01-29,2021-01-31,Second Class,C1759,Customer_759,Corporate,India,Delhi,Tamil Nadu,Central,Furniture,Tables,83815,9,0.19,13092
+761,CA-2019-100760,2021-01-30,2021-02-01,Standard Class,C1760,Customer_760,Home Office,India,Chennai,Delhi,North,Office Supplies,Chairs,57987,9,0.0,5480
+762,CA-2019-100761,2021-01-31,2021-02-02,Standard Class,C1761,Customer_761,Corporate,India,Delhi,Telangana,Central,Technology,Tables,71990,3,0.28,732
+763,CA-2019-100762,2021-02-01,2021-02-03,Standard Class,C1762,Customer_762,Consumer,India,Hyderabad,West Bengal,Central,Office Supplies,Chairs,24218,9,0.03,-4579
+764,CA-2019-100763,2021-02-02,2021-02-04,Standard Class,C1763,Customer_763,Consumer,India,Delhi,Karnataka,East,Office Supplies,Storage,27556,3,0.02,767
+765,CA-2019-100764,2021-02-03,2021-02-05,Standard Class,C1764,Customer_764,Home Office,India,Kolkata,West Bengal,Central,Technology,Tables,81717,5,0.06,1850
+766,CA-2019-100765,2021-02-04,2021-02-06,First Class,C1765,Customer_765,Consumer,India,Delhi,Telangana,West,Office Supplies,Chairs,63398,3,0.18,2579
+767,CA-2019-100766,2021-02-05,2021-02-07,Standard Class,C1766,Customer_766,Corporate,India,Hyderabad,Delhi,North,Furniture,Storage,26012,3,0.28,-1088
+768,CA-2019-100767,2021-02-06,2021-02-08,First Class,C1767,Customer_767,Corporate,India,Bangalore,Telangana,South,Office Supplies,Accessories,41385,9,0.14,-3691
+769,CA-2019-100768,2021-02-07,2021-02-09,First Class,C1768,Customer_768,Consumer,India,Mumbai,Delhi,West,Technology,Chairs,52388,2,0.16,10242
+770,CA-2019-100769,2021-02-08,2021-02-10,Second Class,C1769,Customer_769,Consumer,India,Mumbai,Telangana,South,Technology,Storage,77912,7,0.13,11257
+771,CA-2019-100770,2021-02-09,2021-02-11,Second Class,C1770,Customer_770,Corporate,India,Delhi,Karnataka,East,Technology,Tables,51889,1,0.16,9155
+772,CA-2019-100771,2021-02-10,2021-02-12,Standard Class,C1771,Customer_771,Home Office,India,Delhi,Tamil Nadu,Central,Office Supplies,Storage,68817,1,0.08,696
+773,CA-2019-100772,2021-02-11,2021-02-13,Second Class,C1772,Customer_772,Corporate,India,Delhi,West Bengal,East,Technology,Storage,94070,1,0.21,-378
+774,CA-2019-100773,2021-02-12,2021-02-14,First Class,C1773,Customer_773,Home Office,India,Mumbai,West Bengal,South,Furniture,Chairs,60599,3,0.21,11629
+775,CA-2019-100774,2021-02-13,2021-02-15,Standard Class,C1774,Customer_774,Home Office,India,Hyderabad,Maharashtra,Central,Technology,Chairs,42483,4,0.16,11360
+776,CA-2019-100775,2021-02-14,2021-02-16,Second Class,C1775,Customer_775,Consumer,India,Hyderabad,Tamil Nadu,Central,Furniture,Binders,76460,4,0.26,9686
+777,CA-2019-100776,2021-02-15,2021-02-17,First Class,C1776,Customer_776,Home Office,India,Delhi,Karnataka,East,Office Supplies,Tables,91913,4,0.2,9228
+778,CA-2019-100777,2021-02-16,2021-02-18,Second Class,C1777,Customer_777,Corporate,India,Hyderabad,West Bengal,South,Technology,Storage,56277,1,0.15,12951
+779,CA-2019-100778,2021-02-17,2021-02-19,Standard Class,C1778,Customer_778,Corporate,India,Kolkata,Telangana,North,Technology,Chairs,72864,5,0.25,2567
+780,CA-2019-100779,2021-02-18,2021-02-20,Second Class,C1779,Customer_779,Consumer,India,Delhi,Telangana,East,Furniture,Tables,30097,3,0.18,12408
+781,CA-2019-100780,2021-02-19,2021-02-21,Standard Class,C1780,Customer_780,Home Office,India,Bangalore,Telangana,West,Office Supplies,Binders,34435,4,0.02,-3744
+782,CA-2019-100781,2021-02-20,2021-02-22,Standard Class,C1781,Customer_781,Corporate,India,Bangalore,Delhi,West,Furniture,Tables,95642,9,0.24,26
+783,CA-2019-100782,2021-02-21,2021-02-23,Second Class,C1782,Customer_782,Home Office,India,Mumbai,Tamil Nadu,West,Office Supplies,Tables,56903,7,0.25,5032
+784,CA-2019-100783,2021-02-22,2021-02-24,Standard Class,C1783,Customer_783,Corporate,India,Bangalore,Delhi,South,Furniture,Tables,62585,5,0.01,271
+785,CA-2019-100784,2021-02-23,2021-02-25,Standard Class,C1784,Customer_784,Corporate,India,Mumbai,Telangana,West,Furniture,Phones,86845,8,0.23,-458
+786,CA-2019-100785,2021-02-24,2021-02-26,Standard Class,C1785,Customer_785,Corporate,India,Hyderabad,Delhi,West,Technology,Chairs,51851,4,0.29,13154
+787,CA-2019-100786,2021-02-25,2021-02-27,Standard Class,C1786,Customer_786,Corporate,India,Bangalore,West Bengal,Central,Furniture,Phones,34297,5,0.24,1300
+788,CA-2019-100787,2021-02-26,2021-02-28,Second Class,C1787,Customer_787,Consumer,India,Mumbai,Karnataka,Central,Office Supplies,Chairs,95942,7,0.12,7496
+789,CA-2019-100788,2021-02-27,2021-03-01,Standard Class,C1788,Customer_788,Consumer,India,Chennai,Karnataka,Central,Furniture,Chairs,93863,9,0.22,4549
+790,CA-2019-100789,2021-02-28,2021-03-02,Standard Class,C1789,Customer_789,Home Office,India,Bangalore,Karnataka,South,Office Supplies,Binders,97761,3,0.09,3284
+791,CA-2019-100790,2021-03-01,2021-03-03,Standard Class,C1790,Customer_790,Home Office,India,Hyderabad,West Bengal,West,Furniture,Phones,37984,1,0.2,8300
+792,CA-2019-100791,2021-03-02,2021-03-04,Standard Class,C1791,Customer_791,Consumer,India,Delhi,Telangana,East,Technology,Phones,99609,2,0.16,12702
+793,CA-2019-100792,2021-03-03,2021-03-05,First Class,C1792,Customer_792,Corporate,India,Mumbai,Maharashtra,West,Furniture,Accessories,39025,7,0.2,8796
+794,CA-2019-100793,2021-03-04,2021-03-06,Second Class,C1793,Customer_793,Home Office,India,Mumbai,Karnataka,Central,Office Supplies,Binders,7169,3,0.12,-1666
+795,CA-2019-100794,2021-03-05,2021-03-07,Second Class,C1794,Customer_794,Home Office,India,Kolkata,Delhi,West,Office Supplies,Storage,84613,3,0.05,-1549
+796,CA-2019-100795,2021-03-06,2021-03-08,First Class,C1795,Customer_795,Consumer,India,Chennai,Delhi,Central,Technology,Chairs,57560,9,0.13,12639
+797,CA-2019-100796,2021-03-07,2021-03-09,Second Class,C1796,Customer_796,Home Office,India,Chennai,Telangana,West,Office Supplies,Chairs,93610,1,0.14,1843
+798,CA-2019-100797,2021-03-08,2021-03-10,First Class,C1797,Customer_797,Consumer,India,Hyderabad,Maharashtra,South,Technology,Accessories,53848,6,0.2,1524
+799,CA-2019-100798,2021-03-09,2021-03-11,Second Class,C1798,Customer_798,Corporate,India,Hyderabad,Tamil Nadu,North,Furniture,Chairs,76264,3,0.09,9988
+800,CA-2019-100799,2021-03-10,2021-03-12,Second Class,C1799,Customer_799,Home Office,India,Delhi,West Bengal,North,Office Supplies,Phones,9625,3,0.19,1735
+801,CA-2019-100800,2021-03-11,2021-03-13,Standard Class,C1800,Customer_800,Corporate,India,Mumbai,West Bengal,West,Technology,Storage,24769,8,0.07,2076
+802,CA-2019-100801,2021-03-12,2021-03-14,First Class,C1801,Customer_801,Corporate,India,Chennai,Delhi,East,Furniture,Accessories,92909,8,0.23,3345
+803,CA-2019-100802,2021-03-13,2021-03-15,First Class,C1802,Customer_802,Consumer,India,Chennai,Karnataka,West,Furniture,Accessories,53052,6,0.22,14213
+804,CA-2019-100803,2021-03-14,2021-03-16,Second Class,C1803,Customer_803,Corporate,India,Kolkata,Karnataka,West,Technology,Chairs,1653,8,0.04,11049
+805,CA-2019-100804,2021-03-15,2021-03-17,First Class,C1804,Customer_804,Consumer,India,Hyderabad,Maharashtra,North,Technology,Chairs,69389,3,0.18,-322
+806,CA-2019-100805,2021-03-16,2021-03-18,Standard Class,C1805,Customer_805,Consumer,India,Delhi,Tamil Nadu,West,Furniture,Accessories,25171,5,0.03,5610
+807,CA-2019-100806,2021-03-17,2021-03-19,Second Class,C1806,Customer_806,Home Office,India,Hyderabad,Karnataka,West,Furniture,Storage,92934,2,0.29,3805
+808,CA-2019-100807,2021-03-18,2021-03-20,Second Class,C1807,Customer_807,Corporate,India,Delhi,Karnataka,Central,Technology,Phones,17828,7,0.1,6166
+809,CA-2019-100808,2021-03-19,2021-03-21,Standard Class,C1808,Customer_808,Consumer,India,Chennai,Delhi,West,Technology,Chairs,60899,2,0.01,-4567
+810,CA-2019-100809,2021-03-20,2021-03-22,First Class,C1809,Customer_809,Home Office,India,Bangalore,Telangana,Central,Furniture,Chairs,64106,7,0.15,-1909
+811,CA-2019-100810,2021-03-21,2021-03-23,First Class,C1810,Customer_810,Consumer,India,Kolkata,Karnataka,South,Furniture,Accessories,53645,8,0.04,12948
+812,CA-2019-100811,2021-03-22,2021-03-24,Second Class,C1811,Customer_811,Corporate,India,Bangalore,West Bengal,East,Office Supplies,Binders,23964,8,0.2,160
+813,CA-2019-100812,2021-03-23,2021-03-25,Second Class,C1812,Customer_812,Corporate,India,Kolkata,Karnataka,West,Office Supplies,Storage,20549,8,0.22,-4392
+814,CA-2019-100813,2021-03-24,2021-03-26,Standard Class,C1813,Customer_813,Home Office,India,Bangalore,Karnataka,Central,Technology,Phones,37692,5,0.26,11183
+815,CA-2019-100814,2021-03-25,2021-03-27,First Class,C1814,Customer_814,Home Office,India,Delhi,Tamil Nadu,Central,Technology,Chairs,91177,9,0.27,10141
+816,CA-2019-100815,2021-03-26,2021-03-28,First Class,C1815,Customer_815,Home Office,India,Hyderabad,West Bengal,West,Furniture,Storage,10257,4,0.09,-2936
+817,CA-2019-100816,2021-03-27,2021-03-29,First Class,C1816,Customer_816,Home Office,India,Hyderabad,Maharashtra,North,Furniture,Chairs,34144,4,0.11,11308
+818,CA-2019-100817,2021-03-28,2021-03-30,Standard Class,C1817,Customer_817,Home Office,India,Hyderabad,West Bengal,North,Technology,Binders,23614,6,0.29,-1268
+819,CA-2019-100818,2021-03-29,2021-03-31,Standard Class,C1818,Customer_818,Corporate,India,Mumbai,Maharashtra,West,Technology,Chairs,61342,6,0.13,377
+820,CA-2019-100819,2021-03-30,2021-04-01,Second Class,C1819,Customer_819,Home Office,India,Delhi,Tamil Nadu,West,Technology,Tables,43439,7,0.12,875
+821,CA-2019-100820,2021-03-31,2021-04-02,Second Class,C1820,Customer_820,Home Office,India,Chennai,Tamil Nadu,North,Technology,Storage,48708,7,0.28,10019
+822,CA-2019-100821,2021-04-01,2021-04-03,Second Class,C1821,Customer_821,Home Office,India,Bangalore,Telangana,West,Furniture,Accessories,99483,7,0.06,8815
+823,CA-2019-100822,2021-04-02,2021-04-04,Second Class,C1822,Customer_822,Home Office,India,Hyderabad,Telangana,West,Office Supplies,Chairs,5333,9,0.14,1301
+824,CA-2019-100823,2021-04-03,2021-04-05,First Class,C1823,Customer_823,Corporate,India,Chennai,Delhi,North,Office Supplies,Storage,42500,6,0.15,-927
+825,CA-2019-100824,2021-04-04,2021-04-06,First Class,C1824,Customer_824,Corporate,India,Delhi,Tamil Nadu,Central,Technology,Tables,72817,3,0.22,1598
+826,CA-2019-100825,2021-04-05,2021-04-07,First Class,C1825,Customer_825,Consumer,India,Hyderabad,Karnataka,South,Technology,Chairs,41361,1,0.13,10563
+827,CA-2019-100826,2021-04-06,2021-04-08,First Class,C1826,Customer_826,Home Office,India,Bangalore,West Bengal,West,Office Supplies,Accessories,57987,9,0.26,10747
+828,CA-2019-100827,2021-04-07,2021-04-09,Standard Class,C1827,Customer_827,Home Office,India,Kolkata,Maharashtra,North,Furniture,Tables,62327,5,0.2,-1216
+829,CA-2019-100828,2021-04-08,2021-04-10,Standard Class,C1828,Customer_828,Corporate,India,Mumbai,West Bengal,West,Furniture,Tables,66487,2,0.28,8530
+830,CA-2019-100829,2021-04-09,2021-04-11,First Class,C1829,Customer_829,Corporate,India,Hyderabad,West Bengal,West,Technology,Accessories,57306,3,0.08,178
+831,CA-2019-100830,2021-04-10,2021-04-12,Second Class,C1830,Customer_830,Corporate,India,Delhi,West Bengal,Central,Technology,Binders,1494,3,0.24,-1726
+832,CA-2019-100831,2021-04-11,2021-04-13,First Class,C1831,Customer_831,Home Office,India,Delhi,West Bengal,South,Office Supplies,Binders,49121,7,0.04,1959
+833,CA-2019-100832,2021-04-12,2021-04-14,Second Class,C1832,Customer_832,Consumer,India,Mumbai,West Bengal,West,Technology,Accessories,74358,1,0.24,-1913
+834,CA-2019-100833,2021-04-13,2021-04-15,Standard Class,C1833,Customer_833,Consumer,India,Delhi,Telangana,South,Office Supplies,Chairs,27598,7,0.25,14098
+835,CA-2019-100834,2021-04-14,2021-04-16,Standard Class,C1834,Customer_834,Corporate,India,Bangalore,Tamil Nadu,North,Furniture,Phones,55928,4,0.12,-1650
+836,CA-2019-100835,2021-04-15,2021-04-17,Second Class,C1835,Customer_835,Corporate,India,Bangalore,Telangana,North,Technology,Chairs,99973,3,0.21,12740
+837,CA-2019-100836,2021-04-16,2021-04-18,First Class,C1836,Customer_836,Corporate,India,Delhi,West Bengal,East,Office Supplies,Tables,96186,7,0.29,-3701
+838,CA-2019-100837,2021-04-17,2021-04-19,First Class,C1837,Customer_837,Corporate,India,Bangalore,West Bengal,Central,Technology,Phones,90606,7,0.06,-2917
+839,CA-2019-100838,2021-04-18,2021-04-20,Second Class,C1838,Customer_838,Consumer,India,Delhi,Maharashtra,North,Technology,Tables,57824,9,0.19,303
+840,CA-2019-100839,2021-04-19,2021-04-21,First Class,C1839,Customer_839,Consumer,India,Hyderabad,West Bengal,West,Office Supplies,Tables,86047,6,0.01,8830
+841,CA-2019-100840,2021-04-20,2021-04-22,First Class,C1840,Customer_840,Corporate,India,Delhi,West Bengal,West,Technology,Accessories,81449,8,0.1,9838
+842,CA-2019-100841,2021-04-21,2021-04-23,Standard Class,C1841,Customer_841,Consumer,India,Kolkata,Telangana,North,Office Supplies,Storage,70248,5,0.04,10134
+843,CA-2019-100842,2021-04-22,2021-04-24,Second Class,C1842,Customer_842,Corporate,India,Mumbai,West Bengal,East,Technology,Binders,96646,8,0.16,-4509
+844,CA-2019-100843,2021-04-23,2021-04-25,First Class,C1843,Customer_843,Consumer,India,Bangalore,Karnataka,Central,Technology,Binders,66585,8,0.18,3284
+845,CA-2019-100844,2021-04-24,2021-04-26,Standard Class,C1844,Customer_844,Home Office,India,Mumbai,Telangana,East,Technology,Binders,35804,2,0.3,10239
+846,CA-2019-100845,2021-04-25,2021-04-27,First Class,C1845,Customer_845,Home Office,India,Hyderabad,Karnataka,South,Office Supplies,Binders,83238,9,0.29,-4735
+847,CA-2019-100846,2021-04-26,2021-04-28,First Class,C1846,Customer_846,Consumer,India,Kolkata,Karnataka,Central,Technology,Phones,40937,5,0.26,-2123
+848,CA-2019-100847,2021-04-27,2021-04-29,Second Class,C1847,Customer_847,Corporate,India,Chennai,West Bengal,Central,Furniture,Binders,67044,9,0.17,2034
+849,CA-2019-100848,2021-04-28,2021-04-30,First Class,C1848,Customer_848,Consumer,India,Delhi,Tamil Nadu,West,Office Supplies,Accessories,11187,2,0.27,1451
+850,CA-2019-100849,2021-04-29,2021-05-01,Standard Class,C1849,Customer_849,Corporate,India,Bangalore,Karnataka,Central,Furniture,Chairs,74375,2,0.11,-4311
+851,CA-2019-100850,2021-04-30,2021-05-02,First Class,C1850,Customer_850,Corporate,India,Chennai,Delhi,Central,Furniture,Tables,21000,6,0.06,3256
+852,CA-2019-100851,2021-05-01,2021-05-03,Second Class,C1851,Customer_851,Corporate,India,Chennai,Karnataka,West,Office Supplies,Chairs,67890,8,0.16,3022
+853,CA-2019-100852,2021-05-02,2021-05-04,First Class,C1852,Customer_852,Corporate,India,Bangalore,Maharashtra,Central,Office Supplies,Phones,64875,3,0.16,7061
+854,CA-2019-100853,2021-05-03,2021-05-05,First Class,C1853,Customer_853,Consumer,India,Hyderabad,Tamil Nadu,East,Furniture,Accessories,80677,3,0.27,4015
+855,CA-2019-100854,2021-05-04,2021-05-06,Second Class,C1854,Customer_854,Consumer,India,Chennai,Telangana,Central,Office Supplies,Tables,43840,7,0.0,-421
+856,CA-2019-100855,2021-05-05,2021-05-07,First Class,C1855,Customer_855,Home Office,India,Hyderabad,Maharashtra,North,Furniture,Phones,27746,9,0.26,-2068
+857,CA-2019-100856,2021-05-06,2021-05-08,First Class,C1856,Customer_856,Corporate,India,Hyderabad,Maharashtra,Central,Technology,Storage,40308,3,0.18,2089
+858,CA-2019-100857,2021-05-07,2021-05-09,Second Class,C1857,Customer_857,Home Office,India,Delhi,Karnataka,Central,Office Supplies,Accessories,93698,5,0.28,14101
+859,CA-2019-100858,2021-05-08,2021-05-10,First Class,C1858,Customer_858,Consumer,India,Hyderabad,Maharashtra,South,Office Supplies,Tables,88812,6,0.22,14032
+860,CA-2019-100859,2021-05-09,2021-05-11,Standard Class,C1859,Customer_859,Consumer,India,Hyderabad,Maharashtra,South,Furniture,Binders,53905,2,0.11,10588
+861,CA-2019-100860,2021-05-10,2021-05-12,First Class,C1860,Customer_860,Corporate,India,Delhi,Tamil Nadu,East,Furniture,Tables,66713,9,0.19,-4696
+862,CA-2019-100861,2021-05-11,2021-05-13,First Class,C1861,Customer_861,Consumer,India,Hyderabad,Karnataka,South,Furniture,Phones,25526,3,0.11,12326
+863,CA-2019-100862,2021-05-12,2021-05-14,Second Class,C1862,Customer_862,Corporate,India,Delhi,Tamil Nadu,East,Furniture,Phones,37756,9,0.28,3649
+864,CA-2019-100863,2021-05-13,2021-05-15,Second Class,C1863,Customer_863,Home Office,India,Kolkata,West Bengal,South,Furniture,Storage,75427,3,0.01,7432
+865,CA-2019-100864,2021-05-14,2021-05-16,Second Class,C1864,Customer_864,Corporate,India,Chennai,Karnataka,South,Technology,Tables,51218,6,0.17,13040
+866,CA-2019-100865,2021-05-15,2021-05-17,Second Class,C1865,Customer_865,Consumer,India,Delhi,Maharashtra,West,Office Supplies,Accessories,70942,7,0.15,10352
+867,CA-2019-100866,2021-05-16,2021-05-18,First Class,C1866,Customer_866,Consumer,India,Kolkata,Telangana,East,Technology,Accessories,32108,6,0.06,3540
+868,CA-2019-100867,2021-05-17,2021-05-19,Standard Class,C1867,Customer_867,Consumer,India,Delhi,Karnataka,Central,Technology,Binders,5155,4,0.13,12940
+869,CA-2019-100868,2021-05-18,2021-05-20,Standard Class,C1868,Customer_868,Home Office,India,Delhi,Telangana,South,Furniture,Phones,52927,7,0.09,-1832
+870,CA-2019-100869,2021-05-19,2021-05-21,Standard Class,C1869,Customer_869,Corporate,India,Bangalore,Karnataka,East,Furniture,Binders,87267,7,0.2,-3449
+871,CA-2019-100870,2021-05-20,2021-05-22,Second Class,C1870,Customer_870,Home Office,India,Delhi,West Bengal,Central,Office Supplies,Binders,60764,8,0.23,12522
+872,CA-2019-100871,2021-05-21,2021-05-23,First Class,C1871,Customer_871,Consumer,India,Delhi,Tamil Nadu,South,Furniture,Accessories,45554,2,0.23,-3385
+873,CA-2019-100872,2021-05-22,2021-05-24,First Class,C1872,Customer_872,Corporate,India,Delhi,Karnataka,North,Technology,Storage,60762,3,0.12,2325
+874,CA-2019-100873,2021-05-23,2021-05-25,First Class,C1873,Customer_873,Home Office,India,Delhi,Telangana,Central,Office Supplies,Binders,83187,9,0.06,779
+875,CA-2019-100874,2021-05-24,2021-05-26,Standard Class,C1874,Customer_874,Corporate,India,Delhi,Karnataka,South,Technology,Chairs,91453,7,0.09,-2606
+876,CA-2019-100875,2021-05-25,2021-05-27,Standard Class,C1875,Customer_875,Consumer,India,Mumbai,Telangana,South,Technology,Binders,11681,9,0.16,-1950
+877,CA-2019-100876,2021-05-26,2021-05-28,Second Class,C1876,Customer_876,Home Office,India,Mumbai,Delhi,Central,Technology,Binders,79786,3,0.18,5482
+878,CA-2019-100877,2021-05-27,2021-05-29,Standard Class,C1877,Customer_877,Corporate,India,Kolkata,Karnataka,East,Technology,Storage,37414,4,0.24,7746
+879,CA-2019-100878,2021-05-28,2021-05-30,Standard Class,C1878,Customer_878,Corporate,India,Hyderabad,Tamil Nadu,West,Technology,Phones,90739,3,0.22,7595
+880,CA-2019-100879,2021-05-29,2021-05-31,Standard Class,C1879,Customer_879,Consumer,India,Kolkata,Delhi,South,Technology,Tables,10545,4,0.05,7567
+881,CA-2019-100880,2021-05-30,2021-06-01,Standard Class,C1880,Customer_880,Consumer,India,Kolkata,Telangana,East,Technology,Binders,57757,9,0.22,845
+882,CA-2019-100881,2021-05-31,2021-06-02,First Class,C1881,Customer_881,Consumer,India,Mumbai,Maharashtra,North,Technology,Binders,2208,1,0.03,-3870
+883,CA-2019-100882,2021-06-01,2021-06-03,Standard Class,C1882,Customer_882,Home Office,India,Hyderabad,Maharashtra,Central,Office Supplies,Tables,95622,4,0.28,-4491
+884,CA-2019-100883,2021-06-02,2021-06-04,Standard Class,C1883,Customer_883,Home Office,India,Kolkata,Karnataka,East,Technology,Phones,59554,7,0.21,-1544
+885,CA-2019-100884,2021-06-03,2021-06-05,Standard Class,C1884,Customer_884,Corporate,India,Bangalore,Tamil Nadu,East,Furniture,Storage,97695,6,0.03,9728
+886,CA-2019-100885,2021-06-04,2021-06-06,Standard Class,C1885,Customer_885,Corporate,India,Chennai,Karnataka,East,Office Supplies,Storage,43604,9,0.25,14579
+887,CA-2019-100886,2021-06-05,2021-06-07,Standard Class,C1886,Customer_886,Home Office,India,Bangalore,Maharashtra,West,Furniture,Storage,26823,3,0.2,5079
+888,CA-2019-100887,2021-06-06,2021-06-08,Standard Class,C1887,Customer_887,Corporate,India,Chennai,Karnataka,West,Technology,Phones,88896,1,0.21,11027
+889,CA-2019-100888,2021-06-07,2021-06-09,Second Class,C1888,Customer_888,Home Office,India,Hyderabad,Karnataka,North,Office Supplies,Storage,47856,8,0.15,9560
+890,CA-2019-100889,2021-06-08,2021-06-10,Second Class,C1889,Customer_889,Corporate,India,Chennai,Maharashtra,South,Office Supplies,Chairs,72632,6,0.18,5355
+891,CA-2019-100890,2021-06-09,2021-06-11,First Class,C1890,Customer_890,Home Office,India,Delhi,Maharashtra,West,Furniture,Accessories,46265,7,0.13,-2939
+892,CA-2019-100891,2021-06-10,2021-06-12,Second Class,C1891,Customer_891,Corporate,India,Kolkata,Delhi,West,Office Supplies,Phones,6085,8,0.17,-1713
+893,CA-2019-100892,2021-06-11,2021-06-13,First Class,C1892,Customer_892,Corporate,India,Chennai,Delhi,West,Furniture,Phones,86213,1,0.24,6929
+894,CA-2019-100893,2021-06-12,2021-06-14,Second Class,C1893,Customer_893,Home Office,India,Delhi,Tamil Nadu,West,Office Supplies,Chairs,11511,9,0.06,5376
+895,CA-2019-100894,2021-06-13,2021-06-15,Second Class,C1894,Customer_894,Consumer,India,Bangalore,Telangana,North,Office Supplies,Tables,14177,1,0.26,650
+896,CA-2019-100895,2021-06-14,2021-06-16,Second Class,C1895,Customer_895,Home Office,India,Delhi,Telangana,East,Technology,Storage,73327,7,0.09,4254
+897,CA-2019-100896,2021-06-15,2021-06-17,First Class,C1896,Customer_896,Home Office,India,Chennai,Tamil Nadu,Central,Technology,Phones,55296,8,0.04,-2137
+898,CA-2019-100897,2021-06-16,2021-06-18,First Class,C1897,Customer_897,Consumer,India,Delhi,Maharashtra,Central,Technology,Phones,11442,5,0.19,12981
+899,CA-2019-100898,2021-06-17,2021-06-19,Second Class,C1898,Customer_898,Corporate,India,Delhi,Tamil Nadu,East,Technology,Binders,43293,6,0.16,-4685
+900,CA-2019-100899,2021-06-18,2021-06-20,Second Class,C1899,Customer_899,Consumer,India,Bangalore,Tamil Nadu,South,Furniture,Accessories,39066,9,0.09,12826
+901,CA-2019-100900,2021-06-19,2021-06-21,First Class,C1900,Customer_900,Consumer,India,Bangalore,Delhi,North,Office Supplies,Tables,53808,2,0.19,1315
+902,CA-2019-100901,2021-06-20,2021-06-22,First Class,C1901,Customer_901,Consumer,India,Hyderabad,Maharashtra,North,Office Supplies,Binders,68326,2,0.21,-4980
+903,CA-2019-100902,2021-06-21,2021-06-23,Second Class,C1902,Customer_902,Corporate,India,Chennai,Delhi,West,Technology,Accessories,80272,9,0.08,13467
+904,CA-2019-100903,2021-06-22,2021-06-24,Second Class,C1903,Customer_903,Home Office,India,Hyderabad,Karnataka,East,Office Supplies,Tables,1586,9,0.03,3234
+905,CA-2019-100904,2021-06-23,2021-06-25,Second Class,C1904,Customer_904,Consumer,India,Hyderabad,Maharashtra,West,Technology,Storage,87695,5,0.15,2395
+906,CA-2019-100905,2021-06-24,2021-06-26,Second Class,C1905,Customer_905,Corporate,India,Delhi,West Bengal,Central,Technology,Accessories,60107,4,0.08,845
+907,CA-2019-100906,2021-06-25,2021-06-27,First Class,C1906,Customer_906,Corporate,India,Mumbai,Tamil Nadu,Central,Office Supplies,Tables,65406,7,0.1,14567
+908,CA-2019-100907,2021-06-26,2021-06-28,Standard Class,C1907,Customer_907,Home Office,India,Delhi,Tamil Nadu,East,Technology,Phones,14823,3,0.15,13876
+909,CA-2019-100908,2021-06-27,2021-06-29,First Class,C1908,Customer_908,Home Office,India,Chennai,Maharashtra,Central,Furniture,Tables,48024,6,0.22,6515
+910,CA-2019-100909,2021-06-28,2021-06-30,First Class,C1909,Customer_909,Consumer,India,Mumbai,West Bengal,North,Technology,Storage,21149,8,0.0,7581
+911,CA-2019-100910,2021-06-29,2021-07-01,Standard Class,C1910,Customer_910,Corporate,India,Hyderabad,Telangana,West,Technology,Chairs,68456,2,0.14,5293
+912,CA-2019-100911,2021-06-30,2021-07-02,Standard Class,C1911,Customer_911,Home Office,India,Delhi,Maharashtra,North,Furniture,Storage,2257,2,0.04,14361
+913,CA-2019-100912,2021-07-01,2021-07-03,First Class,C1912,Customer_912,Consumer,India,Bangalore,Tamil Nadu,East,Technology,Storage,95161,8,0.26,6702
+914,CA-2019-100913,2021-07-02,2021-07-04,First Class,C1913,Customer_913,Corporate,India,Chennai,Telangana,East,Technology,Binders,17840,4,0.08,6712
+915,CA-2019-100914,2021-07-03,2021-07-05,Standard Class,C1914,Customer_914,Corporate,India,Delhi,Tamil Nadu,Central,Technology,Chairs,94405,5,0.12,11020
+916,CA-2019-100915,2021-07-04,2021-07-06,Standard Class,C1915,Customer_915,Home Office,India,Bangalore,Maharashtra,South,Furniture,Storage,12369,8,0.01,-3767
+917,CA-2019-100916,2021-07-05,2021-07-07,Standard Class,C1916,Customer_916,Corporate,India,Chennai,Telangana,South,Technology,Accessories,90780,4,0.04,-1742
+918,CA-2019-100917,2021-07-06,2021-07-08,First Class,C1917,Customer_917,Corporate,India,Mumbai,Karnataka,East,Technology,Storage,1160,4,0.0,1489
+919,CA-2019-100918,2021-07-07,2021-07-09,Second Class,C1918,Customer_918,Home Office,India,Mumbai,Delhi,North,Office Supplies,Accessories,75542,4,0.11,-4921
+920,CA-2019-100919,2021-07-08,2021-07-10,Standard Class,C1919,Customer_919,Corporate,India,Chennai,Maharashtra,West,Furniture,Chairs,17627,3,0.24,4781
+921,CA-2019-100920,2021-07-09,2021-07-11,Second Class,C1920,Customer_920,Corporate,India,Hyderabad,Karnataka,South,Furniture,Tables,75101,6,0.17,2639
+922,CA-2019-100921,2021-07-10,2021-07-12,Second Class,C1921,Customer_921,Consumer,India,Bangalore,West Bengal,South,Furniture,Binders,50248,5,0.25,2845
+923,CA-2019-100922,2021-07-11,2021-07-13,First Class,C1922,Customer_922,Corporate,India,Mumbai,Tamil Nadu,North,Technology,Storage,84173,3,0.05,3025
+924,CA-2019-100923,2021-07-12,2021-07-14,First Class,C1923,Customer_923,Home Office,India,Hyderabad,Tamil Nadu,East,Furniture,Phones,52700,5,0.2,3364
+925,CA-2019-100924,2021-07-13,2021-07-15,Second Class,C1924,Customer_924,Corporate,India,Chennai,Maharashtra,Central,Furniture,Binders,80151,1,0.22,-4950
+926,CA-2019-100925,2021-07-14,2021-07-16,First Class,C1925,Customer_925,Home Office,India,Delhi,West Bengal,North,Technology,Binders,47793,8,0.1,11575
+927,CA-2019-100926,2021-07-15,2021-07-17,Standard Class,C1926,Customer_926,Home Office,India,Chennai,Maharashtra,East,Office Supplies,Tables,14488,2,0.03,8014
+928,CA-2019-100927,2021-07-16,2021-07-18,Standard Class,C1927,Customer_927,Corporate,India,Chennai,Delhi,West,Furniture,Storage,82308,9,0.22,4942
+929,CA-2019-100928,2021-07-17,2021-07-19,Second Class,C1928,Customer_928,Home Office,India,Chennai,Maharashtra,East,Furniture,Accessories,28858,6,0.16,3373
+930,CA-2019-100929,2021-07-18,2021-07-20,Second Class,C1929,Customer_929,Consumer,India,Bangalore,Tamil Nadu,Central,Furniture,Tables,97618,3,0.14,-3333
+931,CA-2019-100930,2021-07-19,2021-07-21,Standard Class,C1930,Customer_930,Home Office,India,Kolkata,Tamil Nadu,East,Furniture,Tables,8412,9,0.25,10498
+932,CA-2019-100931,2021-07-20,2021-07-22,Standard Class,C1931,Customer_931,Consumer,India,Hyderabad,Telangana,East,Technology,Phones,46717,6,0.15,13769
+933,CA-2019-100932,2021-07-21,2021-07-23,Second Class,C1932,Customer_932,Home Office,India,Delhi,Karnataka,North,Furniture,Accessories,71174,6,0.09,3677
+934,CA-2019-100933,2021-07-22,2021-07-24,Standard Class,C1933,Customer_933,Corporate,India,Bangalore,Delhi,Central,Technology,Storage,52809,6,0.22,-2401
+935,CA-2019-100934,2021-07-23,2021-07-25,First Class,C1934,Customer_934,Home Office,India,Chennai,Telangana,Central,Technology,Accessories,30344,2,0.08,7163
+936,CA-2019-100935,2021-07-24,2021-07-26,First Class,C1935,Customer_935,Home Office,India,Delhi,Telangana,South,Office Supplies,Phones,27311,1,0.08,3784
+937,CA-2019-100936,2021-07-25,2021-07-27,Second Class,C1936,Customer_936,Home Office,India,Bangalore,Telangana,South,Furniture,Binders,3790,5,0.06,-3257
+938,CA-2019-100937,2021-07-26,2021-07-28,First Class,C1937,Customer_937,Consumer,India,Mumbai,Karnataka,West,Furniture,Accessories,48203,4,0.03,-1800
+939,CA-2019-100938,2021-07-27,2021-07-29,Second Class,C1938,Customer_938,Consumer,India,Delhi,Delhi,West,Furniture,Chairs,54656,5,0.24,11672
+940,CA-2019-100939,2021-07-28,2021-07-30,First Class,C1939,Customer_939,Consumer,India,Hyderabad,Tamil Nadu,Central,Office Supplies,Chairs,68137,4,0.21,-1416
+941,CA-2019-100940,2021-07-29,2021-07-31,First Class,C1940,Customer_940,Consumer,India,Kolkata,Telangana,East,Furniture,Chairs,21178,9,0.11,1795
+942,CA-2019-100941,2021-07-30,2021-08-01,Second Class,C1941,Customer_941,Consumer,India,Kolkata,Telangana,South,Technology,Binders,55070,3,0.22,1939
+943,CA-2019-100942,2021-07-31,2021-08-02,Standard Class,C1942,Customer_942,Corporate,India,Delhi,Telangana,West,Furniture,Chairs,75429,9,0.29,5545
+944,CA-2019-100943,2021-08-01,2021-08-03,Second Class,C1943,Customer_943,Home Office,India,Delhi,Maharashtra,Central,Office Supplies,Phones,94312,7,0.14,-469
+945,CA-2019-100944,2021-08-02,2021-08-04,Second Class,C1944,Customer_944,Home Office,India,Hyderabad,Tamil Nadu,East,Furniture,Accessories,85564,8,0.15,-887
+946,CA-2019-100945,2021-08-03,2021-08-05,Standard Class,C1945,Customer_945,Corporate,India,Chennai,Karnataka,North,Office Supplies,Phones,73128,3,0.16,14678
+947,CA-2019-100946,2021-08-04,2021-08-06,First Class,C1946,Customer_946,Corporate,India,Chennai,Karnataka,East,Furniture,Accessories,81949,4,0.08,13259
+948,CA-2019-100947,2021-08-05,2021-08-07,Second Class,C1947,Customer_947,Corporate,India,Hyderabad,Maharashtra,South,Office Supplies,Phones,48240,7,0.07,12228
+949,CA-2019-100948,2021-08-06,2021-08-08,Second Class,C1948,Customer_948,Corporate,India,Chennai,Telangana,East,Furniture,Phones,52790,2,0.15,-3839
+950,CA-2019-100949,2021-08-07,2021-08-09,Second Class,C1949,Customer_949,Consumer,India,Delhi,West Bengal,South,Furniture,Tables,8462,2,0.15,8549
+951,CA-2019-100950,2021-08-08,2021-08-10,First Class,C1950,Customer_950,Home Office,India,Kolkata,Tamil Nadu,North,Office Supplies,Storage,98538,5,0.09,14580
+952,CA-2019-100951,2021-08-09,2021-08-11,First Class,C1951,Customer_951,Corporate,India,Mumbai,Karnataka,East,Furniture,Binders,26347,8,0.17,-1188
+953,CA-2019-100952,2021-08-10,2021-08-12,Standard Class,C1952,Customer_952,Corporate,India,Kolkata,West Bengal,North,Office Supplies,Phones,22942,8,0.23,-529
+954,CA-2019-100953,2021-08-11,2021-08-13,Second Class,C1953,Customer_953,Home Office,India,Chennai,West Bengal,South,Furniture,Binders,87674,6,0.21,5619
+955,CA-2019-100954,2021-08-12,2021-08-14,Standard Class,C1954,Customer_954,Corporate,India,Bangalore,Tamil Nadu,South,Technology,Binders,14102,1,0.04,-2287
+956,CA-2019-100955,2021-08-13,2021-08-15,Standard Class,C1955,Customer_955,Consumer,India,Kolkata,Karnataka,South,Office Supplies,Storage,35546,3,0.19,10772
+957,CA-2019-100956,2021-08-14,2021-08-16,Second Class,C1956,Customer_956,Consumer,India,Chennai,West Bengal,Central,Office Supplies,Tables,83183,2,0.0,1751
+958,CA-2019-100957,2021-08-15,2021-08-17,Second Class,C1957,Customer_957,Consumer,India,Hyderabad,Karnataka,South,Furniture,Phones,74464,3,0.12,4197
+959,CA-2019-100958,2021-08-16,2021-08-18,Standard Class,C1958,Customer_958,Corporate,India,Delhi,West Bengal,West,Technology,Phones,61922,4,0.14,12248
+960,CA-2019-100959,2021-08-17,2021-08-19,First Class,C1959,Customer_959,Home Office,India,Hyderabad,Tamil Nadu,East,Office Supplies,Storage,24040,5,0.24,6302
+961,CA-2019-100960,2021-08-18,2021-08-20,Standard Class,C1960,Customer_960,Corporate,India,Mumbai,Tamil Nadu,Central,Technology,Chairs,63492,7,0.26,170
+962,CA-2019-100961,2021-08-19,2021-08-21,First Class,C1961,Customer_961,Home Office,India,Bangalore,Karnataka,North,Office Supplies,Storage,49144,9,0.22,-2335
+963,CA-2019-100962,2021-08-20,2021-08-22,First Class,C1962,Customer_962,Consumer,India,Kolkata,Tamil Nadu,North,Furniture,Binders,11040,2,0.23,-4474
+964,CA-2019-100963,2021-08-21,2021-08-23,Standard Class,C1963,Customer_963,Consumer,India,Chennai,Delhi,West,Technology,Tables,14936,6,0.28,13791
+965,CA-2019-100964,2021-08-22,2021-08-24,Second Class,C1964,Customer_964,Home Office,India,Kolkata,Tamil Nadu,East,Technology,Binders,46545,2,0.15,1181
+966,CA-2019-100965,2021-08-23,2021-08-25,Standard Class,C1965,Customer_965,Corporate,India,Mumbai,Maharashtra,West,Office Supplies,Phones,89923,4,0.08,3324
+967,CA-2019-100966,2021-08-24,2021-08-26,Standard Class,C1966,Customer_966,Corporate,India,Bangalore,Tamil Nadu,East,Technology,Chairs,58673,1,0.11,-1311
+968,CA-2019-100967,2021-08-25,2021-08-27,First Class,C1967,Customer_967,Corporate,India,Kolkata,Karnataka,North,Furniture,Phones,83279,1,0.13,13452
+969,CA-2019-100968,2021-08-26,2021-08-28,Standard Class,C1968,Customer_968,Consumer,India,Mumbai,Telangana,West,Technology,Accessories,33423,6,0.09,12559
+970,CA-2019-100969,2021-08-27,2021-08-29,Second Class,C1969,Customer_969,Corporate,India,Bangalore,West Bengal,North,Technology,Chairs,69359,5,0.09,8846
+971,CA-2019-100970,2021-08-28,2021-08-30,Standard Class,C1970,Customer_970,Home Office,India,Kolkata,Delhi,East,Furniture,Tables,50824,9,0.29,11902
+972,CA-2019-100971,2021-08-29,2021-08-31,Standard Class,C1971,Customer_971,Corporate,India,Chennai,Karnataka,West,Technology,Tables,83702,4,0.3,4752
+973,CA-2019-100972,2021-08-30,2021-09-01,First Class,C1972,Customer_972,Corporate,India,Mumbai,Karnataka,West,Technology,Binders,67958,1,0.19,7279
+974,CA-2019-100973,2021-08-31,2021-09-02,Second Class,C1973,Customer_973,Home Office,India,Chennai,West Bengal,Central,Furniture,Binders,99687,9,0.24,3861
+975,CA-2019-100974,2021-09-01,2021-09-03,Second Class,C1974,Customer_974,Home Office,India,Mumbai,West Bengal,Central,Furniture,Chairs,35659,8,0.22,11005
+976,CA-2019-100975,2021-09-02,2021-09-04,First Class,C1975,Customer_975,Consumer,India,Chennai,Maharashtra,East,Technology,Phones,85575,6,0.2,-1464
+977,CA-2019-100976,2021-09-03,2021-09-05,Second Class,C1976,Customer_976,Consumer,India,Hyderabad,Karnataka,East,Furniture,Chairs,28515,7,0.04,229
+978,CA-2019-100977,2021-09-04,2021-09-06,Second Class,C1977,Customer_977,Corporate,India,Chennai,Delhi,West,Technology,Accessories,63988,8,0.04,12408
+979,CA-2019-100978,2021-09-05,2021-09-07,Standard Class,C1978,Customer_978,Corporate,India,Hyderabad,Maharashtra,Central,Office Supplies,Storage,81370,8,0.27,3890
+980,CA-2019-100979,2021-09-06,2021-09-08,First Class,C1979,Customer_979,Consumer,India,Kolkata,Maharashtra,East,Office Supplies,Chairs,5731,8,0.0,2498
+981,CA-2019-100980,2021-09-07,2021-09-09,Second Class,C1980,Customer_980,Corporate,India,Kolkata,Delhi,West,Technology,Storage,48626,7,0.2,11455
+982,CA-2019-100981,2021-09-08,2021-09-10,First Class,C1981,Customer_981,Corporate,India,Chennai,West Bengal,East,Technology,Chairs,14732,3,0.24,-3547
+983,CA-2019-100982,2021-09-09,2021-09-11,Standard Class,C1982,Customer_982,Home Office,India,Mumbai,West Bengal,South,Technology,Storage,25526,9,0.22,-3557
+984,CA-2019-100983,2021-09-10,2021-09-12,Second Class,C1983,Customer_983,Corporate,India,Kolkata,Karnataka,Central,Furniture,Accessories,97373,7,0.04,9619
+985,CA-2019-100984,2021-09-11,2021-09-13,First Class,C1984,Customer_984,Home Office,India,Kolkata,Maharashtra,East,Technology,Phones,54874,1,0.19,-3435
+986,CA-2019-100985,2021-09-12,2021-09-14,Second Class,C1985,Customer_985,Consumer,India,Chennai,Delhi,North,Furniture,Accessories,78645,1,0.04,-1443
+987,CA-2019-100986,2021-09-13,2021-09-15,First Class,C1986,Customer_986,Corporate,India,Mumbai,Delhi,West,Furniture,Chairs,15420,9,0.14,4231
+988,CA-2019-100987,2021-09-14,2021-09-16,Standard Class,C1987,Customer_987,Home Office,India,Chennai,Delhi,West,Technology,Binders,23248,2,0.2,8355
+989,CA-2019-100988,2021-09-15,2021-09-17,Standard Class,C1988,Customer_988,Home Office,India,Delhi,Maharashtra,Central,Office Supplies,Tables,25027,8,0.11,8099
+990,CA-2019-100989,2021-09-16,2021-09-18,Second Class,C1989,Customer_989,Home Office,India,Chennai,Tamil Nadu,Central,Technology,Phones,35668,6,0.16,7859
+991,CA-2019-100990,2021-09-17,2021-09-19,Second Class,C1990,Customer_990,Home Office,India,Mumbai,Tamil Nadu,West,Office Supplies,Phones,88066,9,0.28,1668
+992,CA-2019-100991,2021-09-18,2021-09-20,First Class,C1991,Customer_991,Corporate,India,Kolkata,Karnataka,East,Furniture,Accessories,47740,2,0.09,-4732
+993,CA-2019-100992,2021-09-19,2021-09-21,Second Class,C1992,Customer_992,Consumer,India,Kolkata,Telangana,Central,Office Supplies,Binders,62865,4,0.05,-3188
+994,CA-2019-100993,2021-09-20,2021-09-22,Standard Class,C1993,Customer_993,Home Office,India,Bangalore,Maharashtra,Central,Technology,Chairs,53138,3,0.27,4430
+995,CA-2019-100994,2021-09-21,2021-09-23,Standard Class,C1994,Customer_994,Consumer,India,Chennai,Telangana,West,Office Supplies,Binders,28310,6,0.14,3615
+996,CA-2019-100995,2021-09-22,2021-09-24,Standard Class,C1995,Customer_995,Home Office,India,Kolkata,Maharashtra,West,Office Supplies,Accessories,84711,8,0.15,9816
+997,CA-2019-100996,2021-09-23,2021-09-25,Second Class,C1996,Customer_996,Home Office,India,Delhi,Tamil Nadu,East,Technology,Phones,28834,6,0.29,14632
+998,CA-2019-100997,2021-09-24,2021-09-26,First Class,C1997,Customer_997,Home Office,India,Kolkata,West Bengal,West,Office Supplies,Chairs,11163,3,0.08,8092
+999,CA-2019-100998,2021-09-25,2021-09-27,Standard Class,C1998,Customer_998,Consumer,India,Hyderabad,Tamil Nadu,South,Technology,Accessories,95152,7,0.24,8863
+1000,CA-2019-100999,2021-09-26,2021-09-28,Standard Class,C1999,Customer_999,Consumer,India,Hyderabad,Telangana,East,Technology,Tables,8560,2,0.17,9019
+1001,CA-2019-101000,2021-09-27,2021-09-29,Second Class,C2000,Customer_1000,Consumer,India,Delhi,Maharashtra,North,Office Supplies,Tables,11267,5,0.21,3246
+1002,CA-2019-101001,2021-09-28,2021-09-30,Second Class,C2001,Customer_1001,Corporate,India,Kolkata,Telangana,East,Office Supplies,Tables,43589,8,0.14,-3070
+1003,CA-2019-101002,2021-09-29,2021-10-01,Second Class,C2002,Customer_1002,Consumer,India,Kolkata,Delhi,South,Office Supplies,Storage,83243,9,0.12,13581
+1004,CA-2019-101003,2021-09-30,2021-10-02,Second Class,C2003,Customer_1003,Corporate,India,Mumbai,Maharashtra,North,Office Supplies,Phones,58893,8,0.04,9292
+1005,CA-2019-101004,2021-10-01,2021-10-03,First Class,C2004,Customer_1004,Corporate,India,Kolkata,Karnataka,East,Office Supplies,Phones,93984,4,0.3,10141
+1006,CA-2019-101005,2021-10-02,2021-10-04,Second Class,C2005,Customer_1005,Consumer,India,Delhi,Tamil Nadu,West,Technology,Binders,63796,8,0.22,12145
+1007,CA-2019-101006,2021-10-03,2021-10-05,First Class,C2006,Customer_1006,Home Office,India,Mumbai,Karnataka,North,Office Supplies,Binders,15284,8,0.14,8724
+1008,CA-2019-101007,2021-10-04,2021-10-06,First Class,C2007,Customer_1007,Home Office,India,Kolkata,Tamil Nadu,Central,Technology,Tables,25348,5,0.15,8982
+1009,CA-2019-101008,2021-10-05,2021-10-07,Standard Class,C2008,Customer_1008,Corporate,India,Mumbai,Tamil Nadu,West,Office Supplies,Accessories,66743,9,0.0,9627
+1010,CA-2019-101009,2021-10-06,2021-10-08,Standard Class,C2009,Customer_1009,Home Office,India,Hyderabad,Karnataka,East,Office Supplies,Tables,24688,9,0.01,3945
+1011,CA-2019-101010,2021-10-07,2021-10-09,Second Class,C2010,Customer_1010,Home Office,India,Hyderabad,Karnataka,West,Office Supplies,Chairs,99462,2,0.24,-4386
+1012,CA-2019-101011,2021-10-08,2021-10-10,Standard Class,C2011,Customer_1011,Corporate,India,Kolkata,Delhi,West,Office Supplies,Chairs,80101,3,0.01,4967
+1013,CA-2019-101012,2021-10-09,2021-10-11,First Class,C2012,Customer_1012,Consumer,India,Bangalore,Telangana,West,Furniture,Tables,76806,1,0.23,3920
+1014,CA-2019-101013,2021-10-10,2021-10-12,Second Class,C2013,Customer_1013,Corporate,India,Hyderabad,Karnataka,Central,Furniture,Accessories,65816,2,0.21,7575
+1015,CA-2019-101014,2021-10-11,2021-10-13,Second Class,C2014,Customer_1014,Consumer,India,Mumbai,West Bengal,West,Office Supplies,Binders,35917,7,0.2,-2184
+1016,CA-2019-101015,2021-10-12,2021-10-14,Second Class,C2015,Customer_1015,Consumer,India,Delhi,Maharashtra,Central,Furniture,Tables,80872,9,0.16,-114
+1017,CA-2019-101016,2021-10-13,2021-10-15,Second Class,C2016,Customer_1016,Corporate,India,Bangalore,Telangana,East,Furniture,Accessories,14163,7,0.1,86
+1018,CA-2019-101017,2021-10-14,2021-10-16,Standard Class,C2017,Customer_1017,Home Office,India,Kolkata,Delhi,South,Technology,Accessories,63352,9,0.29,-1846
+1019,CA-2019-101018,2021-10-15,2021-10-17,Second Class,C2018,Customer_1018,Consumer,India,Kolkata,Tamil Nadu,Central,Furniture,Chairs,56056,6,0.27,6634
+1020,CA-2019-101019,2021-10-16,2021-10-18,First Class,C2019,Customer_1019,Corporate,India,Bangalore,Telangana,West,Technology,Binders,75069,2,0.14,11254
+1021,CA-2019-101020,2021-10-17,2021-10-19,Second Class,C2020,Customer_1020,Corporate,India,Chennai,West Bengal,Central,Office Supplies,Accessories,61869,9,0.05,11158
+1022,CA-2019-101021,2021-10-18,2021-10-20,Standard Class,C2021,Customer_1021,Corporate,India,Bangalore,Karnataka,North,Office Supplies,Tables,54390,2,0.07,12017
+1023,CA-2019-101022,2021-10-19,2021-10-21,First Class,C2022,Customer_1022,Consumer,India,Delhi,Karnataka,East,Office Supplies,Storage,29268,8,0.0,926
+1024,CA-2019-101023,2021-10-20,2021-10-22,Standard Class,C2023,Customer_1023,Home Office,India,Kolkata,West Bengal,West,Furniture,Storage,94817,9,0.26,13794
+1025,CA-2019-101024,2021-10-21,2021-10-23,Standard Class,C2024,Customer_1024,Home Office,India,Mumbai,Maharashtra,North,Office Supplies,Accessories,11247,3,0.11,-461
+1026,CA-2019-101025,2021-10-22,2021-10-24,Standard Class,C2025,Customer_1025,Corporate,India,Hyderabad,West Bengal,North,Technology,Tables,20997,9,0.15,-3706
+1027,CA-2019-101026,2021-10-23,2021-10-25,Standard Class,C2026,Customer_1026,Consumer,India,Chennai,Tamil Nadu,Central,Furniture,Accessories,63631,8,0.16,12618
+1028,CA-2019-101027,2021-10-24,2021-10-26,Second Class,C2027,Customer_1027,Home Office,India,Mumbai,Telangana,North,Furniture,Chairs,99504,3,0.24,4518
+1029,CA-2019-101028,2021-10-25,2021-10-27,Standard Class,C2028,Customer_1028,Corporate,India,Bangalore,West Bengal,West,Technology,Binders,22671,6,0.18,10092
+1030,CA-2019-101029,2021-10-26,2021-10-28,Second Class,C2029,Customer_1029,Home Office,India,Kolkata,Telangana,North,Furniture,Accessories,44106,8,0.02,2733
+1031,CA-2019-101030,2021-10-27,2021-10-29,Second Class,C2030,Customer_1030,Home Office,India,Delhi,Delhi,North,Furniture,Accessories,67100,8,0.11,-4535
+1032,CA-2019-101031,2021-10-28,2021-10-30,Standard Class,C2031,Customer_1031,Consumer,India,Bangalore,West Bengal,Central,Technology,Chairs,41394,3,0.14,-887
+1033,CA-2019-101032,2021-10-29,2021-10-31,First Class,C2032,Customer_1032,Corporate,India,Bangalore,West Bengal,West,Office Supplies,Accessories,60718,9,0.22,12301
+1034,CA-2019-101033,2021-10-30,2021-11-01,Standard Class,C2033,Customer_1033,Home Office,India,Mumbai,Tamil Nadu,South,Furniture,Phones,40593,7,0.24,-195
+1035,CA-2019-101034,2021-10-31,2021-11-02,Standard Class,C2034,Customer_1034,Home Office,India,Mumbai,Tamil Nadu,East,Technology,Phones,75575,7,0.0,7305
+1036,CA-2019-101035,2021-11-01,2021-11-03,Second Class,C2035,Customer_1035,Consumer,India,Kolkata,Maharashtra,South,Furniture,Tables,83290,5,0.18,13307
+1037,CA-2019-101036,2021-11-02,2021-11-04,Second Class,C2036,Customer_1036,Consumer,India,Mumbai,Tamil Nadu,South,Technology,Accessories,16277,2,0.01,-4090
+1038,CA-2019-101037,2021-11-03,2021-11-05,Second Class,C2037,Customer_1037,Home Office,India,Chennai,Tamil Nadu,West,Furniture,Tables,5956,3,0.25,7659
+1039,CA-2019-101038,2021-11-04,2021-11-06,Second Class,C2038,Customer_1038,Consumer,India,Kolkata,Tamil Nadu,West,Office Supplies,Accessories,9515,9,0.07,4026
+1040,CA-2019-101039,2021-11-05,2021-11-07,Standard Class,C2039,Customer_1039,Consumer,India,Delhi,West Bengal,North,Technology,Chairs,65302,1,0.1,10480
+1041,CA-2019-101040,2021-11-06,2021-11-08,First Class,C2040,Customer_1040,Corporate,India,Chennai,West Bengal,East,Office Supplies,Binders,63893,4,0.07,12515
+1042,CA-2019-101041,2021-11-07,2021-11-09,First Class,C2041,Customer_1041,Corporate,India,Bangalore,Tamil Nadu,Central,Technology,Binders,98819,7,0.26,5795
+1043,CA-2019-101042,2021-11-08,2021-11-10,First Class,C2042,Customer_1042,Home Office,India,Hyderabad,Karnataka,West,Furniture,Tables,88469,6,0.09,-2443
+1044,CA-2019-101043,2021-11-09,2021-11-11,First Class,C2043,Customer_1043,Home Office,India,Mumbai,Tamil Nadu,West,Furniture,Phones,1585,4,0.22,11454
+1045,CA-2019-101044,2021-11-10,2021-11-12,Second Class,C2044,Customer_1044,Home Office,India,Delhi,Tamil Nadu,North,Furniture,Storage,9473,7,0.18,-3499
+1046,CA-2019-101045,2021-11-11,2021-11-13,Standard Class,C2045,Customer_1045,Consumer,India,Kolkata,Telangana,East,Furniture,Storage,17529,5,0.26,10903
+1047,CA-2019-101046,2021-11-12,2021-11-14,Second Class,C2046,Customer_1046,Corporate,India,Mumbai,Maharashtra,Central,Technology,Accessories,95010,2,0.06,9658
+1048,CA-2019-101047,2021-11-13,2021-11-15,Second Class,C2047,Customer_1047,Home Office,India,Chennai,Tamil Nadu,East,Technology,Binders,95501,8,0.16,-2227
+1049,CA-2019-101048,2021-11-14,2021-11-16,Standard Class,C2048,Customer_1048,Corporate,India,Bangalore,Tamil Nadu,East,Furniture,Tables,62508,6,0.25,9330
+1050,CA-2019-101049,2021-11-15,2021-11-17,Standard Class,C2049,Customer_1049,Consumer,India,Bangalore,Telangana,North,Office Supplies,Accessories,8443,6,0.18,9434
+1051,CA-2019-101050,2021-11-16,2021-11-18,Standard Class,C2050,Customer_1050,Corporate,India,Mumbai,Maharashtra,South,Furniture,Chairs,84641,7,0.0,14748
+1052,CA-2019-101051,2021-11-17,2021-11-19,Second Class,C2051,Customer_1051,Consumer,India,Kolkata,Tamil Nadu,West,Office Supplies,Tables,1132,8,0.08,3609
+1053,CA-2019-101052,2021-11-18,2021-11-20,First Class,C2052,Customer_1052,Home Office,India,Kolkata,Tamil Nadu,South,Technology,Phones,10790,7,0.21,-4943
+1054,CA-2019-101053,2021-11-19,2021-11-21,Second Class,C2053,Customer_1053,Consumer,India,Mumbai,Delhi,South,Technology,Accessories,55641,6,0.18,-1223
+1055,CA-2019-101054,2021-11-20,2021-11-22,Second Class,C2054,Customer_1054,Consumer,India,Hyderabad,Telangana,South,Furniture,Accessories,40056,5,0.27,6067
+1056,CA-2019-101055,2021-11-21,2021-11-23,Standard Class,C2055,Customer_1055,Consumer,India,Mumbai,Maharashtra,North,Furniture,Binders,44857,1,0.28,13276
+1057,CA-2019-101056,2021-11-22,2021-11-24,Second Class,C2056,Customer_1056,Consumer,India,Mumbai,Maharashtra,Central,Furniture,Binders,40344,5,0.24,-1477
+1058,CA-2019-101057,2021-11-23,2021-11-25,First Class,C2057,Customer_1057,Home Office,India,Hyderabad,Delhi,East,Technology,Storage,80861,6,0.06,-258
+1059,CA-2019-101058,2021-11-24,2021-11-26,First Class,C2058,Customer_1058,Corporate,India,Delhi,Maharashtra,South,Furniture,Tables,17287,2,0.11,7441
+1060,CA-2019-101059,2021-11-25,2021-11-27,Second Class,C2059,Customer_1059,Home Office,India,Mumbai,Telangana,Central,Furniture,Storage,47916,6,0.29,8342
+1061,CA-2019-101060,2021-11-26,2021-11-28,Standard Class,C2060,Customer_1060,Home Office,India,Delhi,Karnataka,North,Office Supplies,Phones,68173,4,0.15,5733
+1062,CA-2019-101061,2021-11-27,2021-11-29,Second Class,C2061,Customer_1061,Consumer,India,Chennai,West Bengal,Central,Technology,Storage,7290,6,0.1,470
+1063,CA-2019-101062,2021-11-28,2021-11-30,First Class,C2062,Customer_1062,Home Office,India,Mumbai,West Bengal,North,Furniture,Binders,53063,8,0.29,-3681
+1064,CA-2019-101063,2021-11-29,2021-12-01,First Class,C2063,Customer_1063,Consumer,India,Mumbai,Telangana,East,Office Supplies,Accessories,67448,1,0.21,8438
+1065,CA-2019-101064,2021-11-30,2021-12-02,Second Class,C2064,Customer_1064,Corporate,India,Kolkata,Maharashtra,West,Office Supplies,Storage,21294,9,0.21,342
+1066,CA-2019-101065,2021-12-01,2021-12-03,First Class,C2065,Customer_1065,Consumer,India,Mumbai,West Bengal,West,Furniture,Tables,57436,7,0.12,12383
+1067,CA-2019-101066,2021-12-02,2021-12-04,Second Class,C2066,Customer_1066,Corporate,India,Hyderabad,Tamil Nadu,East,Technology,Tables,29526,7,0.03,7438
+1068,CA-2019-101067,2021-12-03,2021-12-05,First Class,C2067,Customer_1067,Home Office,India,Delhi,Tamil Nadu,North,Office Supplies,Phones,47804,2,0.3,-1490
+1069,CA-2019-101068,2021-12-04,2021-12-06,Standard Class,C2068,Customer_1068,Consumer,India,Hyderabad,Karnataka,West,Technology,Binders,73226,6,0.03,3178
+1070,CA-2019-101069,2021-12-05,2021-12-07,First Class,C2069,Customer_1069,Corporate,India,Delhi,Delhi,South,Office Supplies,Binders,12432,5,0.2,13076
+1071,CA-2019-101070,2021-12-06,2021-12-08,Second Class,C2070,Customer_1070,Home Office,India,Mumbai,Telangana,North,Office Supplies,Storage,31297,8,0.02,-475
+1072,CA-2019-101071,2021-12-07,2021-12-09,Second Class,C2071,Customer_1071,Corporate,India,Delhi,West Bengal,West,Technology,Phones,12703,8,0.0,5939
+1073,CA-2019-101072,2021-12-08,2021-12-10,Standard Class,C2072,Customer_1072,Consumer,India,Mumbai,Karnataka,West,Office Supplies,Accessories,81407,7,0.0,4701
+1074,CA-2019-101073,2021-12-09,2021-12-11,First Class,C2073,Customer_1073,Corporate,India,Hyderabad,West Bengal,South,Furniture,Tables,54078,1,0.28,1979
+1075,CA-2019-101074,2021-12-10,2021-12-12,Second Class,C2074,Customer_1074,Corporate,India,Chennai,Tamil Nadu,East,Furniture,Phones,75070,5,0.14,13803
+1076,CA-2019-101075,2021-12-11,2021-12-13,First Class,C2075,Customer_1075,Corporate,India,Delhi,Karnataka,West,Office Supplies,Chairs,85543,3,0.18,2289
+1077,CA-2019-101076,2021-12-12,2021-12-14,Standard Class,C2076,Customer_1076,Home Office,India,Delhi,Telangana,South,Furniture,Phones,27799,4,0.04,98
+1078,CA-2019-101077,2021-12-13,2021-12-15,Second Class,C2077,Customer_1077,Corporate,India,Delhi,Karnataka,Central,Technology,Tables,80479,7,0.15,-1171
+1079,CA-2019-101078,2021-12-14,2021-12-16,Standard Class,C2078,Customer_1078,Corporate,India,Delhi,Delhi,East,Technology,Accessories,25661,4,0.16,10119
+1080,CA-2019-101079,2021-12-15,2021-12-17,Second Class,C2079,Customer_1079,Corporate,India,Mumbai,Tamil Nadu,North,Furniture,Chairs,21859,7,0.05,10444
+1081,CA-2019-101080,2021-12-16,2021-12-18,First Class,C2080,Customer_1080,Corporate,India,Mumbai,Karnataka,East,Furniture,Chairs,9684,6,0.14,4223
+1082,CA-2019-101081,2021-12-17,2021-12-19,Second Class,C2081,Customer_1081,Consumer,India,Chennai,Tamil Nadu,West,Furniture,Storage,91506,6,0.27,-3863
+1083,CA-2019-101082,2021-12-18,2021-12-20,Standard Class,C2082,Customer_1082,Consumer,India,Mumbai,Tamil Nadu,West,Technology,Chairs,85810,3,0.17,11858
+1084,CA-2019-101083,2021-12-19,2021-12-21,Second Class,C2083,Customer_1083,Home Office,India,Hyderabad,Maharashtra,South,Office Supplies,Tables,11729,2,0.06,11334
+1085,CA-2019-101084,2021-12-20,2021-12-22,Standard Class,C2084,Customer_1084,Corporate,India,Delhi,Maharashtra,West,Furniture,Storage,6311,6,0.29,609
+1086,CA-2019-101085,2021-12-21,2021-12-23,Second Class,C2085,Customer_1085,Home Office,India,Chennai,Delhi,East,Furniture,Storage,44628,8,0.27,272
+1087,CA-2019-101086,2021-12-22,2021-12-24,Standard Class,C2086,Customer_1086,Corporate,India,Bangalore,Tamil Nadu,South,Technology,Phones,57136,5,0.28,-2834
+1088,CA-2019-101087,2021-12-23,2021-12-25,First Class,C2087,Customer_1087,Consumer,India,Hyderabad,Maharashtra,Central,Office Supplies,Storage,46979,1,0.23,45
+1089,CA-2019-101088,2021-12-24,2021-12-26,Second Class,C2088,Customer_1088,Corporate,India,Kolkata,Telangana,Central,Technology,Storage,45336,4,0.17,5256
+1090,CA-2019-101089,2021-12-25,2021-12-27,First Class,C2089,Customer_1089,Home Office,India,Chennai,Telangana,Central,Furniture,Binders,96722,8,0.23,-4814
+1091,CA-2019-101090,2021-12-26,2021-12-28,Second Class,C2090,Customer_1090,Corporate,India,Kolkata,West Bengal,South,Technology,Storage,47748,1,0.19,9524
+1092,CA-2019-101091,2021-12-27,2021-12-29,Second Class,C2091,Customer_1091,Consumer,India,Delhi,Tamil Nadu,East,Office Supplies,Tables,37980,6,0.0,2077
+1093,CA-2019-101092,2021-12-28,2021-12-30,First Class,C2092,Customer_1092,Home Office,India,Bangalore,Karnataka,South,Technology,Tables,15366,5,0.03,4627
+1094,CA-2019-101093,2021-12-29,2021-12-31,Standard Class,C2093,Customer_1093,Corporate,India,Kolkata,Tamil Nadu,North,Technology,Storage,72071,3,0.03,6580
+1095,CA-2019-101094,2021-12-30,2022-01-01,First Class,C2094,Customer_1094,Consumer,India,Hyderabad,Karnataka,South,Office Supplies,Tables,91176,6,0.17,9622
+1096,CA-2019-101095,2021-12-31,2022-01-02,First Class,C2095,Customer_1095,Corporate,India,Chennai,Delhi,West,Furniture,Binders,83935,8,0.21,1332
+1097,CA-2019-101096,2022-01-01,2022-01-03,Second Class,C2096,Customer_1096,Consumer,India,Mumbai,Maharashtra,Central,Technology,Storage,60685,5,0.28,-4882
+1098,CA-2019-101097,2022-01-02,2022-01-04,Standard Class,C2097,Customer_1097,Home Office,India,Hyderabad,West Bengal,South,Technology,Tables,96872,3,0.27,822
+1099,CA-2019-101098,2022-01-03,2022-01-05,Standard Class,C2098,Customer_1098,Home Office,India,Kolkata,Maharashtra,North,Office Supplies,Binders,41567,8,0.18,12215
+1100,CA-2019-101099,2022-01-04,2022-01-06,First Class,C2099,Customer_1099,Corporate,India,Mumbai,Telangana,West,Furniture,Chairs,45923,6,0.17,12324
+1101,CA-2019-101100,2022-01-05,2022-01-07,First Class,C2100,Customer_1100,Consumer,India,Kolkata,Karnataka,East,Office Supplies,Phones,92154,1,0.02,3768
+1102,CA-2019-101101,2022-01-06,2022-01-08,Standard Class,C2101,Customer_1101,Home Office,India,Delhi,Telangana,South,Furniture,Tables,69384,1,0.23,6047
+1103,CA-2019-101102,2022-01-07,2022-01-09,First Class,C2102,Customer_1102,Corporate,India,Mumbai,Delhi,Central,Furniture,Binders,83342,4,0.08,-1694
+1104,CA-2019-101103,2022-01-08,2022-01-10,Second Class,C2103,Customer_1103,Corporate,India,Bangalore,Karnataka,West,Technology,Chairs,56199,6,0.28,1638
+1105,CA-2019-101104,2022-01-09,2022-01-11,Second Class,C2104,Customer_1104,Corporate,India,Hyderabad,Telangana,South,Furniture,Accessories,84339,4,0.07,3466
+1106,CA-2019-101105,2022-01-10,2022-01-12,First Class,C2105,Customer_1105,Consumer,India,Chennai,Delhi,West,Furniture,Phones,89957,6,0.21,10838
+1107,CA-2019-101106,2022-01-11,2022-01-13,Second Class,C2106,Customer_1106,Corporate,India,Bangalore,Telangana,West,Technology,Storage,20574,7,0.03,12269
+1108,CA-2019-101107,2022-01-12,2022-01-14,Standard Class,C2107,Customer_1107,Consumer,India,Kolkata,Delhi,West,Technology,Accessories,82111,6,0.15,10387
+1109,CA-2019-101108,2022-01-13,2022-01-15,First Class,C2108,Customer_1108,Corporate,India,Kolkata,Telangana,North,Furniture,Phones,22714,6,0.04,5419
+1110,CA-2019-101109,2022-01-14,2022-01-16,Second Class,C2109,Customer_1109,Consumer,India,Bangalore,West Bengal,South,Furniture,Tables,97155,6,0.25,10000
+1111,CA-2019-101110,2022-01-15,2022-01-17,First Class,C2110,Customer_1110,Corporate,India,Kolkata,West Bengal,West,Furniture,Storage,16137,2,0.18,-2085
+1112,CA-2019-101111,2022-01-16,2022-01-18,Standard Class,C2111,Customer_1111,Corporate,India,Delhi,Maharashtra,South,Office Supplies,Binders,64365,7,0.29,5775
+1113,CA-2019-101112,2022-01-17,2022-01-19,Second Class,C2112,Customer_1112,Consumer,India,Chennai,West Bengal,West,Technology,Phones,94694,5,0.04,1514
+1114,CA-2019-101113,2022-01-18,2022-01-20,Standard Class,C2113,Customer_1113,Home Office,India,Hyderabad,Karnataka,Central,Furniture,Tables,96875,8,0.26,-1616
+1115,CA-2019-101114,2022-01-19,2022-01-21,First Class,C2114,Customer_1114,Home Office,India,Delhi,Karnataka,South,Furniture,Chairs,92245,2,0.22,-2806
+1116,CA-2019-101115,2022-01-20,2022-01-22,First Class,C2115,Customer_1115,Home Office,India,Mumbai,Telangana,South,Technology,Tables,47604,2,0.12,2845
+1117,CA-2019-101116,2022-01-21,2022-01-23,Second Class,C2116,Customer_1116,Consumer,India,Chennai,Telangana,Central,Furniture,Storage,47921,6,0.01,8073
+1118,CA-2019-101117,2022-01-22,2022-01-24,Standard Class,C2117,Customer_1117,Home Office,India,Chennai,Delhi,South,Furniture,Accessories,86901,3,0.22,8740
+1119,CA-2019-101118,2022-01-23,2022-01-25,First Class,C2118,Customer_1118,Corporate,India,Kolkata,Maharashtra,West,Furniture,Storage,4063,7,0.03,12913
+1120,CA-2019-101119,2022-01-24,2022-01-26,Standard Class,C2119,Customer_1119,Consumer,India,Hyderabad,Telangana,North,Furniture,Phones,70887,2,0.24,13062
+1121,CA-2019-101120,2022-01-25,2022-01-27,Standard Class,C2120,Customer_1120,Home Office,India,Mumbai,Maharashtra,South,Office Supplies,Binders,34701,7,0.24,10995
+1122,CA-2019-101121,2022-01-26,2022-01-28,Second Class,C2121,Customer_1121,Corporate,India,Hyderabad,Maharashtra,Central,Furniture,Accessories,67277,4,0.06,432
+1123,CA-2019-101122,2022-01-27,2022-01-29,Standard Class,C2122,Customer_1122,Corporate,India,Bangalore,Delhi,North,Furniture,Chairs,71260,7,0.29,2912
+1124,CA-2019-101123,2022-01-28,2022-01-30,First Class,C2123,Customer_1123,Consumer,India,Hyderabad,West Bengal,South,Technology,Tables,57468,7,0.24,1717
+1125,CA-2019-101124,2022-01-29,2022-01-31,First Class,C2124,Customer_1124,Home Office,India,Mumbai,Tamil Nadu,West,Office Supplies,Phones,58651,1,0.18,2624
+1126,CA-2019-101125,2022-01-30,2022-02-01,Second Class,C2125,Customer_1125,Corporate,India,Bangalore,Karnataka,East,Technology,Chairs,63665,5,0.22,-1538
+1127,CA-2019-101126,2022-01-31,2022-02-02,Standard Class,C2126,Customer_1126,Home Office,India,Hyderabad,Delhi,East,Furniture,Binders,72589,6,0.14,-3938
+1128,CA-2019-101127,2022-02-01,2022-02-03,First Class,C2127,Customer_1127,Corporate,India,Hyderabad,Karnataka,North,Technology,Accessories,52685,2,0.03,830
+1129,CA-2019-101128,2022-02-02,2022-02-04,First Class,C2128,Customer_1128,Corporate,India,Mumbai,West Bengal,Central,Office Supplies,Phones,98817,2,0.19,12299
+1130,CA-2019-101129,2022-02-03,2022-02-05,Second Class,C2129,Customer_1129,Consumer,India,Mumbai,West Bengal,South,Furniture,Chairs,95765,4,0.12,-4689
+1131,CA-2019-101130,2022-02-04,2022-02-06,Standard Class,C2130,Customer_1130,Home Office,India,Bangalore,Delhi,East,Furniture,Binders,75931,9,0.29,14870
+1132,CA-2019-101131,2022-02-05,2022-02-07,Standard Class,C2131,Customer_1131,Corporate,India,Delhi,Delhi,East,Furniture,Tables,45889,3,0.02,-386
+1133,CA-2019-101132,2022-02-06,2022-02-08,Standard Class,C2132,Customer_1132,Home Office,India,Kolkata,Tamil Nadu,South,Furniture,Binders,87090,1,0.05,10718
+1134,CA-2019-101133,2022-02-07,2022-02-09,First Class,C2133,Customer_1133,Home Office,India,Hyderabad,Maharashtra,South,Office Supplies,Accessories,64030,6,0.27,12587
+1135,CA-2019-101134,2022-02-08,2022-02-10,First Class,C2134,Customer_1134,Home Office,India,Kolkata,Tamil Nadu,Central,Furniture,Chairs,40303,6,0.15,1976
+1136,CA-2019-101135,2022-02-09,2022-02-11,Second Class,C2135,Customer_1135,Consumer,India,Kolkata,Delhi,South,Technology,Binders,59052,2,0.06,373
+1137,CA-2019-101136,2022-02-10,2022-02-12,First Class,C2136,Customer_1136,Corporate,India,Bangalore,Tamil Nadu,East,Furniture,Phones,31854,9,0.09,12933
+1138,CA-2019-101137,2022-02-11,2022-02-13,Second Class,C2137,Customer_1137,Home Office,India,Hyderabad,Telangana,South,Technology,Accessories,32272,6,0.02,150
+1139,CA-2019-101138,2022-02-12,2022-02-14,Second Class,C2138,Customer_1138,Consumer,India,Hyderabad,Telangana,West,Furniture,Phones,80968,4,0.19,-1081
+1140,CA-2019-101139,2022-02-13,2022-02-15,Standard Class,C2139,Customer_1139,Home Office,India,Kolkata,Telangana,East,Furniture,Binders,84096,9,0.28,2665
+1141,CA-2019-101140,2022-02-14,2022-02-16,Second Class,C2140,Customer_1140,Consumer,India,Hyderabad,Karnataka,North,Office Supplies,Binders,76663,6,0.17,6788
+1142,CA-2019-101141,2022-02-15,2022-02-17,Standard Class,C2141,Customer_1141,Home Office,India,Hyderabad,West Bengal,Central,Office Supplies,Accessories,46048,9,0.19,-2398
+1143,CA-2019-101142,2022-02-16,2022-02-18,Standard Class,C2142,Customer_1142,Home Office,India,Chennai,West Bengal,East,Office Supplies,Accessories,41854,3,0.09,14121
+1144,CA-2019-101143,2022-02-17,2022-02-19,First Class,C2143,Customer_1143,Home Office,India,Mumbai,Tamil Nadu,South,Technology,Tables,23863,6,0.21,1414
+1145,CA-2019-101144,2022-02-18,2022-02-20,First Class,C2144,Customer_1144,Consumer,India,Bangalore,Telangana,Central,Technology,Binders,75442,2,0.27,10418
+1146,CA-2019-101145,2022-02-19,2022-02-21,Second Class,C2145,Customer_1145,Consumer,India,Bangalore,Maharashtra,Central,Technology,Storage,11404,3,0.01,5545
+1147,CA-2019-101146,2022-02-20,2022-02-22,Second Class,C2146,Customer_1146,Corporate,India,Chennai,Delhi,North,Furniture,Storage,56442,2,0.07,5809
+1148,CA-2019-101147,2022-02-21,2022-02-23,Second Class,C2147,Customer_1147,Corporate,India,Mumbai,West Bengal,West,Furniture,Binders,60061,7,0.28,12592
+1149,CA-2019-101148,2022-02-22,2022-02-24,Second Class,C2148,Customer_1148,Consumer,India,Kolkata,Tamil Nadu,West,Furniture,Phones,34152,9,0.24,-3214
+1150,CA-2019-101149,2022-02-23,2022-02-25,First Class,C2149,Customer_1149,Corporate,India,Bangalore,Delhi,South,Furniture,Storage,87341,3,0.02,10312
+1151,CA-2019-101150,2022-02-24,2022-02-26,Second Class,C2150,Customer_1150,Consumer,India,Bangalore,West Bengal,West,Office Supplies,Tables,98149,9,0.07,4283
+1152,CA-2019-101151,2022-02-25,2022-02-27,Standard Class,C2151,Customer_1151,Consumer,India,Bangalore,Telangana,Central,Furniture,Phones,80428,4,0.11,4229
+1153,CA-2019-101152,2022-02-26,2022-02-28,First Class,C2152,Customer_1152,Consumer,India,Bangalore,Tamil Nadu,South,Technology,Binders,68752,8,0.1,12936
+1154,CA-2019-101153,2022-02-27,2022-03-01,Standard Class,C2153,Customer_1153,Corporate,India,Bangalore,Delhi,West,Technology,Phones,96404,2,0.02,14997
+1155,CA-2019-101154,2022-02-28,2022-03-02,Second Class,C2154,Customer_1154,Home Office,India,Bangalore,Maharashtra,South,Furniture,Chairs,38900,7,0.05,12478
+1156,CA-2019-101155,2022-03-01,2022-03-03,First Class,C2155,Customer_1155,Corporate,India,Chennai,Tamil Nadu,Central,Office Supplies,Accessories,11245,2,0.08,13913
+1157,CA-2019-101156,2022-03-02,2022-03-04,Standard Class,C2156,Customer_1156,Home Office,India,Bangalore,Tamil Nadu,Central,Office Supplies,Phones,90609,3,0.05,12973
+1158,CA-2019-101157,2022-03-03,2022-03-05,First Class,C2157,Customer_1157,Corporate,India,Delhi,Tamil Nadu,East,Office Supplies,Phones,33540,9,0.25,13824
+1159,CA-2019-101158,2022-03-04,2022-03-06,Standard Class,C2158,Customer_1158,Home Office,India,Mumbai,West Bengal,West,Office Supplies,Binders,94953,2,0.16,6710
+1160,CA-2019-101159,2022-03-05,2022-03-07,First Class,C2159,Customer_1159,Home Office,India,Mumbai,Maharashtra,West,Furniture,Storage,4195,9,0.07,607
+1161,CA-2019-101160,2022-03-06,2022-03-08,Standard Class,C2160,Customer_1160,Consumer,India,Hyderabad,Telangana,North,Office Supplies,Tables,57599,4,0.25,2395
+1162,CA-2019-101161,2022-03-07,2022-03-09,Standard Class,C2161,Customer_1161,Corporate,India,Kolkata,Maharashtra,West,Office Supplies,Storage,82423,6,0.23,12029
+1163,CA-2019-101162,2022-03-08,2022-03-10,Standard Class,C2162,Customer_1162,Home Office,India,Hyderabad,Telangana,South,Furniture,Phones,99754,1,0.12,1806
+1164,CA-2019-101163,2022-03-09,2022-03-11,First Class,C2163,Customer_1163,Corporate,India,Bangalore,Tamil Nadu,South,Technology,Chairs,47431,8,0.25,10611
+1165,CA-2019-101164,2022-03-10,2022-03-12,Standard Class,C2164,Customer_1164,Consumer,India,Hyderabad,Telangana,Central,Furniture,Binders,57283,3,0.19,-3157
+1166,CA-2019-101165,2022-03-11,2022-03-13,Standard Class,C2165,Customer_1165,Consumer,India,Bangalore,Tamil Nadu,South,Technology,Tables,79910,5,0.19,1908
+1167,CA-2019-101166,2022-03-12,2022-03-14,Second Class,C2166,Customer_1166,Home Office,India,Chennai,Maharashtra,North,Furniture,Phones,75976,4,0.03,8701
+1168,CA-2019-101167,2022-03-13,2022-03-15,Standard Class,C2167,Customer_1167,Consumer,India,Delhi,Delhi,Central,Office Supplies,Accessories,79226,7,0.12,4074
+1169,CA-2019-101168,2022-03-14,2022-03-16,Second Class,C2168,Customer_1168,Corporate,India,Mumbai,Tamil Nadu,Central,Office Supplies,Accessories,47924,4,0.02,4934
+1170,CA-2019-101169,2022-03-15,2022-03-17,First Class,C2169,Customer_1169,Consumer,India,Mumbai,Maharashtra,Central,Office Supplies,Accessories,91581,2,0.12,14732
+1171,CA-2019-101170,2022-03-16,2022-03-18,Standard Class,C2170,Customer_1170,Consumer,India,Kolkata,West Bengal,West,Technology,Binders,46657,9,0.02,13259
+1172,CA-2019-101171,2022-03-17,2022-03-19,First Class,C2171,Customer_1171,Consumer,India,Bangalore,Maharashtra,South,Technology,Accessories,25490,7,0.06,-2877
+1173,CA-2019-101172,2022-03-18,2022-03-20,Second Class,C2172,Customer_1172,Consumer,India,Chennai,Delhi,West,Furniture,Tables,57369,5,0.14,-3331
+1174,CA-2019-101173,2022-03-19,2022-03-21,Second Class,C2173,Customer_1173,Corporate,India,Kolkata,Tamil Nadu,East,Technology,Binders,39015,7,0.19,7178
+1175,CA-2019-101174,2022-03-20,2022-03-22,First Class,C2174,Customer_1174,Corporate,India,Kolkata,Telangana,Central,Furniture,Chairs,72848,2,0.05,12681
+1176,CA-2019-101175,2022-03-21,2022-03-23,Standard Class,C2175,Customer_1175,Home Office,India,Kolkata,Maharashtra,East,Furniture,Chairs,9176,1,0.02,8113
+1177,CA-2019-101176,2022-03-22,2022-03-24,First Class,C2176,Customer_1176,Consumer,India,Chennai,Karnataka,West,Technology,Accessories,18211,3,0.26,7579
+1178,CA-2019-101177,2022-03-23,2022-03-25,Second Class,C2177,Customer_1177,Home Office,India,Chennai,Tamil Nadu,South,Furniture,Storage,63761,2,0.03,7725
+1179,CA-2019-101178,2022-03-24,2022-03-26,Second Class,C2178,Customer_1178,Home Office,India,Bangalore,Tamil Nadu,Central,Office Supplies,Binders,31949,3,0.17,4212
+1180,CA-2019-101179,2022-03-25,2022-03-27,Standard Class,C2179,Customer_1179,Corporate,India,Chennai,Karnataka,East,Technology,Accessories,47211,3,0.24,2186
+1181,CA-2019-101180,2022-03-26,2022-03-28,Second Class,C2180,Customer_1180,Consumer,India,Kolkata,Tamil Nadu,East,Office Supplies,Accessories,49851,6,0.05,216
+1182,CA-2019-101181,2022-03-27,2022-03-29,Standard Class,C2181,Customer_1181,Consumer,India,Bangalore,West Bengal,Central,Furniture,Storage,64318,6,0.19,5689
+1183,CA-2019-101182,2022-03-28,2022-03-30,Standard Class,C2182,Customer_1182,Corporate,India,Kolkata,West Bengal,North,Technology,Chairs,28777,3,0.22,7004
+1184,CA-2019-101183,2022-03-29,2022-03-31,Standard Class,C2183,Customer_1183,Corporate,India,Kolkata,Delhi,Central,Office Supplies,Storage,98076,3,0.21,5804
+1185,CA-2019-101184,2022-03-30,2022-04-01,Second Class,C2184,Customer_1184,Corporate,India,Mumbai,Telangana,East,Furniture,Chairs,74302,6,0.02,3379
+1186,CA-2019-101185,2022-03-31,2022-04-02,First Class,C2185,Customer_1185,Consumer,India,Chennai,Delhi,West,Technology,Binders,94245,4,0.19,-1271
+1187,CA-2019-101186,2022-04-01,2022-04-03,First Class,C2186,Customer_1186,Home Office,India,Hyderabad,Maharashtra,West,Technology,Accessories,19614,6,0.05,-4021
+1188,CA-2019-101187,2022-04-02,2022-04-04,Second Class,C2187,Customer_1187,Home Office,India,Mumbai,Maharashtra,East,Office Supplies,Binders,17829,6,0.09,-222
+1189,CA-2019-101188,2022-04-03,2022-04-05,First Class,C2188,Customer_1188,Consumer,India,Mumbai,West Bengal,West,Office Supplies,Tables,97930,2,0.28,10239
+1190,CA-2019-101189,2022-04-04,2022-04-06,First Class,C2189,Customer_1189,Home Office,India,Hyderabad,Tamil Nadu,West,Furniture,Tables,18091,6,0.02,8150
+1191,CA-2019-101190,2022-04-05,2022-04-07,Second Class,C2190,Customer_1190,Consumer,India,Kolkata,Telangana,North,Furniture,Storage,72915,5,0.26,444
+1192,CA-2019-101191,2022-04-06,2022-04-08,First Class,C2191,Customer_1191,Consumer,India,Hyderabad,Telangana,East,Technology,Phones,54867,1,0.17,13498
+1193,CA-2019-101192,2022-04-07,2022-04-09,Second Class,C2192,Customer_1192,Corporate,India,Chennai,Karnataka,South,Technology,Chairs,46473,2,0.01,7091
+1194,CA-2019-101193,2022-04-08,2022-04-10,Standard Class,C2193,Customer_1193,Consumer,India,Kolkata,Telangana,North,Furniture,Binders,10600,4,0.23,7326
+1195,CA-2019-101194,2022-04-09,2022-04-11,Standard Class,C2194,Customer_1194,Corporate,India,Delhi,West Bengal,East,Office Supplies,Accessories,2655,9,0.26,-776
+1196,CA-2019-101195,2022-04-10,2022-04-12,First Class,C2195,Customer_1195,Corporate,India,Kolkata,Delhi,West,Office Supplies,Phones,17100,2,0.14,14958
+1197,CA-2019-101196,2022-04-11,2022-04-13,Second Class,C2196,Customer_1196,Home Office,India,Kolkata,Delhi,West,Technology,Tables,91874,3,0.24,-3597
+1198,CA-2019-101197,2022-04-12,2022-04-14,Standard Class,C2197,Customer_1197,Corporate,India,Chennai,Delhi,South,Technology,Accessories,87337,4,0.27,-4058
+1199,CA-2019-101198,2022-04-13,2022-04-15,Second Class,C2198,Customer_1198,Home Office,India,Kolkata,Telangana,West,Office Supplies,Phones,30175,8,0.17,4505
+1200,CA-2019-101199,2022-04-14,2022-04-16,Second Class,C2199,Customer_1199,Consumer,India,Hyderabad,Telangana,South,Furniture,Phones,28156,3,0.28,10082
